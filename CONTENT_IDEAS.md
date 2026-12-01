@@ -20,7 +20,26 @@ Format : `- [ ] Sujet : angle ; catégorie : <catégorie>`.
 > - Légifrance, economie.gouv.fr (DGCCRF), EUR-Lex, dyson.fr, miele.fr et certains sites de fabricants renvoient 403 ou une page vide à WebFetch : un seul essai par URL, puis `curl -sL -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/141.0" <url>` ; si ça échoue encore, prends une autre source (service-public.gouv.fr, notice PDF du fabricant) au lieu de réessayer.
 > - Ne relis pas un fichier déjà lu et ne relance pas une recherche déjà faite.
 
-## 🎯 En tête : direction « SOS poste de travail » (étude de marché du 31/10/2026)
+## 🎯 En tête : imprimantes et périphériques par marque (01/12/2026)
+
+Les comparatifs (setup gaming, config PC, hub, caisson) ont chuté après la mise à jour Google de novembre ; le dépannage tient (imprimante sans ordinateur, imprimer avec une seule cartouche). Sources : support officiel de la marque (Epson, Canon, HP, Brother, Logitech, Microsoft). Ne jamais conseiller de logiciel de réinitialisation non officiel.
+
+- [ ] Imprimante hors ligne sous Windows 11 : que faire : file d'attente, pilote, réseau ; requête « imprimante hors ligne windows 11 » ; catégorie : peripheriques (conseil)
+- [ ] Imprimante qui ne se connecte pas au wifi : les vérifications par marque ; requête « imprimante ne se connecte pas au wifi » ; catégorie : peripheriques (conseil)
+- [ ] Epson : voyant encre qui clignote avec une cartouche neuve ; requête « epson voyant encre clignote cartouche neuve » ; catégorie : peripheriques (conseil)
+- [ ] Epson : tampon encreur en fin de vie, ce que ça veut dire ; requête « epson tampon encreur fin de vie » ; catégorie : peripheriques (conseil)
+- [ ] Canon erreur 5B00 : absorbeur d'encre plein, que faire ; requête « canon erreur 5b00 » ; catégorie : peripheriques (conseil)
+- [ ] Brother demande de remplacer le toner alors qu'il est neuf ; requête « brother remplacer toner alors que neuf » ; catégorie : peripheriques (conseil)
+- [ ] Imprimante qui ne prend plus le papier : rouleaux, format, bac ; requête « imprimante ne prend plus le papier » ; catégorie : peripheriques (conseil)
+- [ ] Imprimante qui imprime des pages blanches ; requête « imprimante imprime des pages blanches » ; catégorie : peripheriques (conseil)
+- [ ] HP : voyant wifi qui clignote sur l'imprimante ; requête « voyant wifi imprimante hp clignote » ; catégorie : peripheriques (conseil)
+- [ ] Imprimante à cartouches ou à réservoirs (EcoTank, MegaTank) : le vrai coût ; requête « imprimante cartouche ou réservoir » ; catégorie : peripheriques
+- [ ] Souris sans fil qui ne fonctionne plus sous Windows 11 ; requête « souris sans fil ne fonctionne plus windows 11 » ; catégorie : peripheriques (conseil)
+- [ ] Clavier sans fil qui ne se connecte pas (Logitech Unifying, Bolt, Bluetooth) ; requête « clavier sans fil ne se connecte pas » ; catégorie : peripheriques (conseil)
+- [ ] Souris Bluetooth qui se déconnecte sans arrêt ; requête « souris bluetooth se déconnecte » ; catégorie : peripheriques (conseil)
+- [ ] Distance idéale entre l'écran et les yeux ; requête « distance écran pc » ; lien vers le calculateur de taille d'écran ; catégorie : audio-visio (conseil)
+
+## 🎯 Ensuite : direction « SOS poste de travail » (étude de marché du 31/10/2026)
 
 Dépannage périphériques, écran, USB, audio et visio : articles conseil courts, sans produit ou avec un lien Amazon léger vers le remplacement. Chaque fiche dépannage est liée à 2 fiches sœurs et au comparatif de remplacement. Idées produit génériques (chargeur à induction, enceinte PC, support casque) écartées en bas du fichier.
 
@@ -44,20 +63,20 @@ Requêtes tirées des suggestions Google du 15/10/2026, absentes des articles pu
 
 ## Priorité SEO (Search Console du 14/10/2026)
 
-- [ ] Speakerphone USB en télétravail : utile ou gadget ? : réunions à plusieurs, Jabra Speak2, Poly Sync, Anker PowerConf ; requêtes « speakerphone usb », « micro usb visioconférence » ; lien depuis le micro USB ; catégorie : audio-visio
+- [-] Speakerphone USB en télétravail : utile ou gadget ? : réunions à plusieurs, Jabra Speak2, Poly Sync, Anker PowerConf ; requêtes « speakerphone usb », « micro usb visioconférence » ; lien depuis le micro USB ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## Saison hiver et fêtes : à publier d'octobre à décembre
 
-- [ ] Lampe à pince pour bureau : gagner de la place ; catégorie : mobilier
-- [ ] Filtre anti-lumière bleue pour écran : réduire la fatigue visuelle en soirée ; catégorie : audio-visio
-- [ ] Comment réduire les reflets sur son écran : dalle mate, éclairage, orientation ; catégorie : audio-visio
+- [-] Lampe à pince pour bureau : gagner de la place ; catégorie : mobilier <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Filtre anti-lumière bleue pour écran : réduire la fatigue visuelle en soirée ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Comment réduire les reflets sur son écran : dalle mate, éclairage, orientation ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## PC gaming : renforcer la catégorie la plus maigre
 
-- [ ] PC gaming à 800 € : quelle configuration : composants, priorités et limites à ce budget ; catégorie : pc-gaming
-- [ ] Écran 144 Hz ou 240 Hz : ce qui change vraiment : fluidité perçue, carte graphique nécessaire, jeux concernés ; catégorie : pc-gaming
-- [ ] Onduleur pour PC gaming ou télétravail : utile ou pas : protéger son matériel et son travail ; catégorie : pc-gaming
-- [ ] Combien de temps garder son PC gaming avant de le renouveler : durée de vie, upgrades, signes d'usure ; catégorie : pc-gaming
+- [-] PC gaming à 800 € : quelle configuration : composants, priorités et limites à ce budget ; catégorie : pc-gaming <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Écran 144 Hz ou 240 Hz : ce qui change vraiment : fluidité perçue, carte graphique nécessaire, jeux concernés ; catégorie : pc-gaming <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Onduleur pour PC gaming ou télétravail : utile ou pas : protéger son matériel et son travail ; catégorie : pc-gaming <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Combien de temps garder son PC gaming avant de le renouveler : durée de vie, upgrades, signes d'usure ; catégorie : pc-gaming <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## Dépannage : questions « ça ne marche pas »
 
@@ -69,8 +88,8 @@ Requêtes tirées des suggestions Google du 15/10/2026, absentes des articles pu
 
 Requêtes réelles tirées des suggestions Google, avec peu de pages qui y répondent vraiment. Vérifié le 26/09/2026 : aucun article publié ne les traite déjà. Garde la requête principale dans le titre, la description et un titre ##.
 
-- [ ] Fauteuil de bureau ergonomique sans roulettes : les assises fixes qui soulagent le dos : requête « fauteuil de bureau ergonomique mal de dos sans roulettes » ; catégorie : mobilier (comparatif)
-- [ ] Bureau pour ordinateur et imprimante : les modèles avec tablette et rangement : requête « bureau pour ordinateur et imprimante » ; catégorie : mobilier (comparatif)
+- [-] Fauteuil de bureau ergonomique sans roulettes : les assises fixes qui soulagent le dos : requête « fauteuil de bureau ergonomique mal de dos sans roulettes » ; catégorie : mobilier (comparatif) <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Bureau pour ordinateur et imprimante : les modèles avec tablette et rangement : requête « bureau pour ordinateur et imprimante » ; catégorie : mobilier (comparatif) <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## Mobilier & Confort
 
@@ -80,17 +99,17 @@ Requêtes réelles tirées des suggestions Google, avec peu de pages qui y répo
 
 ## Audio & Visio
 
-- [ ] Bras articulé pour microphone : libérer le bureau et bien placer le micro ; catégorie : audio-visio
-- [ ] Support / trépied pour webcam externe : cadrer correctement en visio ; catégorie : audio-visio
-- [ ] Casque à conduction osseuse pour le bureau : garder une oreille sur son environnement ; catégorie : audio-visio
-- [ ] Webcam 2K : le bon compromis entre 1080p et 4K ; catégorie : audio-visio
+- [-] Bras articulé pour microphone : libérer le bureau et bien placer le micro ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Support / trépied pour webcam externe : cadrer correctement en visio ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Casque à conduction osseuse pour le bureau : garder une oreille sur son environnement ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Webcam 2K : le bon compromis entre 1080p et 4K ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## Divers / transversal
 
-- [ ] Multiprise parasurtenseur pour setup : protéger écran et ordinateur ; catégorie : mobilier
-- [ ] Chargeur USB-C multiport de bureau : recharger tous ses appareils d'un coup ; catégorie : peripheriques
-- [ ] Onduleur (UPS) pour le télétravail : ne rien perdre en cas de coupure ; catégorie : peripheriques
-- [ ] Kit de nettoyage écran et clavier : entretenir son matériel sans l'abîmer ; catégorie : mobilier
+- [-] Multiprise parasurtenseur pour setup : protéger écran et ordinateur ; catégorie : mobilier <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Chargeur USB-C multiport de bureau : recharger tous ses appareils d'un coup ; catégorie : peripheriques <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Onduleur (UPS) pour le télétravail : ne rien perdre en cas de coupure ; catégorie : peripheriques <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Kit de nettoyage écran et clavier : entretenir son matériel sans l'abîmer ; catégorie : mobilier <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## Conseils (sans produit, secours si captcha Amazon bloque l'article du jour)
 
@@ -106,17 +125,17 @@ tag catégorie imposé (choisir mobilier/peripheriques/audio-visio selon le suje
 
 ## Ajouts (réserve)
 
-- [ ] Panneau acoustique de bureau : réduire l'écho en visio ; catégorie : mobilier
-- [ ] Rehausseur d'écran avec rangement ; catégorie : mobilier
-- [ ] Clavier sans fil compact pour voyage ; catégorie : peripheriques
-- [ ] Souris de voyage fine et silencieuse ; catégorie : peripheriques
-- [ ] Webcam 4K avec cadrage automatique ; catégorie : audio-visio
-- [ ] Casque sans fil longue autonomie pour le bureau ; catégorie : audio-visio
+- [-] Panneau acoustique de bureau : réduire l'écho en visio ; catégorie : mobilier <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Rehausseur d'écran avec rangement ; catégorie : mobilier <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Clavier sans fil compact pour voyage ; catégorie : peripheriques <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Souris de voyage fine et silencieuse ; catégorie : peripheriques <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Webcam 4K avec cadrage automatique ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Casque sans fil longue autonomie pour le bureau ; catégorie : audio-visio <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## 🔎 Longue traîne (audit SEO du 22/09/2026)
 
-- [ ] Quel bureau pour un petit studio ou une chambre d'étudiant : compact, pliant, escamotable : les bons formats ; catégorie : mobilier
-- [ ] Quelle chaise de bureau pour un grand gabarit ou une forte charge : charge admise, largeur d'assise, réglages ; catégorie : mobilier
+- [-] Quel bureau pour un petit studio ou une chambre d'étudiant : compact, pliant, escamotable : les bons formats ; catégorie : mobilier <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Quelle chaise de bureau pour un grand gabarit ou une forte charge : charge admise, largeur d'assise, réglages ; catégorie : mobilier <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## Écartés le 31/10/2026 (étude de marché)
 
