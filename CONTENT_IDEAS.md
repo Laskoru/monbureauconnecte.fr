@@ -24,7 +24,7 @@ Format : `- [ ] Sujet : angle ; catégorie : <catégorie>`.
 
 Les comparatifs (setup gaming, config PC, hub, caisson) ont chuté après la mise à jour Google de novembre ; le dépannage tient (imprimante sans ordinateur, imprimer avec une seule cartouche). Sources : support officiel de la marque (Epson, Canon, HP, Brother, Logitech, Microsoft). Ne jamais conseiller de logiciel de réinitialisation non officiel.
 
-- [ ] Imprimante hors ligne sous Windows 11 : que faire : file d'attente, pilote, réseau ; requête « imprimante hors ligne windows 11 » ; catégorie : peripheriques (conseil)
+- [x] Imprimante hors ligne sous Windows 11 : que faire : file d'attente, pilote, réseau ; requête « imprimante hors ligne windows 11 » ; catégorie : peripheriques (conseil)
 - [ ] Imprimante qui ne se connecte pas au wifi : les vérifications par marque ; requête « imprimante ne se connecte pas au wifi » ; catégorie : peripheriques (conseil)
 - [ ] Epson : voyant encre qui clignote avec une cartouche neuve ; requête « epson voyant encre clignote cartouche neuve » ; catégorie : peripheriques (conseil)
 - [ ] Epson : tampon encreur en fin de vie, ce que ça veut dire ; requête « epson tampon encreur fin de vie » ; catégorie : peripheriques (conseil)

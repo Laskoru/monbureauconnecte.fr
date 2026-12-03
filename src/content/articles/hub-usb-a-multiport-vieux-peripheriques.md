@@ -87,3 +87,4 @@ Côté installation, le plus simple reste de laisser le hub branché en permanen
 - [Une imprimante peut-elle fonctionner avec une seule cartouche ?](/articles/imprimer-avec-une-seule-cartouche/)
 - [Une imprimante peut-elle fonctionner sans ordinateur ?](/articles/imprimante-sans-ordinateur/)
 - [Port USB-C ne fonctionne plus : que vérifier ?](/articles/port-usb-c-ne-fonctionne-plus/)
+- [Imprimante hors ligne sous Windows 11 : que faire ?](/articles/imprimante-hors-ligne-windows-11/)
