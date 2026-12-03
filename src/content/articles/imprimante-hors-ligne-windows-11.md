@@ -8,7 +8,6 @@ pinHook: "Imprimante *hors ligne* sous Windows 11 ?"
 pinSub: "File d'attente, spouleur, pilote : dans l'ordre, sans tout réinstaller."
 keywords: ["imprimante hors ligne windows 11", "comment remettre une imprimante en ligne", "imprimante indique hors ligne mais elle est allumée", "redémarrer le spouleur d'impression"]
 category: "peripheriques"
-coverImage: "https://images.unsplash.com/photo-1765110278462-718471787c4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8aG9tZSUyMG9mZmljZSUyMHByaW50ZXIlMjBkZXNrfGVufDB8fHx8MTc5NjI3NDg2NHwy&ixlib=rb-4.1.0&q=80&w=1080"
 coverAlt: "Petite imprimante blanche posée sur un rebord de fenêtre, à côté d'une machine à expresso"
 draft: false
 faq:
