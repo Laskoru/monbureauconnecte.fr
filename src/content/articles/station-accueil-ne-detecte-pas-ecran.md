@@ -8,7 +8,7 @@ pinHook: "Ta station d'accueil *ne détecte pas l'écran* ?"
 pinSub: "Câble, pilote et la limite Mac M1/M2, dans l'ordre."
 keywords: ["station d'accueil ne détecte pas l'écran", "écran non détecté station d'accueil", "dock usb-c écran qui ne s'affiche pas", "mac m1 m2 un seul écran externe"]
 category: "peripheriques"
-coverAlt: "Hub ou station d'accueil USB-C noir avec plusieurs ports et interrupteurs, posé sur un fond blanc"
+coverAlt: "Hub USB noir à sept ports USB-A bleus, chacun doté de son interrupteur, posé sur un fond blanc"
 draft: false
 faq:
   - question: "Pourquoi mon Mac affiche-t-il un seul écran externe même avec une station d'accueil ?"
