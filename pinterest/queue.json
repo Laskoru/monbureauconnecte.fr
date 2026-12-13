@@ -239,7 +239,7 @@
   },
   {
    "date": "2026-12-12",
-   "order": 1,
+   "order": 0,
    "feed": "bureau-teletravail",
    "guid": "monbureauconnecte-station-accueil-ne-detecte-pas-ecran-v4",
    "title": "Station d'accueil ne détecte pas l'écran : que faire ?",
