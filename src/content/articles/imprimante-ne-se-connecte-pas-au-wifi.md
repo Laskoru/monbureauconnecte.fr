@@ -8,7 +8,7 @@ pinHook: "Ton imprimante *ne se connecte pas* au wifi ?"
 pinSub: "Les vérifications par marque, dans l'ordre, avant d'abandonner."
 keywords: ["imprimante ne se connecte pas au wifi", "imprimante ne trouve pas le réseau wifi", "connecter une imprimante au wifi", "imprimante hp canon epson brother wifi"]
 category: "peripheriques"
-coverAlt: "Imprimante blanche posée sur une table en bois, vue de face dans une pièce lumineuse"
+coverAlt: "Imprimante blanche aux voyants verts allumés, posée sur une table dans une pièce sombre aux lumières floues"
 draft: false
 faq:
   - question: "Pourquoi mon imprimante ne trouve-t-elle pas mon réseau wifi ?"
