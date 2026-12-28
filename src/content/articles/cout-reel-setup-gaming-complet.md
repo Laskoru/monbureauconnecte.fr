@@ -3,7 +3,7 @@ title: "Combien coûte vraiment un setup gaming complet ?"
 seoTitle: "Coût d'un setup gaming : 1 500 à 3 000 €, poste par poste"
 description: "Combien coûte un setup gaming complet ? Souvent 1 500 à 3 000 € : PC, écran, périphériques, siège et bureau poste par poste, et où économiser sans regret."
 pubDate: 2026-09-12
-updatedDate: 2026-10-27
+updatedDate: 2026-12-28
 author: "Hugo B."
 pinHook: "Le *vrai* prix d'un setup gaming"
 pinSub: "Poste par poste, sans mauvaise surprise."
@@ -38,6 +38,8 @@ faq:
     answer: "Non, et c'est souvent une mauvaise idée. Mieux vaut investir d'abord dans le PC et un écran corrects, puis compléter progressivement (meilleur siège, périphériques, accessoires) au fil des mois. On étale la dépense et on affine ses choix en fonction de son usage réel."
   - question: "Un setup gaming, c'est rentable sur la durée ?"
     answer: "Rapporté à sa durée de vie, oui, un setup bien choisi revient à un coût mensuel modeste. Un PC tient facilement plusieurs années avec un petit upgrade à mi-parcours, un bon écran et un bon siège encore plus longtemps. Ce sont les achats bas de gamme qu'on remplace vite qui coûtent cher au final."
+  - question: "Quel est le setup gaming le plus cher du monde ?"
+    answer: "Il n'existe aucun classement officiel ni record homologué sur ce point : les montants qui circulent viennent de vidéos ou d'articles sur des configurations uniques de créateurs de contenu, pas d'une source vérifiable. Au-delà d'un certain budget, le gain réel en jeu devient marginal : les fourchettes de ce guide suffisent largement à une expérience haut de gamme."
 ---
 
 ## Le piège : budgéter le PC, oublier le reste

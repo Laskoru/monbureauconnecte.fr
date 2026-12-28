@@ -52,7 +52,7 @@ faq:
 
 ## Pourquoi le choix d'une chaise gaming compte vraiment
 
-Passer plusieurs heures par jour assis, que ce soit pour jouer ou en télétravail, a un impact direct sur le dos et la posture. Une chaise gaming ou de bureau mal adaptée entraîne fatigue, tensions dans le bas du dos et perte de concentration en fin de journée. Une bonne chaise gaming n'est pas qu'un objet de style : c'est un **investissement dans le confort quotidien**, souvent pour plusieurs années d'usage intensif.
+Passer plusieurs heures par jour assis, que ce soit pour jouer ou en télétravail, a un impact direct sur le dos et la posture. Une chaise gaming ou de bureau mal adaptée entraîne fatigue, tensions dans le bas du dos et perte de concentration en fin de journée. Une bonne chaise gaming n'est pas qu'un objet de style : c'est un **investissement dans le confort quotidien**, souvent pour plusieurs années d'usage intensif. C'est aussi l'un des postes à ne pas brader dans le budget global d'un setup : le détail est dans notre article sur le [coût réel d'un setup gaming complet](/articles/cout-reel-setup-gaming-complet/).
 
 Le marché est saturé de modèles qui se ressemblent, avec des fiches techniques gonflées de termes marketing. Pourtant, quelques critères concrets suffisent à séparer une chaise qui tient dans le temps d'un fauteuil qui s'affaisse au bout d'un hiver.
 
