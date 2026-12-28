@@ -3,7 +3,7 @@ title: "Souris qui bouge toute seule : causes et solutions"
 seoTitle: "Souris qui bouge toute seule : capteur, piles, pavé tactile"
 description: "Ta souris bouge seule ou le curseur saute ? Capteur ou surface, piles et récepteur, pavé tactile du portable, vitesse du pointeur : quoi vérifier."
 pubDate: 2026-10-15
-updatedDate: 2026-10-27
+updatedDate: 2026-12-28
 author: "Hugo B."
 pinHook: "Ta souris *bouge toute seule* ?"
 pinSub: "Surface, capteur, piles, pavé tactile : les vraies causes."
@@ -18,6 +18,8 @@ faq:
     answer: "Le capteur optique a besoin d'une surface qu'il peut « lire ». Logitech déconseille le verre et les surfaces transparentes, les surfaces réfléchissantes comme un miroir ou un bureau en métal, et le bois granuleux ou rainuré. Sur ces matières, le curseur saute, dérive ou ne bouge plus."
   - question: "Faut-il désactiver la précision du pointeur améliorée ?"
     answer: "Si tu as l'impression que la sensibilité change selon les applications, oui : Logitech explique que cette option en est souvent la cause, et que la désactiver rend le comportement plus cohérent. Elle se trouve dans les options supplémentaires de la souris, onglet Options du pointeur."
+  - question: "Un pilote obsolète peut-il faire bouger la souris toute seule ?"
+    answer: "Oui, et ce point vaut pour toutes les marques, pas seulement pour un logiciel constructeur. Microsoft recommande de vérifier le pilote avant d'aller plus loin : Gestionnaire de périphériques, catégorie souris, onglet Pilote, puis Mettre à jour le pilote. Si rien ne change, tester la souris sur un autre port USB ou un autre PC permet d'écarter le pilote comme cause."
 sources:
   - label: "Logitech Support, « Le curseur ne suit pas les mouvements de la souris M305 »"
     url: "https://support.logi.com/hc/fr/articles/360023384753"
@@ -25,6 +27,8 @@ sources:
     url: "https://www.logitech.com/fr-fr/discover/a/change-mouse-sensitivity"
   - label: "Asus, « [Notebook] Comment résoudre les problèmes anormaux du pavé tactile - Dépannage »"
     url: "https://www.asus.com/fr/support/FAQ/1042539/"
+  - label: "Problèmes liés à la souris et au clavier dans Windows"
+    url: "https://support.microsoft.com/fr-FR/Windows/Hardware/input-devices/mouse-and-keyboard-problems-in-windows"
 ---
 
 Une souris qui bouge toute seule a presque toujours une cause physique : un capteur sale, une surface que le capteur lit mal (verre, métal, bois rainuré), des piles faibles ou un récepteur trop loin. Sur un portable, le coupable est souvent le pavé tactile, effleuré par la paume pendant que tu utilises la souris.
@@ -71,6 +75,7 @@ Quand la souris ne répond plus du tout, reprends la même logique, du plus simp
 - piles ou batterie, puis interrupteur sous la souris ;
 - récepteur rebranché sur un autre port USB, ou souris Bluetooth à recoupler ;
 - test sur un autre ordinateur, pour savoir si la souris est en cause ;
+- **le pilote**, quelle que soit la marque : Microsoft recommande d'ouvrir le Gestionnaire de périphériques, de repérer la souris dans la liste, puis de cliquer sur Mettre à jour le pilote depuis l'onglet Pilote ;
 - sous Windows 10 comme sous Windows 11, mise à jour du logiciel de la marque. Logitech prévient que ses anciens logiciels (Logitech Options, Preference Manager, Control Center) ne sont plus maintenus et recommande Logi Options+.
 
 Si la souris marche sur un autre PC et plus sur le tien, c'est Windows ou le port USB qui bloque, pas elle.
