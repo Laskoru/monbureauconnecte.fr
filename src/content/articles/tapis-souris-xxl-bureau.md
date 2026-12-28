@@ -59,7 +59,7 @@ L'intérêt dépasse le simple confort de glisse. Un grand tapis protège aussi 
 
 ## Les critères qui font vraiment la différence
 
-- **La taille exacte** : mesure la largeur disponible sur le bureau avant d'acheter. Un tapis de 90 cm laisse généralement de la place pour un support téléphone ou une tasse à côté du clavier ; en dessous de 70 cm, l'avantage par rapport à un tapis classique devient marginal.
+- **La taille exacte** : mesure la largeur disponible sur le bureau avant d'acheter. Un tapis de 90 cm laisse généralement de la place pour un support téléphone ou une tasse à côté du clavier, y compris sur un [chauffe-tasse USB](/articles/chauffe-tasse-usb-bureau/) ; en dessous de 70 cm, l'avantage par rapport à un tapis classique devient marginal.
 - **La base antidérapante** : en caoutchouc naturel de préférence, elle doit empêcher tout glissement même lors de mouvements rapides, un point à ne pas négliger sur un bureau en verre ou en stratifié très lisse.
 - **La surface** : tissu tissé pour une glisse fluide et silencieuse (le choix le plus polyvalent), ou surface « speed » plus lisse pour les usages gaming rapides. Pour un usage bureautique classique, le tissu standard suffit largement.
 - **L'épaisseur** : quelques millimètres suffisent (3 mm pour le Logitech G840 XL, par exemple). Plus épais améliore le confort au poignet mais peut légèrement déstabiliser un clavier mécanique haut.

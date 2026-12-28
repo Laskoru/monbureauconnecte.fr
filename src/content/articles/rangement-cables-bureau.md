@@ -94,7 +94,7 @@ Pour regrouper les câbles en faisceaux, deux options. Les **attaches velcro** (
 
 Un rangement qui **tient dans le temps** repose d'abord sur l'ordre des étapes. Débranche tout et dépoussière. Fixe d'abord la **multiprise dans un panier** sous le plateau : c'est le point de départ de presque tous les câbles. Rebranche ensuite **un appareil à la fois**, en rangeant son câble au fur et à mesure : ce qui reste sous le bureau va au panier, ce qui monte vers l'écran est guidé le long du pied ou du bras. Laisse un peu de **mou** pour pouvoir bouger l'écran ou le portable, et regroupe l'excédent en boucle plutôt que de le laisser pendre. Vingt minutes, et le poste change de visage.
 
-Un bras d'écran ou une [station d'accueil](/articles/hub-usb-c-station-accueil/) simplifient énormément l'affaire : ils réduisent le nombre de câbles visibles et centralisent les branchements en un seul point.
+Un bras d'écran ou une [station d'accueil](/articles/hub-usb-c-station-accueil/) simplifient énormément l'affaire : ils réduisent le nombre de câbles visibles et centralisent les branchements en un seul point. Les petits appareils USB du quotidien, comme un [chauffe-tasse](/articles/chauffe-tasse-usb-bureau/), passent par le même panier plutôt que par une prise à part.
 
 ## Sécurité électrique : le point à ne pas négliger
 

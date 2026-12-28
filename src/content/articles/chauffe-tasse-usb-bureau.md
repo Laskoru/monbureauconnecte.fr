@@ -2,11 +2,11 @@
 title: "Le chauffe-tasse USB garde-t-il vraiment le café chaud ?"
 description: "Chauffe-tasse USB au bureau : comment ça marche, les critères avant d'acheter, et jusqu'à quelle température garder son café sans risque."
 pubDate: 2026-10-20
-updatedDate: 2026-10-27
+updatedDate: 2026-12-28
 author: "Hugo B."
 pinHook: "Ton café, *chaud* jusqu'à la dernière gorgée"
 pinSub: "Le chauffe-tasse USB, utile ou pas sur ton bureau."
-keywords: ["chauffe-tasse USB", "chauffe-tasse USB bureau", "garder son café chaud au bureau"]
+keywords: ["chauffe-tasse USB", "chauffe-tasse USB bureau", "garder son café chaud au bureau", "tasse chauffante USB"]
 category: "mobilier"
 coverAlt: "Tasse de café posée sur un dessous de verre en bois, à côté d'un ordinateur sur un bureau"
 draft: false
@@ -36,7 +36,7 @@ faq:
     answer: "L'Anses recommande de modérer sa consommation de boissons caféinées plutôt que de fixer un seuil universel, les effets variant beaucoup d'une personne à l'autre : l'agence rappelle qu'environ 30 % des adultes dépassent déjà le niveau associé à des symptômes d'anxiété. La vigilance est encore plus importante pour les femmes enceintes ou allaitantes et les personnes sensibles à la caféine ou souffrant de troubles cardiovasculaires."
 ---
 
-Un chauffe-tasse USB garde ta boisson tiède à chaude pendant que tu travailles, grâce à une petite plaque posée sous la tasse et alimentée par un port USB de ton ordinateur ou un adaptateur secteur. Il ne remplace pas une bouilloire : il entretient une chaleur déjà là, il ne la crée pas depuis un liquide froid. Reste la vraie question : est-ce un gadget de plus sur le bureau ou un objet qui change concrètement tes pauses café ?
+Un chauffe-tasse USB, aussi appelé tasse chauffante USB ou sous-verre chauffant, garde ta boisson tiède à chaude pendant que tu travailles, grâce à une petite plaque posée sous la tasse et alimentée par un port USB de ton ordinateur ou un adaptateur secteur. Il ne remplace pas une bouilloire : il entretient une chaleur déjà là, il ne la crée pas depuis un liquide froid. Reste la vraie question : est-ce un gadget de plus sur le bureau ou un objet qui change concrètement tes pauses café ?
 
 ![Tasse de café posée sur un dessous de verre en bois, à côté d'un ordinateur sur un bureau](https://images.unsplash.com/photo-1692938446967-f17f67c33143?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Y29mZmVlJTIwbXVnJTIwd2FybWVyJTIwZGVza3xlbnwwfDB8fHwxNzkyNDczNjA3fDI&ixlib=rb-4.1.0&q=80&w=1080)
 
