@@ -62,6 +62,7 @@ Un écran qui ne s'allume pas n'est pas forcément mort : câble, entrée vidéo
 
 Les pannes d'imprimante se règlent rarement en changeant de matériel : la fiche technique du modèle précis répond presque toujours à la question, bien avant un remplacement.
 
+- **L'imprimante ne rejoint pas le wifi, ou ne trouve pas le réseau** : avant de la débrancher, les vérifications communes à HP, Canon, Epson et Brother sont listées dans [imprimante ne se connecte pas au wifi](/articles/imprimante-ne-se-connecte-pas-au-wifi/).
 - **L'imprimante doit fonctionner sans ordinateur allumé à côté** : la plupart des modèles récents permettent d'imprimer directement depuis un téléphone ou une clé USB, mais la méthode exacte (et les formats de fichiers acceptés depuis une clé) dépend de la marque et du modèle. Le détail selon les fabricants est dans [une imprimante peut-elle fonctionner sans ordinateur](/articles/imprimante-sans-ordinateur/).
 - **Une seule cartouche est vide et l'impression est bloquée** : certains fabricants prévoient un mode d'impression en noir temporaire quand une cartouche couleur est vide, d'autres bloquent toute impression jusqu'au remplacement. Les règles par marque sont listées dans [une imprimante peut-elle fonctionner avec une seule cartouche](/articles/imprimer-avec-une-seule-cartouche/).
 

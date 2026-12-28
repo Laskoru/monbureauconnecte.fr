@@ -46,7 +46,7 @@ Si le service refuse de démarrer ou se coupe seul après quelques secondes, ouv
 
 ## Vérifier le réseau et l'imprimante avant de blâmer Windows
 
-Pour une imprimante Wi-Fi, confirme dans le menu de l'appareil lui-même qu'elle est connectée au même réseau que ton PC, pas au Wi-Fi invité ou à une ancienne box changée depuis. HP recommande, en cas de doute, d'imprimer un rapport de configuration réseau depuis l'écran de l'imprimante pour voir l'adresse IP réelle et comparer avec celle que Windows utilise dans les propriétés du port.
+Pour une imprimante Wi-Fi, confirme dans le menu de l'appareil lui-même qu'elle est connectée au même réseau que ton PC, pas au Wi-Fi invité ou à une ancienne box changée depuis. HP recommande, en cas de doute, d'imprimer un rapport de configuration réseau depuis l'écran de l'imprimante pour voir l'adresse IP réelle et comparer avec celle que Windows utilise dans les propriétés du port. Si l'imprimante n'arrive même pas à rejoindre le réseau, c'est un problème distinct, détaillé marque par marque dans [imprimante ne se connecte pas au wifi](/articles/imprimante-ne-se-connecte-pas-au-wifi/).
 
 Côté matériel, éteins l'imprimante, débranche-la de l'alimentation pendant 30 secondes, puis rebranche-la et rallume-la : Microsoft place ce geste simple avant toute manipulation logicielle, et il règle une bonne partie des blocages temporaires. Pour une imprimante encore reliée en USB sur un PC qui n'a plus que des ports USB-C, vérifie aussi que le câble ou l'éventuel [hub USB-A multiport](/articles/hub-usb-a-multiport-vieux-peripheriques/) est bien reconnu : un [port USB-C qui ne fonctionne plus](/articles/port-usb-c-ne-fonctionne-plus/) côté PC donne exactement les mêmes symptômes qu'un problème logiciel.
 
