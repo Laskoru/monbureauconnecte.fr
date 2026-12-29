@@ -2,7 +2,7 @@
 title: "Imprimante ne se connecte pas au wifi : que faire ?"
 description: "Ton imprimante ne se connecte pas au wifi ? Les vérifications par marque (HP, Canon, Epson, Brother) pour la relier au réseau, dans l'ordre."
 pubDate: 2026-12-17
-updatedDate: 2026-12-17
+updatedDate: 2026-12-29
 author: "Hugo B."
 pinHook: "Ton imprimante *ne se connecte pas* au wifi ?"
 pinSub: "Les vérifications par marque, dans l'ordre, avant d'abandonner."
@@ -59,6 +59,10 @@ Si une configuration précédente a échoué, Epson conseille de réinitialiser 
 Chez Brother, deux causes reviennent souvent et sont faciles à manquer. Si le routeur filtre les appareils par adresse MAC, celle de l'imprimante (visible sur son panneau de commande) doit figurer dans la liste autorisée. Si le SSID est masqué, en mode furtif, il faut le saisir à la main plutôt que compter sur la détection automatique, en copiant exactement le nom et la clé indiqués dans la documentation du routeur.
 
 Sur un réseau en 5 GHz, Brother précise que certains de ses modèles ne prennent en charge qu'une liste limitée de canaux : si le routeur est réglé sur « Auto », force-le sur un canal compatible plutôt que de laisser l'imprimante deviner. Pour un diagnostic rapide, imprime le rapport WLAN depuis le menu de l'imprimante : il affiche un code d'erreur qui pointe directement vers la bonne correction. La fonction « Récupérer WLAN », présente sur la plupart des modèles récents, relance aussi la connexion sans tout reconfigurer.
+
+## Le wifi direct, une solution de secours sans passer par la box
+
+Si la box elle-même pose problème (panne du routeur, réseau saturé), une autre option existe sur la plupart des imprimantes récentes : le wifi direct. L'imprimante crée alors son propre réseau et le téléphone ou l'ordinateur s'y connecte directement, sans passer par la box. Brother documente cette fonction sous le nom « Wi-Fi Direct » : sur certains de ses modèles sous Android, la liaison se coupe après environ six minutes d'inactivité, et il vaut mieux dans ce cas repasser par la méthode WPS à un bouton. Avant d'y recourir, un test de ping depuis l'ordinateur vers l'adresse IP de l'imprimante permet de vérifier si la liaison réseau existe déjà entre les deux appareils, séparément du reste de l'installation.
 
 ## Que faire si l'imprimante refuse toujours de se connecter ?
 
