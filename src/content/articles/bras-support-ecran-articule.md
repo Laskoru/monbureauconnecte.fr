@@ -3,7 +3,7 @@ title: "Bras support écran articulé : comment bien le choisir pour ton bureau"
 seoTitle: "Bras support écran articulé : comment bien le choisir"
 description: "Un bon bras support écran libère de la place et améliore la posture. Nos critères (VESA, charge, ressort à gaz) et notre sélection, 1 ou 2 écrans."
 pubDate: 2026-08-15
-updatedDate: 2026-10-27
+updatedDate: 2026-12-29
 author: "Hugo B."
 pinHook: "L'écran *à la bonne hauteur*, enfin"
 pinSub: "Le bras articulé qui libère le bureau."
@@ -40,8 +40,8 @@ sources:
     url: "https://www.inrs.fr/risques/travail-ecran/prevention-risques.html"
   - label: "INRS, « Travail sur écran. Risques pour la santé »"
     url: "https://www.inrs.fr/risques/travail-ecran/risques-sante.html"
-  - label: "HUANUO, « HUANUO SS6 Single Monitor Arm Mount »"
-    url: "https://www.huanuo.com/products/single-monitor-arm-mount-ss6"
+  - label: 'HUANUO, « HUANUO HNCM9 Single Monitor Mount for 13"-32" Screen »'
+    url: "https://www.huanuo.com/products/huanuo-extra-tall-desk-mount-13-32in-screens-35in-ultra-wide"
 faq:
   - question: "À quelle hauteur régler son écran ?"
     answer: "Le haut de l'écran doit arriver au niveau des yeux (un peu plus bas si tu portes des verres progressifs), à 50 à 70 cm environ, pour garder la nuque droite. Un bras articulé permet ce réglage précis, contrairement à un pied fixe."
