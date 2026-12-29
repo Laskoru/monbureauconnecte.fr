@@ -67,6 +67,7 @@ Les pannes d'imprimante se règlent rarement en changeant de matériel : la fich
 - **L'imprimante est détectée mais reste marquée « hors ligne »** : c'est souvent un réglage Windows 11 plutôt qu'une vraie coupure réseau. La marche à suivre est dans [imprimante hors ligne sous Windows 11](/articles/imprimante-hors-ligne-windows-11/).
 - **L'imprimante doit fonctionner sans ordinateur allumé à côté** : la plupart des modèles récents permettent d'imprimer directement depuis un téléphone ou une clé USB, mais la méthode exacte (et les formats de fichiers acceptés depuis une clé) dépend de la marque et du modèle. Le détail selon les fabricants est dans [une imprimante peut-elle fonctionner sans ordinateur](/articles/imprimante-sans-ordinateur/).
 - **Une seule cartouche est vide et l'impression est bloquée** : certains fabricants prévoient un mode d'impression en noir temporaire quand une cartouche couleur est vide, d'autres bloquent toute impression jusqu'au remplacement. Les règles par marque sont listées dans [une imprimante peut-elle fonctionner avec une seule cartouche](/articles/imprimer-avec-une-seule-cartouche/).
+- **Le voyant d'encre reste allumé alors que la cartouche Epson est toute neuve** : c'est presque toujours un ruban de protection oublié, une puce sale ou un mauvais enclenchement, pas une cartouche défectueuse. La procédure Epson complète est dans [Epson : le voyant d'encre clignote, cartouche neuve](/articles/epson-voyant-encre-clignote-cartouche-neuve/).
 
 ## SOS poste de travail : l'ordre des vérifications quand rien ne marche
 

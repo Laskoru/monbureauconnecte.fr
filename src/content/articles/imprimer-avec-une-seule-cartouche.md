@@ -57,7 +57,7 @@ Deux vérifications règlent la plupart des cas, d'après HP :
 1. **Le ruban adhésif de protection.** Une cartouche neuve porte un ruban plastique sur ses contacts. S'il reste en place, même en partie, l'imprimante ne voit pas la cartouche.
 2. **Les contacts électriques.** S'il n'y a plus de ruban, nettoie les contacts de la cartouche, en suivant la procédure du manuel de ton modèle.
 
-Canon donne le même avertissement dans l'autre sens : ne touche jamais les contacts ni les buses de la tête d'impression avec les doigts, sinon la machine risque de ne plus imprimer correctement.
+Canon donne le même avertissement dans l'autre sens : ne touche jamais les contacts ni les buses de la tête d'impression avec les doigts, sinon la machine risque de ne plus imprimer correctement. Côté Epson, la procédure complète pour une [cartouche neuve que le voyant d'encre refuse de reconnaître](/articles/epson-voyant-encre-clignote-cartouche-neuve/) ajoute la vérification du film perforé au bas de la cartouche.
 
 ## Epson : imprimer quand il manque une cartouche couleur
 
