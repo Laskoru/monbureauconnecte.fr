@@ -115,6 +115,7 @@ Le bon choix dépend surtout du nombre d'heures passées assis par jour et de la
 ## Pour aller plus loin
 
 - [Chaise sans accoudoirs pour petit espace](/articles/chaise-bureau-sans-accoudoirs-petit-espace/)
+- [Aménager un bureau d'angle en petit espace](/articles/bureau-angle-petit-espace/)
 - [Coussin lombaire pour chaise de bureau](/articles/coussin-lombaire-chaise-bureau/)
 - [Souris gaming pour le travail](/articles/souris-gaming-pour-le-travail/)
 - [Bien régler sa chaise et son écran](/articles/bien-regler-chaise-ecran-ergonomie-gratuite/)

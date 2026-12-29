@@ -41,7 +41,7 @@ Les marques ajoutent leur propre application (HP Smart chez HP, par exemple). Le
 
 ## Imprimer depuis son téléphone sans Wi-Fi : le Wi-Fi Direct
 
-Quand il n'y a pas de box, la réponse est le Wi-Fi Direct. Le guide HP le décrit ainsi : on peut lancer une impression sans fil depuis un ordinateur, un smartphone, une tablette ou un autre appareil compatible, sans passer par une connexion réseau sans fil.
+Quand il n'y a pas de box, ou que l'imprimante refuse justement de [rejoindre le wifi](/articles/imprimante-ne-se-connecte-pas-au-wifi/), la réponse est le Wi-Fi Direct. Le guide HP le décrit ainsi : on peut lancer une impression sans fil depuis un ordinateur, un smartphone, une tablette ou un autre appareil compatible, sans passer par une connexion réseau sans fil.
 
 Trois points à retenir, tous tirés de ce guide :
 

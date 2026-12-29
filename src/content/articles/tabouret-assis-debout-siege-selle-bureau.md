@@ -75,7 +75,7 @@ Ce n'est pas un gadget réservé aux passionnés d'ergonomie. C'est un compléme
 
 **Pour un dos déjà sensible** : mieux vaut introduire le tabouret progressivement, quelques dizaines de minutes par jour au départ, et continuer à alterner avec une vraie chaise ergonomique le reste du temps. Le mouvement permanent est bénéfique, mais il sollicite des muscles qui ne sont pas toujours habitués à cet effort.
 
-**Pour un bureau partagé ou un petit espace** : privilégier un modèle léger et facilement rangeable sous le plan de travail plutôt qu'un tabouret volumineux qui encombre en permanence.
+**Pour un bureau partagé ou un petit espace** : privilégier un modèle léger et facilement rangeable sous le plan de travail plutôt qu'un tabouret volumineux qui encombre en permanence. Les mêmes contraintes se retrouvent pour [aménager un bureau d'angle en petit espace](/articles/bureau-angle-petit-espace/) ou pour [choisir une chaise sans accoudoirs](/articles/chaise-bureau-sans-accoudoirs-petit-espace/).
 
 ## Ce qu'un tabouret assis-debout ne remplace pas
 

@@ -103,3 +103,4 @@ Pour un usage quotidien en télétravail, le panneau radiant avec thermostat res
 - [Ranger les câbles de son bureau](/articles/rangement-cables-bureau/)
 - [Caisson de rangement sous bureau](/articles/caisson-rangement-sous-bureau/)
 - [Le chauffe-tasse USB garde-t-il vraiment le café chaud ?](/articles/chauffe-tasse-usb-bureau/)
+- [Lampe de luminothérapie pour le bureau en hiver](/articles/lampe-luminotherapie-bureau-hiver/)

@@ -100,3 +100,4 @@ Les écouteurs à réduction de bruit ne remplacent pas totalement le casque, ma
 - [Casque à réduction de bruit pour le télétravail](/articles/casque-reduction-bruit-teletravail/)
 - [Casque filaire vs sans fil pour le télétravail](/articles/casque-filaire-vs-sans-fil-teletravail/)
 - [Micro USB pour visioconférence et podcast](/articles/micro-usb-visioconference-podcast/)
+- [Claviers mécaniques silencieux pour l'open space](/articles/claviers-mecaniques-silencieux/)

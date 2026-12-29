@@ -52,6 +52,7 @@ Un écran qui ne s'allume pas n'est pas forcément mort : câble, entrée vidéo
 
 - **Un port USB-C ne charge plus ou ne reconnaît plus l'écran branché dessus** : Microsoft rappelle que tous les ports USB-C d'un même PC ne font pas forcément la même chose, l'un gère la charge, l'autre l'affichage. Débranche tout hub intermédiaire pour brancher l'appareil directement sur le PC, essaie un autre port, et nettoie le port à l'air comprimé avant de soupçonner une panne. Liste des vérifications dans [port USB-C ne fonctionne plus](/articles/port-usb-c-ne-fonctionne-plus/).
 - **Le hub USB-C ou la station d'accueil ne suit plus (écran qui clignote, charge absente)** : vérifie la puissance et la norme du hub face au nombre d'écrans branchés, souvent la vraie cause derrière ces coupures. Comparatif des deux solutions dans [hub USB-C et station d'accueil](/articles/hub-usb-c-station-accueil/).
+- **La station d'accueil ne détecte pas l'écran branché dessus** : avant de soupçonner le moniteur, vérifie que le port USB-C utilisé gère bien le mode alternatif DisplayPort ou le Thunderbolt, pas seulement la charge. Diagnostic détaillé, Mac compris, dans [station d'accueil qui ne détecte pas l'écran](/articles/station-accueil-ne-detecte-pas-ecran/).
 
 ## Webcam et micro muets en visio
 
@@ -63,6 +64,7 @@ Un écran qui ne s'allume pas n'est pas forcément mort : câble, entrée vidéo
 Les pannes d'imprimante se règlent rarement en changeant de matériel : la fiche technique du modèle précis répond presque toujours à la question, bien avant un remplacement.
 
 - **L'imprimante ne rejoint pas le wifi, ou ne trouve pas le réseau** : avant de la débrancher, les vérifications communes à HP, Canon, Epson et Brother sont listées dans [imprimante ne se connecte pas au wifi](/articles/imprimante-ne-se-connecte-pas-au-wifi/).
+- **L'imprimante est détectée mais reste marquée « hors ligne »** : c'est souvent un réglage Windows 11 plutôt qu'une vraie coupure réseau. La marche à suivre est dans [imprimante hors ligne sous Windows 11](/articles/imprimante-hors-ligne-windows-11/).
 - **L'imprimante doit fonctionner sans ordinateur allumé à côté** : la plupart des modèles récents permettent d'imprimer directement depuis un téléphone ou une clé USB, mais la méthode exacte (et les formats de fichiers acceptés depuis une clé) dépend de la marque et du modèle. Le détail selon les fabricants est dans [une imprimante peut-elle fonctionner sans ordinateur](/articles/imprimante-sans-ordinateur/).
 - **Une seule cartouche est vide et l'impression est bloquée** : certains fabricants prévoient un mode d'impression en noir temporaire quand une cartouche couleur est vide, d'autres bloquent toute impression jusqu'au remplacement. Les règles par marque sont listées dans [une imprimante peut-elle fonctionner avec une seule cartouche](/articles/imprimer-avec-une-seule-cartouche/).
 

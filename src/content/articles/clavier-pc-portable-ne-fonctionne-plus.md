@@ -64,7 +64,7 @@ Appuie une fois sur **Inser** pour revenir à la normale. Dans Word, tu peux cou
 
 ## Pavé numérique et touches de fonction
 
-Les chiffres ne sortent pas du pavé numérique ? Vérifie le **Verr Num** : Asus le cite parmi les causes de caractères incorrects. Sur un portable sans voyant, le clavier à l'écran (commande osk) montre si la touche est active. Et si tu tapes beaucoup de chiffres sur un portable qui n'a pas de pavé, un [pavé numérique externe sans fil](/articles/pave-numerique-externe-sans-fil/) évite ces acrobaties.
+Les chiffres ne sortent pas du pavé numérique ? Vérifie le **Verr Num** : Asus le cite parmi les causes de caractères incorrects. Sur un portable sans voyant, le clavier à l'écran (commande osk) montre si la touche est active. Le détail des autres causes est dans [pavé numérique qui ne fonctionne plus](/articles/pave-numerique-ne-fonctionne-plus/). Et si tu tapes beaucoup de chiffres sur un portable qui n'a pas de pavé, un [pavé numérique externe sans fil](/articles/pave-numerique-externe-sans-fil/) évite ces acrobaties.
 
 Pour les touches F1 à F12 qui font autre chose que prévu (volume, luminosité), la touche **Fn** est en cause. Chez Asus, **Fn + Échap** active ou désactive le verrouillage des touches de fonction, et chaque raccourci dépend d'un utilitaire du fabricant (ASUS System Control Interface, ATKACPI selon les générations). Si ces raccourcis ne répondent plus après une mise à jour, réinstalle ces utilitaires depuis le site de la marque.
 

@@ -72,7 +72,7 @@ Quand Windows affiche « Les fonctionnalités de l'appareil USB peuvent être li
 3. Utiliser le port USB-C qui gère ce mode.
 4. Débrancher les autres appareils, car trop d'appareils en mode alternatif peuvent saturer le PC.
 
-Ces modes ne se règlent pas : Microsoft précise que l'appareil bascule tout seul dans le bon mode s'il est pris en charge. Si ton écran passe par un [hub USB-C ou une station d'accueil](/articles/hub-usb-c-station-accueil/), teste-le d'abord en direct. Et s'il reste noir, le guide sur le [deuxième écran non détecté](/articles/deuxieme-ecran-non-detecte-hdmi/) prend le relais.
+Ces modes ne se règlent pas : Microsoft précise que l'appareil bascule tout seul dans le bon mode s'il est pris en charge. Si ton écran passe par un [hub USB-C ou une station d'accueil](/articles/hub-usb-c-station-accueil/), teste-le d'abord en direct : c'est souvent elle, plutôt que le port, qui [ne détecte pas l'écran](/articles/station-accueil-ne-detecte-pas-ecran/). Et s'il reste noir en direct, le guide sur le [deuxième écran non détecté](/articles/deuxieme-ecran-non-detecte-hdmi/) prend le relais.
 
 ## Périphérique USB non reconnu : le code d'erreur
 
