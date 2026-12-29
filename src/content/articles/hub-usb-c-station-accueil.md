@@ -3,7 +3,7 @@ title: "Hub USB-C et station d'accueil : lequel choisir ?"
 seoTitle: "Hub USB-C ou station d'accueil : lequel choisir ?"
 description: "Hub USB-C ou station d'accueil ? La vraie différence (écrans, Ethernet, charge), le bon choix selon ton setup et le piège de compatibilité à éviter."
 pubDate: 2026-07-27
-updatedDate: 2026-10-27
+updatedDate: 2026-12-29
 author: "Hugo B."
 pinHook: "Tout brancher *d'un seul câble*"
 pinSub: "Le hub USB-C / station idéal."
@@ -42,7 +42,7 @@ sources:
     url: "https://support.apple.com/fr-fr/117373"
   - label: "Intel, « Technologie Thunderbolt™ : la connexion USB-C la plus rapide, la plus simple et la plus fiable »"
     url: "https://www.intel.fr/content/www/fr/fr/architecture-and-technology/thunderbolt/overview.html"
-  - label: "Anker France, « Hubs USB-C et stations d'accueil » (boutique officielle)"
+  - label: "Anker France, « Hubs et stations » (boutique officielle)"
     url: "https://www.anker.com/fr/collections/hubs"
   - label: "VESA, « DisplayPort over USB-C »"
     url: "https://www.displayport.org/displayport-over-usb-c/"
