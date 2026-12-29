@@ -6,7 +6,7 @@ updatedDate: 2026-12-29
 author: "Hugo B."
 keywords: ["epson voyant encre clignote cartouche neuve", "epson cartouche neuve non reconnue", "epson voyant encre reste allumé", "epson cartouche puce non reconnue"]
 category: "peripheriques"
-draft: true
+draft: false
 faq:
   - question: "Un voyant d'encre clignotant signifie-t-il la même chose qu'un voyant fixe chez Epson ?"
     answer: "Non. Sur les imprimantes Expression sans écran LCD, Epson précise qu'un voyant d'encre clignotant signale seulement une cartouche presque vide : tu peux continuer à imprimer. Un voyant fixe, lui, signale une cartouche vide, absente ou non reconnue, ce qui correspond au cas d'une cartouche neuve qui bloque l'imprimante."
