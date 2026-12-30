@@ -27,7 +27,7 @@ Les comparatifs (setup gaming, config PC, hub, caisson) ont chuté après la mis
 - [x] Imprimante hors ligne sous Windows 11 : que faire : file d'attente, pilote, réseau ; requête « imprimante hors ligne windows 11 » ; catégorie : peripheriques (conseil)
 - [x] Imprimante qui ne se connecte pas au wifi : les vérifications par marque ; requête « imprimante ne se connecte pas au wifi » ; catégorie : peripheriques (conseil)
 - [x] Epson : voyant encre qui clignote avec une cartouche neuve ; requête « epson voyant encre clignote cartouche neuve » ; catégorie : peripheriques (conseil)
-- [ ] Epson : tampon encreur en fin de vie, ce que ça veut dire ; requête « epson tampon encreur fin de vie » ; catégorie : peripheriques (conseil)
+- [x] Epson : tampon encreur en fin de vie, ce que ça veut dire ; requête « epson tampon encreur fin de vie » ; catégorie : peripheriques (conseil)
 - [ ] Canon erreur 5B00 : absorbeur d'encre plein, que faire ; requête « canon erreur 5b00 » ; catégorie : peripheriques (conseil)
 - [ ] Brother demande de remplacer le toner alors qu'il est neuf ; requête « brother remplacer toner alors que neuf » ; catégorie : peripheriques (conseil)
 - [ ] Imprimante qui ne prend plus le papier : rouleaux, format, bac ; requête « imprimante ne prend plus le papier » ; catégorie : peripheriques (conseil)
