@@ -1,6 +1,6 @@
 ---
 title: "Port USB-C ne fonctionne plus : que vérifier ?"
-seoTitle: "Port USB-C qui ne marche plus : charge, écran, port lâche"
+seoTitle: "Port USB-C qui ne fonctionne plus : que vérifier ?"
 description: "Ton port USB-C ne marche plus ? Redémarrage, charge qui ne passe plus, poussière à nettoyer, port trop lâche, écran non reconnu : quoi vérifier."
 pubDate: 2026-10-15
 updatedDate: 2026-10-27

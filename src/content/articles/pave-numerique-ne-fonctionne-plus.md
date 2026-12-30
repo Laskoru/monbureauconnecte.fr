@@ -1,5 +1,6 @@
 ---
 title: "Pavé numérique ne fonctionne plus : les solutions"
+seoTitle: "Pavé numérique qui ne fonctionne pas : 4 causes et solutions"
 description: "Pavé numérique ne fonctionne plus : Verr Num, touches souris activées par erreur, touche Fn sur portable et pilote à vérifier avant de changer de clavier."
 pubDate: 2026-10-27
 updatedDate: 2026-10-27

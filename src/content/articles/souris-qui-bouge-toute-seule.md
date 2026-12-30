@@ -1,6 +1,6 @@
 ---
 title: "Souris qui bouge toute seule : causes et solutions"
-seoTitle: "Souris qui bouge toute seule : capteur, piles, pavé tactile"
+seoTitle: "Souris qui bouge toute seule : pourquoi et comment l'arrêter"
 description: "Ta souris bouge seule ou le curseur saute ? Capteur ou surface, piles et récepteur, pavé tactile du portable, vitesse du pointeur : quoi vérifier."
 pubDate: 2026-10-15
 updatedDate: 2026-12-28

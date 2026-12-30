@@ -180,6 +180,8 @@ const jsonLdBlocks = [organizationSchema, websiteSchema, ...(jsonLd ? (Array.isA
       </script>
     )}
     <script is:inline>document.documentElement.classList.add('js')</script>
+    {/* Vercel Web Analytics : mesure d'audience sans cookie ni identifiant, chargée pour tous les visiteurs. */}
+    <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body>
     <Header />

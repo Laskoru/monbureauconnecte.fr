@@ -1,6 +1,6 @@
 ---
 title: "Une imprimante peut-elle fonctionner avec une seule cartouche ?"
-seoTitle: "Imprimante avec une seule cartouche : est-ce possible ?"
+seoTitle: "Imprimer avec une seule cartouche : HP, Epson, Canon"
 description: "Une imprimante peut-elle fonctionner avec une seule cartouche ? Mode cartouche unique HP, noir temporaire Epson, règle Canon : l'avis des fabricants."
 pubDate: 2026-10-15
 updatedDate: 2026-10-15
