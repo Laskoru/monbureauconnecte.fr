@@ -10,6 +10,7 @@
 // aussi en FAQPage JSON-LD) et une balise <title> courte (`seoTitle`).
 
 import ergonomieBureauBody from './guide-bodies/ergonomie-bureau.md?raw';
+import teletravailBody from './guide-bodies/teletravail.md?raw';
 
 export interface Guide {
   slug: string;
@@ -28,15 +29,25 @@ export const guides: Guide[] = [
     slug: 'teletravail',
     icon: '🏠',
     title: 'Bien s’équiper pour le télétravail',
+    seoTitle: 'Télétravail : quel écran choisir, quel matériel',
     description:
-      'Équiper un poste de télétravail confortable et efficace : bureau, image et son en visio, connectique et éclairage.',
+      "Équiper un poste de télétravail : quel écran choisir, bureau, image et son en visio, connectique et éclairage.",
     intro: [
       "Travailler depuis chez soi demande un peu plus qu'un ordinateur portable posé sur la table de la cuisine. Un poste de télétravail bien pensé, c'est moins de fatigue en fin de journée, des visioconférences où l'on vous voit et vous entend clairement, et un espace qui se range en quelques secondes quand la journée est finie.",
-      "Ce guide rassemble nos comparatifs les plus utiles pour bâtir un poste complet, étape par étape : de quoi alterner assis et debout, une image et un son nets pour les réunions, la bonne connectique pour tout brancher d'un seul câble (<a href='/articles/hub-usb-c-station-accueil/'>hub USB-C ou station d'accueil</a>), et un éclairage qui ménage les yeux. Pas besoin de tout acheter d'un coup : commence par ce qui te gêne le plus au quotidien.",
+      "Ce guide rassemble nos comparatifs les plus utiles pour bâtir un poste complet, étape par étape : l'écran (taille, distance, connectique), de quoi alterner assis et debout, une image et un son nets pour les réunions, la bonne connectique pour tout brancher d'un seul câble (<a href='/articles/hub-usb-c-station-accueil/'>hub USB-C ou station d'accueil</a>), et un éclairage qui ménage les yeux. Pas besoin de tout acheter d'un coup : commence par ce qui te gêne le plus au quotidien.",
+    ],
+    body: teletravailBody,
+    faq: [
+      {
+        question: 'Quel écran choisir pour le télétravail ?',
+        answer:
+          "Un écran dont la distance et la hauteur se règlent correctement compte plus que la taille : l'INRS recommande 50 à 70 cm entre les yeux et l'écran, haut de l'écran au niveau des yeux ou juste en dessous. La diagonale se choisit ensuite selon l'activité (bureautique, montage, plusieurs fenêtres ouvertes). Pour un portable relié à un écran externe, une entrée USB-C compatible DisplayPort simplifie le branchement : image, données et jusqu'à 100 W d'alimentation sur un seul câble.",
+      },
     ],
     articles: [
       'bureau-assis-debout-electrique',
       'support-ordinateur-portable-ergonomique',
+      'bras-support-ecran-articule',
       'webcams-1080p-vs-4k',
       'casque-reduction-bruit-teletravail',
       'micro-usb-visioconference-podcast',

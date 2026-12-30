@@ -118,3 +118,4 @@ Associé à un clavier et une souris externes, un support ordinateur portable tr
 - [Écran PC qui devient noir par intermittence : le diagnostic](/articles/ecran-pc-noir-par-intermittence/)
 - [L'ergonomie au bureau](/guides/ergonomie-bureau/)
 - [Clavier ne fonctionne plus sur PC portable : les solutions](/articles/clavier-pc-portable-ne-fonctionne-plus/)
+- [Quel écran choisir pour le télétravail](/guides/teletravail/)
