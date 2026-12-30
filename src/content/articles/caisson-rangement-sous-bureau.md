@@ -97,3 +97,4 @@ Le caisson de rangement sous bureau est une solution simple pour dégager un pla
 - [Ranger les câbles de son bureau](/articles/rangement-cables-bureau/)
 - [Bureau assis-debout électrique](/articles/bureau-assis-debout-electrique/)
 - [Bras support d'écran articulé](/articles/bras-support-ecran-articule/)
+- [Petit bureau : gagner de la place et ranger](/guides/petit-bureau-rangement/)

@@ -11,6 +11,7 @@
 
 import ergonomieBureauBody from './guide-bodies/ergonomie-bureau.md?raw';
 import teletravailBody from './guide-bodies/teletravail.md?raw';
+import petitBureauRangementBody from './guide-bodies/petit-bureau-rangement.md?raw';
 
 export interface Guide {
   slug: string;
@@ -175,10 +176,18 @@ export const guides: Guide[] = [
     icon: '📦',
     title: 'Petit bureau : gagner de la place et ranger',
     description:
-      "Bureau étroit et encombré ? Le guide pour libérer le plateau et travailler au calme sur un petit espace : format compact, rangement et gestion des câbles.",
+      "Bureau petit espace : quelle taille viser, comment libérer le plateau et travailler au calme. Format compact, rangement et gestion des câbles.",
     intro: [
       "Sur un petit bureau, chaque centimètre compte. Un plateau encombré, des câbles qui pendent et un clavier trop large finissent par gêner la souris, la concentration et l'envie de s'y installer. Le problème n'est pas la taille du bureau, mais la façon dont l'espace est occupé.",
       "L'idée : choisir du matériel qui prend moins de place, sortir le superflu du plateau et discipliner les câbles une bonne fois. Ce guide réunit nos comparatifs orientés gain de place (format compact, rangement sous le bureau, connectique tout-en-un) pour transformer un coin étroit en poste net et agréable.",
+    ],
+    body: petitBureauRangementBody,
+    faq: [
+      {
+        question: 'Quelle taille de bureau choisir pour un petit espace ?',
+        answer:
+          "L'INRS recommande un plan de travail de 80 cm de profondeur et 160 cm de largeur minimum pour un poste sur écran, mais cette largeur se réduit rarement sans problème sur un petit espace : garde la profondeur (elle fixe la distance à l'écran) et compense le manque de largeur en sortant du plateau tout ce qui peut aller ailleurs (câbles, imprimante, dossiers).",
+      },
     ],
     articles: [
       'chaise-bureau-sans-accoudoirs-petit-espace',

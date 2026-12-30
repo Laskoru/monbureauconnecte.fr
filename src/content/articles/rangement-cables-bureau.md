@@ -115,3 +115,4 @@ Le rangement des câbles n'a rien d'un détail cosmétique : un bureau dégagé 
 - [Hub USB-C / station d'accueil](/articles/hub-usb-c-station-accueil/)
 - [Bureau assis-debout électrique](/articles/bureau-assis-debout-electrique/)
 - [Une imprimante peut-elle fonctionner avec une seule cartouche ?](/articles/imprimer-avec-une-seule-cartouche/)
+- [Petit bureau : gagner de la place et ranger](/guides/petit-bureau-rangement/)

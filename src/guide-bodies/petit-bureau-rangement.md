@@ -1,0 +1,7 @@
+## Quelle taille de bureau pour un petit espace
+
+L'INRS recommande un plan de travail d'une **profondeur de 80 cm et d'une largeur minimale de 160 cm** pour un poste sur écran, à adapter selon le matériel réellement posé dessus (un ou plusieurs écrans, imprimante, dossiers). Sur un petit espace, ce repère de largeur est rarement tenable : mieux vaut alors garder la profondeur (elle conditionne la distance à l'écran) et accepter une largeur plus courte, en libérant le plateau de tout ce qui peut aller ailleurs.
+
+Le superflu à sortir du plateau en premier : les câbles qui traînent, l'imprimante, les dossiers papier. Un [hub USB-C ou une station d'accueil](/articles/hub-usb-c-station-accueil/) regroupe les branchements en un seul câble, un [caisson de rangement sous le bureau](/articles/caisson-rangement-sous-bureau/) récupère la hauteur sous le plateau plutôt que sa surface, et un passe-câbles ou une goulotte (voir notre [guide du rangement des câbles](/articles/rangement-cables-bureau/)) évite l'amas visuel qui fait paraître l'espace plus encombré qu'il ne l'est.
+
+Pour le clavier, un modèle **sans pavé numérique** (format TKL) gagne en moyenne plusieurs centimètres de largeur par rapport à un clavier complet, de quoi rapprocher la souris du corps et libérer de la place à côté. Si le bureau ne peut vraiment pas s'agrandir, un [tapis de souris XXL](/articles/tapis-souris-xxl-bureau/) uniformise au moins visuellement l'espace de travail et évite de juxtaposer plusieurs petits tapis.
