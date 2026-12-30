@@ -19,6 +19,7 @@ import Icon from '../components/Icon.astro';
 import Newsletter from '../components/Newsletter.astro';
 import { frenchNbsp } from '../lib/typo';
 import { mesuresProduit } from '../lib/mesures';
+import { guides } from '../guides';
 
 interface Heading { depth: number; slug: string; text: string }
 interface FaqItem { question: string; answer: string }
@@ -58,6 +59,8 @@ const {
   keywords = [], products = [], headings = [], readingMinutes, faq = [], comparison,
   interactiveGuide, howto, sources = [], topPick, hasAmazonLinks = false,
 } = Astro.props;
+// Guides qui regroupent cet article : lien retour vers la page pilier.
+const memberGuides = guides.filter((g) => g.articles.includes(slug));
 const hasProducts = siteConfig.amazon.enabled && products.length > 0;
 const hasAffiliateLinks = hasProducts || Boolean(topPick) || hasAmazonLinks;
 
@@ -246,6 +249,7 @@ const breadcrumbItems = [{ label: 'Accueil', href: '/' }, ...(categoryInfo ? [{ 
           )}
           <div class="rail-box">
             <p class="rail-box__title">Régler ton poste</p>
+            {memberGuides.map((g) => <a href={`/guides/${g.slug}/`}><Icon name="map" size={18} /> {g.title}</a>)}
             <a href="/calculateur-hauteur-bureau/"><Icon name="ruler" size={18} /> Calculer ma hauteur de bureau</a>
             <a href="/poste-de-travail-ideal/"><Icon name="posture" size={18} /> Le poste de travail idéal</a>
             <a href="/checklist-bureau-ergonomique/"><Icon name="checklist" size={18} /> Checklist ergonomie</a>
