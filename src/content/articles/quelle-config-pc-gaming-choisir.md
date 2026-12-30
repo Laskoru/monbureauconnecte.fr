@@ -105,6 +105,7 @@ Choisir une config PC gaming n'a rien de sorcier une fois la hiérarchie posée 
 
 ## Pour aller plus loin
 
+- [Setup complet : les pièces maîtresses d'un poste haut de gamme](/budget/setup-complet/)
 - [Guide PC gaming interactif (configs par budget)](/guide-pc-gaming/)
 - [Combien coûte vraiment un setup gaming complet ?](/articles/cout-reel-setup-gaming-complet/)
 - [Quelle chaise gaming choisir ?](/articles/meilleures-chaises-gaming/)

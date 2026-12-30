@@ -111,6 +111,7 @@ Pour la partie machine, commence par notre [guide config PC gaming par budget](/
 
 ## Pour aller plus loin
 
+- [Setup complet : les pièces maîtresses d'un poste haut de gamme](/budget/setup-complet/)
 - [Quelle config PC gaming choisir ? (par budget)](/articles/quelle-config-pc-gaming-choisir/)
 - [Guide PC gaming interactif](/guide-pc-gaming/)
 - [Quelle chaise gaming choisir ?](/articles/meilleures-chaises-gaming/)

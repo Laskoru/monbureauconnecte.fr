@@ -114,6 +114,7 @@ Le bon choix dépend surtout du nombre d'heures passées assis par jour et de la
 
 ## Pour aller plus loin
 
+- [Setup complet : les pièces maîtresses d'un poste haut de gamme](/budget/setup-complet/)
 - [Chaise sans accoudoirs pour petit espace](/articles/chaise-bureau-sans-accoudoirs-petit-espace/)
 - [Aménager un bureau d'angle en petit espace](/articles/bureau-angle-petit-espace/)
 - [Coussin lombaire pour chaise de bureau](/articles/coussin-lombaire-chaise-bureau/)
