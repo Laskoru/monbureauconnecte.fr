@@ -50,6 +50,8 @@ faq:
     answer: "Le similicuir est facile à nettoyer et a du style, mais il respire peu et peut coller par forte chaleur. Le tissu est plus respirant et confortable sur de longues sessions, au prix d'un entretien un peu plus délicat. Pour 8 h par jour dans une pièce chaude, le tissu prend souvent l'avantage."
 ---
 
+Pour choisir une chaise gaming, regarde d'abord le soutien lombaire réglable en hauteur et les accoudoirs 4D : ce sont eux qui protègent le dos et les épaules sur de longues sessions. Vérifie ensuite que le vérin est certifié, que la charge maximale laisse de la marge, et prends un tissu respirant si tu y passes tes journées. Le style vient après.
+
 ## Pourquoi le choix d'une chaise gaming compte vraiment
 
 Passer plusieurs heures par jour assis, que ce soit pour jouer ou en télétravail, a un impact direct sur le dos et la posture. Une chaise gaming ou de bureau mal adaptée entraîne fatigue, tensions dans le bas du dos et perte de concentration en fin de journée. Une bonne chaise gaming n'est pas qu'un objet de style : c'est un **investissement dans le confort quotidien**, souvent pour plusieurs années d'usage intensif. C'est aussi l'un des postes à ne pas brader dans le budget global d'un setup : le détail est dans notre article sur le [coût réel d'un setup gaming complet](/articles/cout-reel-setup-gaming-complet/).

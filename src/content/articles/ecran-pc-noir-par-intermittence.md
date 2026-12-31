@@ -45,7 +45,7 @@ C'est la première vérification que recommande Microsoft, et la plus rapide. Un
 
 Deux tests suffisent : essaie un autre câble (même un câble emprunté quelques minutes), et branche l'écran sur un autre port vidéo de l'ordinateur si plusieurs sorties sont disponibles. Si les coupures disparaissent avec un autre câble ou un autre port, le diagnostic s'arrête là.
 
-Un adaptateur entre deux normes différentes (USB-C vers HDMI, DisplayPort vers HDMI) mérite une attention particulière : les adaptateurs passifs, sans puce de conversion, ne fonctionnent pas de façon fiable au-delà d'une certaine résolution ou fréquence, et se manifestent justement par des coupures intermittentes plutôt que par une absence totale de signal. Un adaptateur actif, plus cher mais fiable, ou un câble natif dans la bonne norme, règlent généralement ce cas précis.
+Un adaptateur entre deux normes différentes (USB-C vers HDMI, DisplayPort vers HDMI) mérite une attention particulière : les adaptateurs passifs, sans puce de conversion, ne fonctionnent pas de façon fiable au-delà d'une certaine résolution ou fréquence, et se manifestent justement par des coupures intermittentes plutôt que par une absence totale de signal. Un adaptateur actif, plus cher mais fiable, ou un câble natif dans la bonne norme, règlent généralement ce cas précis. Si l'écran ne s'allume plus du tout en HDMI, c'est un autre diagnostic : [l'écran qui ne détecte pas le HDMI](/articles/deuxieme-ecran-non-detecte-hdmi/).
 
 ## Le pilote graphique, la cause la plus fréquente ensuite
 
