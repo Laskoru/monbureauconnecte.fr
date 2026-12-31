@@ -75,7 +75,9 @@ const saisonLede = blackFriday && cadeaux
   : blackFriday
     ? "Le Black Friday approche : ce qui vaut la peine d'attendre, et ce qui n'y gagne presque rien."
     : "Les fêtes approchent : des idées cadeaux utiles pour le bureau et le jeu, classées par budget.";
-const latest = sorted.filter((a) => !refSlugs.includes(a.id) && !saisonIds.has(a.id)).slice(0, 3);
+// Les plus lues : pages qui reçoivent le plus de visites depuis Google (Search Console, audit SEO du 30/12/2026).
+const popular = ['pave-numerique-ne-fonctionne-plus', 'ecran-pc-noir-par-intermittence', 'imprimante-sans-ordinateur'].map((s) => sorted.find((a) => a.id === s)).filter((a): a is NonNullable<typeof a> => Boolean(a));
+const latest = sorted.filter((a) => !refSlugs.includes(a.id) && !saisonIds.has(a.id) && !popular.includes(a)).slice(0, 3);
 
 const tools = [
   { icon: 'ruler', title: 'Calculateur de hauteur de bureau', desc: 'Plateau, siège et écran selon ta taille.', href: '/calculateur-hauteur-bureau/' },
@@ -231,6 +233,18 @@ const faqs = [
           </div>
         </div>
         <div class="grid3">{deSaison.map((a) => <ArticleCard article={a} />)}</div>
+      </div>
+    </section>
+  )}
+
+  <!-- ═══ LES PLUS LUS ═══ -->
+  {popular.length > 0 && (
+    <section class="section section--tight" aria-labelledby="populaires-titre">
+      <div class="wide">
+        <div class="section__head">
+          <h2 id="populaires-titre" class="section__title">Les plus lus</h2>
+        </div>
+        <div class="grid3">{popular.map((a) => <ArticleCard article={a} />)}</div>
       </div>
     </section>
   )}
