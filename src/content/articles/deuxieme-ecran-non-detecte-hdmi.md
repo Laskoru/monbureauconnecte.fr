@@ -53,7 +53,7 @@ Pour travailler avec deux écrans, c'est **Étendre** qu'il te faut. Si ton PC �
 
 Quand l'écran n'apparaît même pas dans la liste, force Windows à le chercher. Sous Windows 11, ouvre **Paramètres > Système > Affichage**, déplie **Plusieurs écrans** et clique sur **Détecter**. Sous Windows 10, le chemin est le même, avec une section nommée Plusieurs moniteurs.
 
-Si rien ne bouge, Microsoft recommande de débrancher tout ce qui n'est pas indispensable entre le PC et l'écran : station d'accueil, dongle, adaptateur. Branche l'écran en direct, avec un seul câble. Si tu passes d'habitude par un [hub USB-C ou une station d'accueil](/articles/hub-usb-c-station-accueil/), ce test dit tout de suite si l'intermédiaire est en cause.
+Si rien ne bouge, Microsoft recommande de débrancher tout ce qui n'est pas indispensable entre le PC et l'écran : station d'accueil, dongle, adaptateur. Branche l'écran en direct, avec un seul câble. Si tu passes d'habitude par un [hub USB-C ou une station d'accueil](/articles/hub-usb-c-station-accueil/), ce test dit tout de suite si l'intermédiaire est en cause. Si c'est le cas, suis notre diagnostic [station d'accueil qui ne détecte pas l'écran](/articles/station-accueil-ne-detecte-pas-ecran/).
 
 Essaie aussi un autre port vidéo du PC (autre HDMI, DisplayPort, DVI) quand il y en a plusieurs.
 
