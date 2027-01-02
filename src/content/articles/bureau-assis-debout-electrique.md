@@ -97,7 +97,7 @@ Un bureau qui **tremble** dès qu'on tape au clavier en position haute est un bu
 
 Deux façons d'acheter. Le **bureau complet** (cadre + plateau) est prêt à l'emploi et esthétiquement cohérent, le choix simple pour la plupart des gens. Le **cadre seul** (le piètement motorisé, sans plateau) permet de réutiliser un beau plateau que tu possèdes déjà ou d'en choisir un sur mesure ; c'est plus flexible mais il faut être à l'aise pour percer et fixer le plateau soi-même. Pour un premier achat, prends un ensemble complet.
 
-## Électrique, manuel ou alternatives ?
+## Électrique (motorisé), manuel ou alternatives ?
 
 | Solution | Pour qui | Limite principale |
 | --- | --- | --- |
