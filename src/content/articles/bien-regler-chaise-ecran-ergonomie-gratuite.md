@@ -82,9 +82,9 @@ Une fois ces réglages gratuits en place, certains inconforts précis peuvent ju
 
 ## Le cas du portable : le piège ergonomique n°1
 
-Si tu travailles sur un **ordinateur portable** posé à plat sur le bureau, aucun réglage ne te sauvera : l'écran et le clavier sont solidaires, donc tu ne peux pas avoir **à la fois** l'écran au niveau des yeux **et** les mains à bonne hauteur. Baisser l'écran pour taper courbe la nuque ; le remonter éloigne le clavier. C'est un compromis perdant, très courant sans qu'on s'en aperçoive.
+Si tu travailles sur un **ordinateur portable** posé à plat sur le bureau, aucun réglage ne te sauvera : l'écran et le clavier sont solidaires, donc tu ne peux pas avoir à la fois l'écran au niveau des yeux et les mains à bonne hauteur. Baisser l'écran pour taper courbe la nuque ; le remonter éloigne le clavier. C'est un compromis perdant, très courant sans qu'on s'en aperçoive.
 
-La solution est gratuite ou presque : **surélève l'écran** (une pile de livres, une boîte, ou un [support pour portable](/articles/support-ordinateur-portable-ergonomique/)) pour amener son haut au niveau des yeux, **et** ajoute un **clavier et une souris externes** posés à bonne hauteur. Tu retrouves alors la même ergonomie qu'un poste fixe : regard droit, avant-bras posés. C'est de loin le geste le plus rentable pour qui vit sur un portable, et il ne coûte souvent rien de plus que ce qu'on a déjà dans un tiroir. Sans ça, tous les autres réglages restent bridés par la contrainte de départ.
+La solution est gratuite ou presque : **surélève l'écran** (une pile de livres, une boîte, ou un [support pour portable](/articles/support-ordinateur-portable-ergonomique/)) pour amener son haut au niveau des yeux, et ajoute un clavier et une souris externes posés à bonne hauteur. Tu retrouves alors la même ergonomie qu'un poste fixe : regard droit, avant-bras posés. C'est de loin le geste le plus rentable pour qui vit sur un portable, et il ne coûte souvent rien de plus que ce qu'on a déjà dans un tiroir. Sans ça, tous les autres réglages restent bridés par la contrainte de départ.
 
 ## Les réglages à revoir, dans l'ordre
 

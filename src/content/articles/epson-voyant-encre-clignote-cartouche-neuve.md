@@ -25,7 +25,7 @@ Si le **voyant d'encre d'une imprimante Epson clignote alors que tu viens d'inst
 
 ## Clignotant ou fixe : deux signaux différents
 
-Sur les modèles Expression sans écran LCD, Epson distingue clairement les deux états. Un **voyant qui clignote** signale une cartouche presque vide : l'impression continue normalement, et c'est juste une alerte pour préparer la suivante. Un **voyant fixe**, en revanche, signale une cartouche vide, absente, ou non reconnue par l'imprimante, ce qui correspond au cas d'une cartouche flambant neuve qui bloque tout dès l'installation.
+Sur les modèles Expression sans écran LCD, Epson distingue clairement les deux états. Un **voyant qui clignote** signale une cartouche presque vide : l'impression continue normalement, et c'est juste une alerte pour préparer la suivante. Un voyant fixe, en revanche, signale une cartouche vide, absente, ou non reconnue par l'imprimante, ce qui correspond au cas d'une cartouche flambant neuve qui bloque tout dès l'installation.
 
 ## La procédure Epson, dans l'ordre
 
@@ -48,7 +48,7 @@ Quand toutes ces vérifications ont été faites et que le problème persiste av
 
 Si le voyant reste allumé ou que l'erreur persiste malgré une seconde cartouche d'origine neuve, bien installée et aux contacts propres, Epson est clair : le problème vient alors probablement de l'imprimante elle-même, et il faut contacter son service d'assistance plutôt que de continuer à racheter des cartouches.
 
-## Ce qu'il faut retenir
+## Si la cartouche n'est toujours pas reconnue
 
 Une cartouche Epson neuve qui ne s'allume pas correctement n'est presque jamais une cartouche défectueuse : vérifie d'abord le ruban de protection, la puce, les contacts et le perçage du film, dans cet ordre, avant d'envisager un remplacement.
 
@@ -57,4 +57,4 @@ Une cartouche Epson neuve qui ne s'allume pas correctement n'est presque jamais 
 - Puce verte et contacts dorés propres ?
 - Film du bas bien perforé ?
 
-Si les quatre points sont cochés et que le voyant reste fixe, passe à la cartouche de rechange, puis au support Epson. Si après tout ça le voyant reste fixe avec une cartouche d'origine neuve, le problème est du côté de l'imprimante, pas de la cartouche. Pour les autres pannes fréquentes du poste de travail, le [guide SOS poste de travail](/articles/sos-poste-de-travail-guide-depannage/) classe les symptômes par appareil, notre article sur [imprimer avec une seule cartouche](/articles/imprimer-avec-une-seule-cartouche/) détaille les règles par marque quand il n'en reste vraiment plus qu'une, et si le souci touche la connexion plutôt que l'encre, [imprimante qui ne se connecte pas au wifi](/articles/imprimante-ne-se-connecte-pas-au-wifi/) reprend les vérifications par marque. Si c'est plutôt un message de [tampon encreur en fin de vie](/articles/epson-tampon-encreur-fin-de-vie/) qui bloque l'impression, la cause et la procédure Epson sont différentes de celles d'une cartouche mal reconnue.
+Si les quatre points sont cochés et que le voyant reste fixe, passe à la cartouche de rechange, puis au support Epson. Si après tout ça le voyant reste fixe avec une cartouche d'origine neuve, le problème est du côté de l'imprimante, pas de la cartouche. Pour les autres pannes fréquentes du poste de travail, le [guide SOS poste de travail](/articles/sos-poste-de-travail-guide-depannage/) classe les symptômes par appareil, notre article sur [imprimer avec une seule cartouche](/articles/imprimer-avec-une-seule-cartouche/) détaille les règles par marque quand il n'en reste plus qu'une, et si le souci touche la connexion plutôt que l'encre, [imprimante qui ne se connecte pas au wifi](/articles/imprimante-ne-se-connecte-pas-au-wifi/) reprend les vérifications par marque. Si c'est plutôt un message de [tampon encreur en fin de vie](/articles/epson-tampon-encreur-fin-de-vie/) qui bloque l'impression, la cause et la procédure Epson sont différentes de celles d'une cartouche mal reconnue.

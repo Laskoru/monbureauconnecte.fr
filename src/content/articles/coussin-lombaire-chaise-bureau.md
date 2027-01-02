@@ -63,7 +63,7 @@ C'est un accessoire particulièrement pertinent pour deux profils : les personne
 
 ![Personne assise, bas du dos soutenu contre le dossier d'une chaise ergonomique](/covers/coussin-lombaire-chaise-bureau-inbody.webp)
 
-## Les critères qui font vraiment la différence
+## Fermeté, fixation et hauteur du coussin
 
 - **La forme et la courbure** : un coussin trop plat n'apporte presque rien ; il faut une courbure marquée qui épouse réellement le creux lombaire, généralement plus prononcée au centre et plus fine sur les bords.
 - **Le système de fixation** : des sangles réglables qui passent derrière le dossier évitent que le coussin glisse ou tombe dès qu'on change de position, contrairement à un simple coussin posé sans attache.
@@ -72,7 +72,7 @@ C'est un accessoire particulièrement pertinent pour deux profils : les personne
 - **La housse respirante et lavable** : contre le dossier, cette zone chauffe et transpire plus qu'ailleurs ; une housse en mesh amovible et lavable évite l'inconfort et les mauvaises odeurs sur la durée.
 - **La compatibilité avec le dossier** : un dossier très incurvé ou très étroit (certaines chaises gaming, par exemple) peut rendre la fixation par sangles plus difficile ; vérifier la forme du dossier avant d'acheter évite une déception à la réception.
 
-## Comment choisir selon ton usage
+## Chaise basique, fauteuil ou voiture
 
 **Pour une gêne légère ou en prévention** : un [modèle standard en mousse à mémoire de forme](https://www.amazon.fr/s?k=fellowes+support+lombaire+memoire+de+forme&tag=monbureauconnecte0d-21), avec une courbure modérée, suffit largement. Pas besoin de viser le maintien le plus ferme si le dos ne réclame pas encore un soutien marqué.
 
@@ -88,7 +88,7 @@ Un coussin lombaire corrige un problème de soutien ponctuel, pas l'ensemble d'u
 Il vaut aussi la peine de vérifier, avant d'ajouter un coussin, que le dossier de la chaise permet déjà un réglage d'inclinaison correct : sur certains sièges, redresser légèrement le dossier ou ajuster sa profondeur d'assise règle une partie du problème sans accessoire supplémentaire. Le coussin lombaire vient en complément de ces réglages, pas à leur place.
 
 > **L'essentiel à retenir**
-> La plupart des chaises ont un dossier trop plat qui laisse le bas du dos s'affaisser. Un bon coussin lombaire comble ce creux, à condition d'avoir une **courbure vraiment marquée**, des **sangles** qui l'empêchent de glisser, et une **mousse dense** (adaptée à l'intensité de ta gêne). Adaptation **progressive** les premiers jours. Et souviens-toi : il complète un bon réglage de poste, il ne le remplace pas.
+> La plupart des chaises ont un dossier trop plat qui laisse le bas du dos s'affaisser. Un bon coussin lombaire comble ce creux, à condition d'avoir une courbure marquée, des sangles qui l'empêchent de glisser, et une mousse dense (adaptée à l'intensité de ta gêne). Adaptation progressive les premiers jours. Et souviens-toi : il complète un bon réglage de poste, il ne le remplace pas.
 
 ## Avant d'investir dans un nouveau siège
 

@@ -30,7 +30,7 @@ sources:
 
 SOS poste de travail : quand un périphérique, un écran ou une imprimante arrête de répondre, le bon réflexe dépend du symptôme exact. Ce guide classe les pannes les plus fréquentes du bureau par appareil, avec le premier geste à tenter avant de penser au remplacement, et la fiche détaillée pour aller plus loin.
 
-Changer un périphérique avant d'avoir identifié la vraie cause coûte souvent plus cher que nécessaire : une souris ou un clavier remplacé pour rien, un câble jeté alors que c'était le port qui posait problème. Le classement ci-dessous part du symptôme, pas de l'appareil, pour aller directement au bon réflexe.
+Changer un périphérique avant d'avoir identifié la cause coûte souvent plus cher que nécessaire : une souris ou un clavier remplacé pour rien, un câble jeté alors que c'était le port qui posait problème. Le classement ci-dessous part du symptôme, pas de l'appareil, pour aller directement au bon réflexe.
 
 ## Souris et clavier qui ne répondent plus
 
@@ -51,7 +51,7 @@ Un écran qui ne s'allume pas n'est pas forcément mort : câble, entrée vidéo
 ## USB-C, hub et connectique qui lâchent
 
 - **Un port USB-C ne charge plus ou ne reconnaît plus l'écran branché dessus** : Microsoft rappelle que tous les ports USB-C d'un même PC ne font pas forcément la même chose, l'un gère la charge, l'autre l'affichage. Débranche tout hub intermédiaire pour brancher l'appareil directement sur le PC, essaie un autre port, et nettoie le port à l'air comprimé avant de soupçonner une panne. Liste des vérifications dans [port USB-C ne fonctionne plus](/articles/port-usb-c-ne-fonctionne-plus/).
-- **Le hub USB-C ou la station d'accueil ne suit plus (écran qui clignote, charge absente)** : vérifie la puissance et la norme du hub face au nombre d'écrans branchés, souvent la vraie cause derrière ces coupures. Comparatif des deux solutions dans [hub USB-C et station d'accueil](/articles/hub-usb-c-station-accueil/).
+- **Le hub USB-C ou la station d'accueil ne suit plus (écran qui clignote, charge absente)** : vérifie la puissance et la norme du hub face au nombre d'écrans branchés, souvent la cause derrière ces coupures. Comparatif des deux solutions dans [hub USB-C et station d'accueil](/articles/hub-usb-c-station-accueil/).
 - **La station d'accueil ne détecte pas l'écran branché dessus** : avant de soupçonner le moniteur, vérifie que le port USB-C utilisé gère bien le mode alternatif DisplayPort ou le Thunderbolt, pas seulement la charge. Diagnostic détaillé, Mac compris, dans [station d'accueil qui ne détecte pas l'écran](/articles/station-accueil-ne-detecte-pas-ecran/).
 
 ## Webcam et micro muets en visio

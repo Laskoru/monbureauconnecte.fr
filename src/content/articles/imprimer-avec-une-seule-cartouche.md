@@ -27,7 +27,7 @@ sources:
     url: "https://ij.manual.canon/ij/webmanual/Manual/M/MG2500%20series/FR/BG/bg-ink1000.html"
 ---
 
-Une imprimante peut-elle fonctionner avec une seule cartouche ? Oui sur beaucoup de jets d'encre, mais selon des règles très différentes d'une marque à l'autre. Les HP à deux cartouches passent en **mode cartouche unique**, les Epson compatibles proposent une impression **temporaire en noir**, et les Canon à cartouches FINE continuent un temps avec l'encre restante, à condition de laisser la cartouche vide en place.
+Une imprimante peut-elle fonctionner avec une seule cartouche ? Oui sur beaucoup de jets d'encre, mais selon des règles très différentes d'une marque à l'autre. Les HP à deux cartouches passent en **mode cartouche unique**, les Epson compatibles proposent une impression temporaire en noir, et les Canon à cartouches FINE continuent un temps avec l'encre restante, à condition de laisser la cartouche vide en place.
 
 ## Une imprimante peut-elle fonctionner avec une seule cartouche : le tableau par marque
 
@@ -77,7 +77,7 @@ La règle à ne pas manquer : **la cartouche vide doit rester dans l'imprimante*
 
 Canon prévient aussi que de l'encre couleur peut être consommée même pour un document en noir et blanc. Mieux vaut donc remplacer la cartouche vide rapidement.
 
-## Ce qu'il faut retenir
+## Selon la marque de ton imprimante
 
 - **HP à deux cartouches** : retire la cartouche vide, le mode cartouche unique prend le relais.
 - **Epson compatible** : papier ordinaire, Noir/Niveaux de gris, avec marges, pour dépanner en attendant la recharge.

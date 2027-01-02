@@ -44,7 +44,7 @@ faq:
 
 ## Le piège : budgéter le PC, oublier le reste
 
-C'est l'erreur numéro un quand on se lance : on calcule le prix de la **tour**, on valide… et on découvre que la facture réelle est bien plus élevée. Car le coût d'un setup gaming ne se limite pas au PC : il faut compter un **écran**, des **périphériques**, un **siège**, un **bureau** et une poignée d'accessoires. Mis bout à bout, tout cela pèse souvent autant que la machine elle-même.
+C'est l'erreur numéro un quand on se lance : on calcule le prix de la **tour**, on valide… et on découvre que la facture réelle est bien plus élevée. Car le coût d'un setup gaming ne se limite pas au PC : il faut compter un écran, des périphériques, un siège, un bureau et une poignée d'accessoires. Mis bout à bout, tout cela pèse souvent autant que la machine elle-même.
 
 Heureusement, on n'est pas obligé de tout acheter d'un coup, ni au même niveau de gamme. L'important, c'est de **connaître les postes** pour répartir son budget en connaissance de cause, plutôt que de se retrouver à court pour la chaise après avoir tout mis dans la carte graphique.
 
@@ -73,31 +73,31 @@ Tous les postes ne se valent pas dans le temps. Pour bien répartir, sépare ce 
 **À ne pas brader :**
 - **[L'alimentation du PC](https://www.amazon.fr/s?k=alimentation+pc+80+plus+gold+corsair&tag=monbureauconnecte0d-21)** : elle protège tous les autres composants. Une alim au rabais est une fausse économie qui peut coûter cher.
 - **Le siège** : c'est ton dos qui paie l'addition d'une mauvaise chaise. Un bon [siège gaming](/articles/meilleures-chaises-gaming/) se garde des années.
-- **L'écran** si tu joues beaucoup : c'est lui qui fait l'expérience au quotidien, et un bon écran survit à plusieurs générations de PC.
+- **L'écran** si tu joues beaucoup : c'est lui qui fait l'expérience, et un bon écran survit à plusieurs générations de PC.
 
 **Où lever le pied sans regret :**
 - **L'esthétique pure** (RGB, boîtier tape-à-l'œil) : joli, mais sans effet sur les performances ni le confort.
 - **Les périphériques d'appoint** : on peut démarrer en entrée de gamme (souris, clavier, tapis) et améliorer plus tard, une pièce à la fois.
 ## Étaler la dépense : la méthode maligne
 
-Rien n'oblige à tout acheter le même mois, et c'est souvent contre-productif. La méthode qui marche : investir d'abord dans les **deux piliers** (un PC correct + un écran correct), qui conditionnent tout le reste. Puis compléter **progressivement**, au rythme de ton budget et de tes besoins réels : un meilleur siège quand le dos réclame, de vrais périphériques quand l'entrée de gamme montre ses limites, les accessoires en dernier.
+Rien n'oblige à tout acheter le même mois, et c'est souvent contre-productif. La méthode qui marche : investir d'abord dans les **deux piliers** (un PC correct + un écran correct), qui conditionnent tout le reste. Puis compléter progressivement, au rythme de ton budget et de tes besoins réels : un meilleur siège quand le dos réclame, de vrais périphériques quand l'entrée de gamme montre ses limites, les accessoires en dernier.
 
 Cet étalement a un double avantage : il lisse la dépense, et il t'évite d'acheter à l'aveugle. Après quelques semaines d'usage, tu sais exactement ce qui te gêne et où mettre les prochains euros, bien mieux qu'en cochant une liste d'un coup le premier jour. Si l'un de ces achats tombe en fin d'année, notre article sur le [Black Friday pour un setup bureau ou gaming](/articles/black-friday-setup-bureau-gaming/) indique quels postes gagnent à attendre et lesquels n'y gagnent presque rien.
 
 ## Le coût réel, ramené à la durée de vie
 
-Un chiffre brut fait peur ; ramené à la **durée de vie**, il devient raisonnable. Un bon PC tient facilement plusieurs années, avec un petit upgrade (carte graphique ou SSD) à mi-parcours pour prolonger sa vie. Un bon écran et un bon siège durent souvent plus longtemps encore, et traversent plusieurs machines. Rapporté au nombre d'heures d'utilisation, un setup bien choisi revient à un **coût mensuel modeste**, bien plus intéressant que d'enchaîner le matériel bas de gamme qu'on remplace tous les ans.
+Un chiffre brut fait peur ; ramené à la **durée de vie**, il devient raisonnable. Un bon PC tient facilement plusieurs années, avec un petit upgrade (carte graphique ou SSD) à mi-parcours pour prolonger sa vie. Un bon écran et un bon siège durent souvent plus longtemps encore, et traversent plusieurs machines. Rapporté au nombre d'heures d'utilisation, un setup bien choisi revient à un coût mensuel modeste, bien plus intéressant que d'enchaîner le matériel bas de gamme qu'on remplace tous les ans.
 
 C'est là tout le paradoxe : le vrai gaspillage, ce n'est pas d'investir dans les bons postes, c'est d'économiser sur ceux qui comptent et de devoir tout racheter deux ans plus tard.
 
 ## L'occasion et le reconditionné : le levier oublié
 
-Pour faire baisser la facture sans sacrifier la qualité, l'**occasion** et le **reconditionné** sont très efficaces, à condition de savoir où. Ils fonctionnent très bien sur les postes **durables et peu sensibles à l'usure** : un **écran** (vérifie l'absence de pixels morts), un **bureau**, parfois un **siège** en bon état, ou des **périphériques** peu utilisés. Sur ces pièces, l'économie par rapport au neuf est souvent nette, sans compromis réel.
+Pour faire baisser la facture sans sacrifier la qualité, l'**occasion** et le reconditionné sont très efficaces, à condition de savoir où. Ils fonctionnent très bien sur les postes durables et peu sensibles à l'usure : un écran (vérifie l'absence de pixels morts), un bureau, parfois un siège en bon état, ou des périphériques peu utilisés. Sur ces pièces, l'économie par rapport au neuf est souvent nette, sans compromis réel.
 
 À l'inverse, on reste prudent sur les composants internes du PC d'occasion (surtout la carte graphique, qui a pu être fortement sollicitée) et sur l'**alimentation**, qu'on préfère neuve pour la fiabilité et la garantie. Pour l'occasion comme pour le reconditionné, achète de préférence chez un professionnel : la garantie légale de conformité de deux ans s'y applique, alors qu'elle ne couvre pas [les ventes entre particuliers sur Leboncoin ou Vinted](https://www.quellegarantie.fr/articles/garantie-achat-entre-particuliers-leboncoin-vinted/). Un bon compromis : une base neuve pour ce qui compte, de l'occasion pour l'écran et les à-côtés. C'est souvent ce mélange qui permet de monter un cran de gamme au-dessus de son budget initial, sans rogner sur l'essentiel.
 
 > **L'essentiel à retenir**
-> Un setup gaming complet ne se résume pas au PC : compte aussi l'**écran**, les **périphériques**, le **siège**, le **bureau** et les accessoires, soit souvent **1 500 à 3 000 €** au total, le PC en représentant environ la moitié. Ne brade jamais l'**alimentation**, le **siège** et l'**écran** ; lève le pied sur l'esthétique et les périphériques d'appoint. Et surtout, **étale la dépense** : deux piliers d'abord (PC + écran), le reste ensuite.
+> Un setup gaming complet ne se résume pas au PC : compte aussi l'écran, les périphériques, le siège, le bureau et les accessoires, soit souvent 1 500 à 3 000 € au total, le PC en représentant environ la moitié. Ne brade jamais l'alimentation, le siège et l'écran ; lève le pied sur l'esthétique et les périphériques d'appoint. Et surtout, étale la dépense : deux piliers d'abord (PC + écran), le reste ensuite.
 
 ## Trois règles pour répartir ton budget
 

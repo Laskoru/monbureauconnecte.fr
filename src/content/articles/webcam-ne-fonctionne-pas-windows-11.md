@@ -38,7 +38,7 @@ Ce troisième réglage explique une bonne partie des « webcam qui marche dans l
 
 ## Pourquoi la webcam de mon PC ne fonctionne pas : le matériel d'abord
 
-Avant de fouiller les menus, regarde la caméra elle-même. Beaucoup de portables ont un **cache coulissant** devant l'objectif, un curseur sur le côté, ou une touche dédiée sur le clavier, parfois à combiner avec **Fn**. Microsoft cite ces quatre cas en premier, et ils expliquent nombre d'écrans noirs. Si tu as installé un [cache webcam de confidentialité](/articles/webcam-cache-confidentialite/) adhésif, vérifie qu'il est bien ouvert.
+Avant de fouiller les menus, regarde la caméra elle-même. Beaucoup de portables ont un **cache coulissant** devant l'objectif, un curseur sur le côté, ou une touche dédiée sur le clavier, parfois à combiner avec Fn. Microsoft cite ces quatre cas en premier, et ils expliquent nombre d'écrans noirs. Si tu as installé un [cache webcam de confidentialité](/articles/webcam-cache-confidentialite/) adhésif, vérifie qu'il est bien ouvert.
 
 Pour une webcam USB, change de port et branche-la en direct, sans hub. Puis teste-la sur un autre ordinateur : si elle reste muette ailleurs, c'est elle qui est en panne.
 
@@ -46,7 +46,7 @@ Pour une webcam USB, change de port et branche-la en direct, sans hub. Puis test
 
 Ouvre l'application **Caméra** depuis le menu Démarrer. Si l'aperçu s'affiche, la caméra et son pilote fonctionnent : le blocage vient de l'application que tu utilises ensuite. Si l'aperçu reste noir ou affiche un code d'erreur, le problème se situe dans Windows ou dans le matériel.
 
-Dans Teams, il existe un second test : **Paramètres et plus > Paramètres > Appareils**, puis **Passer un appel de test**. Le robot d'appel vérifie micro, haut-parleur et caméra, puis affiche un résumé. Microsoft précise que l'enregistrement est supprimé juste après l'appel et que la fonction n'existe pas dans Teams sur le web.
+Dans Teams, il existe un second test : **Paramètres et plus > Paramètres > Appareils**, puis Passer un appel de test. Le robot d'appel vérifie micro, haut-parleur et caméra, puis affiche un résumé. Microsoft précise que l'enregistrement est supprimé juste après l'appel et que la fonction n'existe pas dans Teams sur le web.
 
 ## Pourquoi ma webcam ne fonctionne pas sur Teams
 
@@ -58,7 +58,7 @@ Teams dans le navigateur ? C'est le navigateur qui doit avoir le droit d'utilise
 
 ## Le Gestionnaire de périphériques quand rien ne marche
 
-Ouvre le **Gestionnaire de périphériques** et cherche ta caméra dans **Caméras**, **Périphériques d'acquisition d'images** ou **Contrôleurs audio, vidéo et jeu**. Fais un clic droit dessus :
+Ouvre le **Gestionnaire de périphériques** et cherche ta caméra dans Caméras, Périphériques d'acquisition d'images ou Contrôleurs audio, vidéo et jeu. Fais un clic droit dessus :
 
 1. Si le menu propose **Activer l'appareil**, la caméra était désactivée : active-la.
 2. Sinon, lance **Action > Rechercher les modifications sur le matériel**, redémarre et teste.

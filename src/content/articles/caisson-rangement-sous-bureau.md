@@ -61,7 +61,7 @@ Le format caisson, généralement plus compact qu'une armoire, a aussi l'avantag
 
 ![Caisson de rangement à tiroirs pour documents de bureau](/covers/caisson-rangement-sous-bureau-inbody.webp)
 
-## Les critères qui font vraiment la différence
+## Hauteur, roulettes et serrure
 
 - **La hauteur et les dimensions** : la contrainte numéro un est la hauteur libre sous le plateau, qui doit permettre à la fois le passage des jambes et le caisson sans les gêner (l'INRS prévoit pour les jambes un gabarit de 65 cm de haut et 60 cm de profondeur sous le plan de travail). Mesurer cet espace avant l'achat évite la déconvenue d'un caisson trop haut ou trop large.
 - **Le nombre et le type de compartiments** : un tiroir fermé protège mieux les documents sensibles et la poussière, une niche ouverte permet un accès plus rapide pour ce qu'on utilise en continu dans la journée. Les meilleurs modèles combinent les deux.
@@ -70,7 +70,7 @@ Le format caisson, généralement plus compact qu'une armoire, a aussi l'avantag
 - **La possibilité de verrouillage** : pour qui range des documents confidentiels ou du matériel de valeur, un tiroir avec serrure fait une vraie différence par rapport à un simple tiroir ouvert.
 - **La cohérence esthétique avec le bureau** : un caisson blanc ou noir mat s'accorde avec la majorité des bureaux ; les finitions bois clair demandent en général de vérifier la teinte exacte du plateau existant pour éviter un contraste trop marqué.
 
-## Comment choisir selon ton usage
+## Caisson fixe ou mobile selon ton poste
 
 **Pour un bureau à la maison, usage quotidien léger** : un [caisson compact à roulettes](https://www.amazon.fr/s?k=vasagle+caisson+bureau+roulettes&tag=monbureauconnecte0d-21) à deux ou trois compartiments, avec au moins un tiroir fermé, couvre largement les besoins d'un poste de télétravail classique.
 
@@ -86,11 +86,11 @@ Un caisson de rangement mal positionné finit vite relégué contre un mur, loin
 Enfin, un caisson n'a d'intérêt que si son contenu reste trié : la tentation est grande d'y entasser tout ce qui traîne sur le plateau sans distinction. Réserver un compartiment précis à chaque catégorie d'objets (documents en cours, fournitures, câbles et chargeurs) évite de retrouver, quelques semaines plus tard, le même désordre simplement déplacé du plateau vers le tiroir.
 
 > **L'essentiel à retenir**
-> Avant tout, **mesure la hauteur libre sous ton plateau** : c'est la contrainte n°1. Vise ensuite un bon mélange **tiroir fermé + niche ouverte**, une **structure solide** (elle durera), des **roulettes verrouillables** si tu réorganises souvent, et un **tiroir à serrure** pour des documents sensibles. Place-le du côté de ta main dominante, et garde son contenu **trié** pour ne pas juste déplacer le désordre.
+> Avant tout, mesure la hauteur libre sous ton plateau : c'est la contrainte n°1. Vise ensuite un bon mélange tiroir fermé + niche ouverte, une structure solide (elle durera), des roulettes verrouillables si tu réorganises souvent, et un tiroir à serrure pour des documents sensibles. Place-le du côté de ta main dominante, et garde son contenu trié pour ne pas juste déplacer le désordre.
 
-## Notre avis
+## Le caisson que l'on conseille
 
-Le caisson de rangement sous bureau est une solution simple pour dégager un plan de travail sans sacrifier l'accès aux objets utilisés au quotidien. L'essentiel se joue sur la compatibilité avec l'espace disponible sous le bureau, la répartition entre tiroirs fermés et niches ouvertes, et la solidité de la structure sur la durée. Bien choisi et bien rangé, il transforme un poste de travail encombré en un espace nettement plus fonctionnel, sans nécessiter de meuble supplémentaire dans la pièce. C'est aussi l'un des rares meubles de rangement qui se garde d'un logement à l'autre : compact et souvent sur roulettes, il suit facilement un déménagement ou un changement de poste, ce qui en fait un achat durable plutôt qu'une dépense ponctuelle.
+Le caisson de rangement sous bureau est une solution simple pour dégager un plan de travail sans sacrifier l'accès aux objets utilisés. L'essentiel se joue sur la compatibilité avec l'espace disponible sous le bureau, la répartition entre tiroirs fermés et niches ouvertes, et la solidité de la structure sur la durée. Bien choisi et bien rangé, il transforme un poste de travail encombré en un espace nettement plus fonctionnel, sans nécessiter de meuble supplémentaire dans la pièce. C'est aussi l'un des rares meubles de rangement qui se garde d'un logement à l'autre : compact et souvent sur roulettes, il suit facilement un déménagement ou un changement de poste, ce qui en fait un achat durable plutôt qu'une dépense ponctuelle.
 
 ## Pour aller plus loin
 

@@ -62,7 +62,7 @@ Ce n'est pas un accessoire réservé aux douleurs déjà installées. On peut au
 
 Un coussin a ses limites. Il soulage une pression mécanique et améliore le confort dans la durée, mais il ne corrige pas une mauvaise posture générale (dos vouté, écran mal réglé, chaise à la mauvaise hauteur) ni un problème médical avéré au niveau du coccyx ou du bassin. Dans ce dernier cas, un avis médical reste la première étape, le coussin venant en complément ; le NHS conseille d'ailleurs de consulter si la douleur ne s'améliore pas après quelques semaines.
 
-## Les critères qui font vraiment la différence
+## Mousse, découpe et housse
 
 - **La découpe en U ou en fer à cheval** : c'est la forme la plus efficace pour soulager spécifiquement le coccyx, car elle crée une zone creuse à l'arrière du coussin où le coccyx ne touche aucune surface. Les coussins pleins, sans découpe, répartissent la pression mais ne la retirent pas de cette zone précise.
 - **La densité de la mousse** : une mousse trop molle s'affaisse en quelques semaines et perd son effet de soutien ; une densité plus élevée (souvent annoncée en kg/m³ par les fabricants sérieux ; l'INRS retient 55 kg/m³ comme repère pour l'assise d'un siège de travail) tient mieux dans la durée, même si le coussin paraît un peu plus ferme au premier contact.
@@ -71,7 +71,7 @@ Un coussin a ses limites. Il soulage une pression mécanique et améliore le con
 - **La base antidérapante** : sans revêtement adapté au dos du coussin, celui-ci glisse sur une assise en tissu ou en cuir dès qu'on bouge, ce qui oblige à le repositionner en permanence dans la journée.
 - **La taille par rapport à l'assise de la chaise** : un coussin trop petit laisse dépasser une partie des cuisses hors de la zone rembourrée, ce qui recrée un point de pression inconfortable sur le bord de l'assise d'origine.
 
-## Comment choisir selon ton usage
+## Douleur au coccyx ou simple confort
 
 **Pour un inconfort léger, en prévention** : un coussin en mousse à mémoire de forme standard, avec une découpe en U modérée, suffit largement. Pas besoin de viser le modèle le plus épais ni le plus technique si la gêne n'est pas encore installée.
 
@@ -87,7 +87,7 @@ Un coussin ergonomique perd de son efficacité s'il n'est pas entretenu réguli�
 Il vaut aussi mieux ne pas laisser le coussin en plein soleil ou près d'une source de chaleur directe, la mousse à mémoire de forme pouvant se déformer ou perdre en élasticité si elle est exposée trop longtemps à une chaleur excessive. Enfin, même le meilleur coussin ne remplace pas des pauses régulières : se lever et marcher quelques minutes, idéalement toutes les 30 minutes comme le conseille l'INRS, reste le complément le plus efficace pour éviter que la pression, même bien répartie, ne finisse par redevenir inconfortable.
 
 > **L'essentiel à retenir**
-> Assis des heures, tout le poids se concentre sur les ischions et le coccyx. Le bon coussin **décharge** cette zone grâce à une **découpe en U bien marquée**, une **mousse assez dense** (elle ne s'affaisse pas), une **housse lavable** et une **base antidérapante**. Prends-le à la bonne **taille** (les cuisses ne doivent pas déborder). Il complète une bonne posture ; une douleur qui persiste relève d'un avis médical.
+> Assis des heures, tout le poids se concentre sur les ischions et le coccyx. Le bon coussin décharge cette zone grâce à une découpe en U bien marquée, une mousse assez dense (elle ne s'affaisse pas), une housse lavable et une base antidérapante. Prends-le à la bonne taille (les cuisses ne doivent pas déborder). Il complète une bonne posture ; une douleur qui persiste relève d'un avis médical.
 
 ## Les quatre critères d'un coussin qui dure
 

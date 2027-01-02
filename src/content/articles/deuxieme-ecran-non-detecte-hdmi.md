@@ -51,7 +51,7 @@ Pour travailler avec deux écrans, c'est **Étendre** qu'il te faut. Si ton PC �
 
 ## Double écran qui ne se détecte pas : le bouton Détecter
 
-Quand l'écran n'apparaît même pas dans la liste, force Windows à le chercher. Sous Windows 11, ouvre **Paramètres > Système > Affichage**, déplie **Plusieurs écrans** et clique sur **Détecter**. Sous Windows 10, le chemin est le même, avec une section nommée Plusieurs moniteurs.
+Quand l'écran n'apparaît même pas dans la liste, force Windows à le chercher. Sous Windows 11, ouvre **Paramètres > Système > Affichage**, déplie Plusieurs écrans et clique sur Détecter. Sous Windows 10, le chemin est le même, avec une section nommée Plusieurs moniteurs.
 
 Si rien ne bouge, Microsoft recommande de débrancher tout ce qui n'est pas indispensable entre le PC et l'écran : station d'accueil, dongle, adaptateur. Branche l'écran en direct, avec un seul câble. Si tu passes d'habitude par un [hub USB-C ou une station d'accueil](/articles/hub-usb-c-station-accueil/), ce test dit tout de suite si l'intermédiaire est en cause. Si c'est le cas, suis notre diagnostic [station d'accueil qui ne détecte pas l'écran](/articles/station-accueil-ne-detecte-pas-ecran/).
 
@@ -65,9 +65,9 @@ C'est l'erreur la plus fréquente après un déménagement de bureau ou un rebra
 
 ## Le pilote graphique en dernier recours
 
-Si l'écran fonctionnait hier et plus aujourd'hui, le pilote est le suspect suivant. Le raccourci **Windows + Ctrl + Maj + B** le réinitialise sans redémarrer. Ensuite, redémarre vraiment le PC (Démarrer, Alimentation, Redémarrer), et si cela ne suffit pas, éteins-le complètement puis rallume-le.
+Si l'écran fonctionnait hier et plus aujourd'hui, le pilote est le suspect suivant. Le raccourci **Windows + Ctrl + Maj + B** le réinitialise sans redémarrer. Ensuite, redémarre le PC (Démarrer, Alimentation, Redémarrer), et si cela ne suffit pas, éteins-le complètement puis rallume-le.
 
-Le problème est apparu après une mise à jour ? Ouvre le **Gestionnaire de périphériques**, déplie **Cartes graphiques**, fais un clic droit sur ta carte, puis **Propriétés > Pilote > Restaurer le pilote**. Si l'option est grisée, désinstalle le périphérique en cochant « Tenter de supprimer le pilote de ce périphérique », redémarre, puis lance **Mettre à jour le pilote** et la recherche automatique.
+Le problème est apparu après une mise à jour ? Ouvre le **Gestionnaire de périphériques**, déplie Cartes graphiques, fais un clic droit sur ta carte, puis Propriétés > Pilote > Restaurer le pilote. Si l'option est grisée, désinstalle le périphérique en cochant « Tenter de supprimer le pilote de ce périphérique », redémarre, puis lance Mettre à jour le pilote et la recherche automatique.
 
 Si ton écran marche mais se coupe de temps en temps, c'est un autre diagnostic, détaillé dans le guide sur l'[écran PC qui devient noir par intermittence](/articles/ecran-pc-noir-par-intermittence/).
 

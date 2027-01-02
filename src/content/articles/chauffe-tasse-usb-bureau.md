@@ -36,7 +36,7 @@ faq:
     answer: "L'Anses recommande de modérer sa consommation de boissons caféinées plutôt que de fixer un seuil universel, les effets variant beaucoup d'une personne à l'autre : l'agence rappelle qu'environ 30 % des adultes dépassent déjà le niveau associé à des symptômes d'anxiété. La vigilance est encore plus importante pour les femmes enceintes ou allaitantes et les personnes sensibles à la caféine ou souffrant de troubles cardiovasculaires."
 ---
 
-Un chauffe-tasse USB, aussi appelé tasse chauffante USB ou sous-verre chauffant, garde ta boisson tiède à chaude pendant que tu travailles, grâce à une petite plaque posée sous la tasse et alimentée par un port USB de ton ordinateur ou un adaptateur secteur. Il ne remplace pas une bouilloire : il entretient une chaleur déjà là, il ne la crée pas depuis un liquide froid. Reste la vraie question : est-ce un gadget de plus sur le bureau ou un objet qui change concrètement tes pauses café ?
+Un chauffe-tasse USB, aussi appelé tasse chauffante USB ou sous-verre chauffant, garde ta boisson tiède à chaude pendant que tu travailles, grâce à une petite plaque posée sous la tasse et alimentée par un port USB de ton ordinateur ou un adaptateur secteur. Il ne remplace pas une bouilloire : il entretient une chaleur déjà là, il ne la crée pas depuis un liquide froid. Reste la question : est-ce un gadget de plus sur le bureau ou un objet qui change concrètement tes pauses café ?
 
 ![Tasse de café posée sur un dessous de verre en bois, à côté d'un ordinateur sur un bureau](https://images.unsplash.com/photo-1692938446967-f17f67c33143?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Y29mZmVlJTIwbXVnJTIwd2FybWVyJTIwZGVza3xlbnwwfDB8fHwxNzkyNDczNjA3fDI&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -46,7 +46,7 @@ Le principe est simple : une résistance chauffante intégrée dans une plaque o
 
 Il ne sert donc pas à faire bouillir de l'eau ni à réchauffer un café déjà froid : sa chaleur reste modeste, pensée pour ralentir le refroidissement naturel d'une boisson, pas pour inverser le processus. Un café versé bouillant restera chaud plus longtemps posé sur la plaque ; un café déjà tiédi ne redeviendra pas bouillant.
 
-## Les critères qui changent vraiment l'expérience
+## Les critères qui changent l'expérience
 
 Tous les modèles ne se comportent pas pareil une fois posés sur un vrai bureau de travail, entre les câbles, le clavier et les réunions qui s'enchaînent.
 
@@ -73,7 +73,7 @@ Pour qui travaille plusieurs heures d'affilée, mieux vaut parfois alterner avec
 
 ## Quel type de chauffe-tasse choisir selon ton bureau
 
-La **plaque chauffante USB nue** convient à qui a déjà un mug préféré en céramique ou en acier : elle s'adapte à presque tous les formats et reste la solution la moins chère. Le **chauffe-tasse livré avec sa propre tasse** rassure qui ne veut pas se poser la question de la compatibilité, à condition que le fond du mug fourni reste bien plat pour un contact optimal avec la plaque. La version avec **chargeur à induction Qi intégré** regroupe deux usages sur le bureau, pratique si la place manque, mais demande en général une alimentation plus puissante qu'un simple port USB du PC, donc un adaptateur secteur dédié plutôt qu'un branchement direct sur l'ordinateur. Enfin, le **sous-verre chauffant sur batterie** dépanne un bureau sans port USB accessible, mais son autonomie limitée le réserve à un usage ponctuel plutôt qu'à une utilisation continue sur toute une journée de travail.
+La **plaque chauffante USB nue** convient à qui a déjà un mug préféré en céramique ou en acier : elle s'adapte à presque tous les formats et reste la solution la moins chère. Le chauffe-tasse livré avec sa propre tasse rassure qui ne veut pas se poser la question de la compatibilité, à condition que le fond du mug fourni reste bien plat pour un contact optimal avec la plaque. La version avec chargeur à induction Qi intégré regroupe deux usages sur le bureau, pratique si la place manque, mais demande en général une alimentation plus puissante qu'un simple port USB du PC, donc un adaptateur secteur dédié plutôt qu'un branchement direct sur l'ordinateur. Enfin, le sous-verre chauffant sur batterie dépanne un bureau sans port USB accessible, mais son autonomie limitée le réserve à un usage ponctuel plutôt qu'à une utilisation continue sur toute une journée de travail.
 
 Pour un usage quotidien, qui tourne sans y repenser pendant plusieurs heures, la [plaque USB simple avec coupure automatique](https://www.amazon.fr/s?k=chauffe+tasse+usb+coupure+automatique&tag=monbureauconnecte0d-21) reste le choix le plus polyvalent, surtout si plusieurs personnes du foyer n'ont pas le même mug.
 ## Où le placer sans encombrer le poste de travail
@@ -84,7 +84,7 @@ Si le bureau souffre surtout du froid ambiant en hiver plutôt que d'un café qu
 
 Pense aussi à l'entretien dans la durée : une plaque chauffante USB n'a rien de fragile, mais un câble pincé entre deux tiroirs ou écrasé par le pied d'une chaise à roulettes finit par s'abîmer comme n'importe quel câble USB. Le faire courir le long d'un bord de bureau, fixé par un passe-câble, évite ce genre d'usure prématurée et garde l'appareil prêt à l'emploi dès le matin.
 
-## Ce qu'il faut retenir
+## Verdict sur le chauffe-tasse USB
 
 - Un chauffe-tasse USB entretient la chaleur d'une boisson déjà chaude, il ne la crée pas à partir d'un liquide froid.
 - Vérifie le connecteur (USB-A ou USB-C), la coupure automatique et le diamètre de la plaque avant d'acheter.

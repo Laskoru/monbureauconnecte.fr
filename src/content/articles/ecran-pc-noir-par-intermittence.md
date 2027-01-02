@@ -75,7 +75,7 @@ Une fois le câble, le pilote, la veille et la fréquence écartés, il reste à
 
 Un indice supplémentaire : un écran noir accompagné de bruits inhabituels du ventilateur, d'artefacts colorés juste avant la coupure, ou de plantages complets du PC oriente plutôt vers la carte graphique ou l'alimentation. Un écran noir propre, sans aucun autre symptôme et qui revient instantanément, pointe plus souvent vers le câble, le port ou un réglage logiciel. Si l'écran reste noir dès l'allumage, sans jamais revenir, c'est un autre diagnostic : celui de l'[écran PC qui ne s'allume pas au démarrage](/articles/ecran-pc-ne-s-allume-pas-demarrage/).
 
-## Ce qu'il faut retenir
+## Le diagnostic en résumé
 
 - **Teste dans l'ordre** : câble et port vidéo, pilote graphique, paramètres de veille, fréquence d'affichage, puis écran ou carte graphique en dernier.
 - **Note le moment exact** où le noir apparaît (jeu, veille, changement de fenêtre) : ce détail oriente directement vers la bonne cause.

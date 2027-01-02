@@ -59,7 +59,7 @@ La **table pivotante ou le bureau modulable** convient aux pièces qui changent 
 
 Enfin, le **plateau d'angle monté sur des pieds réglables** séduit les bricoleurs : tu choisis toi-même la forme et les dimensions exactes du plateau, et tu l'adaptes précisément à ton coin de pièce. Le montage prend plus de temps, et la stabilité finale dépend beaucoup de la qualité des pieds choisis.
 
-## Les critères qui comptent vraiment
+## Dimensions, sens d'angle et rangement
 
 - **Les dimensions exactes du coin de pièce** : mesure la longueur des deux murs disponibles avant de regarder les modèles, plutôt que l'inverse. Un bureau trop grand pour l'espace bloque une porte ou un radiateur ; un modèle trop petit laisse de la place perdue dans le coin.
 - **La profondeur** : du côté où tu poses l'écran et le clavier, l'INRS recommande au moins 80 cm, pour garder l'écran à bonne distance des yeux. Un retour d'angle moins profond sert plutôt de simple rangement d'appoint.
@@ -69,7 +69,7 @@ Enfin, le **plateau d'angle monté sur des pieds réglables** séduit les bricol
 - **La matière du plateau** : un panneau mélaminé ou stratifié résiste bien à l'usage quotidien et coûte moins cher qu'un plateau en bois massif ; il suffit largement pour un usage bureautique classique.
 ## Bien l'installer dans un coin de pièce
 
-Une fois le bureau choisi, quelques réflexes évitent les mauvaises surprises à l'installation. Vérifie d'abord qu'une **prise électrique** se trouve à proximité du coin retenu, ou prévois une multiprise adaptée : rien de pire qu'un câble tendu en travers de la pièce. Pense aussi à l'**éclairage** : un coin de pièce reçoit souvent moins de lumière naturelle qu'un mur classique, une [lampe de bureau LED anti-fatigue](/articles/lampe-bureau-led-anti-fatigue/) compense facilement ce manque sans occuper de place au sol.
+Une fois le bureau choisi, quelques réflexes évitent les mauvaises surprises à l'installation. Vérifie d'abord qu'une **prise électrique** se trouve à proximité du coin retenu, ou prévois une multiprise adaptée : rien de pire qu'un câble tendu en travers de la pièce. Pense aussi à l'éclairage : un coin de pièce reçoit souvent moins de lumière naturelle qu'un mur classique, une [lampe de bureau LED anti-fatigue](/articles/lampe-bureau-led-anti-fatigue/) compense facilement ce manque sans occuper de place au sol.
 
 Si le budget le permet, un [bureau assis-debout électrique](/articles/bureau-assis-debout-electrique/) existe aussi en version d'angle chez certains fabricants, pour alterner les positions sans renoncer au gain de place. Et pour garder le plan de travail dégagé malgré l'espace réduit, un [caisson de rangement sous bureau](/articles/caisson-rangement-sous-bureau/) glissé sous le retour d'angle absorbe les petites affaires sans ajouter de meuble visible.
 
@@ -77,12 +77,12 @@ Côté câbles, un coin de pièce concentre souvent plusieurs fils (écran, char
 
 ## Bureau d'angle ou autre solution pour un petit espace ?
 
-Le bureau d'angle n'est pas la seule option pour un espace réduit, même s'il reste souvent la plus efficace en surface de travail. Un **bureau droit compact** (moins de 100 cm de large) convient si ton mur disponible est trop court pour accueillir un vrai retour d'angle, mais il offre nettement moins de place pour étaler ses affaires. Une **tablette murale rabattable** dépanne dans les très petits espaces, au prix d'un inconfort réel si tu l'utilises plusieurs heures par jour : la stabilité et la profondeur restent limitées.
+Le bureau d'angle n'est pas la seule option pour un espace réduit, même s'il reste souvent la plus efficace en surface de travail. Un **bureau droit compact** (moins de 100 cm de large) convient si ton mur disponible est trop court pour accueillir un vrai retour d'angle, mais il offre nettement moins de place pour étaler ses affaires. Une tablette murale rabattable dépanne dans les très petits espaces, au prix d'un inconfort réel si tu l'utilises plusieurs heures par jour : la stabilité et la profondeur restent limitées.
 
 Si ton coin de pièce a la bonne taille et que tu passes plusieurs heures par jour à travailler dessus, le bureau d'angle reste le compromis le plus confortable : autant de surface qu'un grand bureau droit, sans en occuper l'encombrement au sol.
 ## Combien ça coûte
 
-Un **bureau d'angle basique**, plateau mélaminé et pieds simples, reste le moins cher. Les modèles avec **étagères intégrées ou rangement additionnel** coûtent plus, selon la qualité des matériaux et la marque. Un **bureau d'angle assis-debout électrique** est le format le plus cher, à réserver à qui veut vraiment alterner les positions sans compromis sur l'espace. Les prix bougent souvent : compare les tarifs du moment plutôt que de te fier à une fourchette figée. Pour un usage bureautique classique dans un petit espace, un modèle basique bien dimensionné suffit largement : inutile de viser le haut de gamme si le besoin reste simple.
+Un **bureau d'angle basique**, plateau mélaminé et pieds simples, reste le moins cher. Les modèles avec étagères intégrées ou rangement additionnel coûtent plus, selon la qualité des matériaux et la marque. Un bureau d'angle assis-debout électrique est le format le plus cher, à réserver à qui veut alterner les positions sans compromis sur l'espace. Les prix bougent souvent : compare les tarifs du moment plutôt que de te fier à une fourchette figée. Pour un usage bureautique classique dans un petit espace, un modèle basique bien dimensionné suffit largement : inutile de viser le haut de gamme si le besoin reste simple.
 
 ## À vérifier avant de commander ton bureau d'angle
 

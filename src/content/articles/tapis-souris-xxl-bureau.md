@@ -57,7 +57,7 @@ Un tapis de souris classique couvre à peine la zone de déplacement de la souri
 
 L'intérêt dépasse le simple confort de glisse. Un grand tapis protège aussi le plateau du bureau contre les rayures laissées par le frottement répété du clavier et les taches (café, encre) qui marquent durablement certains bois clairs ou stratifiés. Pour qui aime réorganiser régulièrement son poste (décaler le clavier, ajouter une [tablette graphique](/articles/tablette-graphique-entree-de-gamme/), poser un carnet), la surface continue évite d'avoir à jongler entre plusieurs tapis.
 
-## Les critères qui font vraiment la différence
+## Surface, taille et bords
 
 - **La taille exacte** : mesure la largeur disponible sur le bureau avant d'acheter. Un tapis de 90 cm laisse généralement de la place pour un support téléphone ou une tasse à côté du clavier, y compris sur un [chauffe-tasse USB](/articles/chauffe-tasse-usb-bureau/) ; en dessous de 70 cm, l'avantage par rapport à un tapis classique devient marginal.
 - **La base antidérapante** : en caoutchouc naturel de préférence, elle doit empêcher tout glissement même lors de mouvements rapides, un point à ne pas négliger sur un bureau en verre ou en stratifié très lisse.
@@ -73,20 +73,20 @@ Pour les setups avec [hub USB-C et station d'accueil](/articles/hub-usb-c-statio
 
 ## Quelle taille pour quel bureau
 
-Sur un bureau standard de 120-140 cm de large, un tapis de 80-90 cm laisse une marge confortable de chaque côté pour d'autres accessoires. Sur un bureau plus large (160 cm et plus) ou un setup double écran, viser plutôt 90-100 cm pour vraiment couvrir toute la zone de frappe et de manipulation. À l'inverse, sur un petit bureau ou dans un espace partagé avec un [rangement câbles bureau](/articles/rangement-cables-bureau/) déjà en place, un format intermédiaire de 70-80 cm évite de se retrouver à l'étroit.
+Sur un bureau standard de 120-140 cm de large, un tapis de 80-90 cm laisse une marge confortable de chaque côté pour d'autres accessoires. Sur un bureau plus large (160 cm et plus) ou un setup double écran, viser plutôt 90-100 cm pour couvrir toute la zone de frappe et de manipulation. À l'inverse, sur un petit bureau ou dans un espace partagé avec un [rangement câbles bureau](/articles/rangement-cables-bureau/) déjà en place, un format intermédiaire de 70-80 cm évite de se retrouver à l'étroit.
 
 ## Bien le poser et l'entretenir
 
-Un tapis XXL neuf arrive souvent **roulé** dans son emballage : laisse-le se mettre à plat un jour ou deux (ou pose des livres aux coins) avant de juger sa tenue, le temps que le matériau se détende. Vérifie que la **base** repose bien sur toute la surface, sans plis, surtout sur un bureau en verre ou très lisse où un coin qui se soulève peut gêner la souris.
+Un tapis XXL neuf arrive souvent **roulé** dans son emballage : laisse-le se mettre à plat un jour ou deux (ou pose des livres aux coins) avant de juger sa tenue, le temps que le matériau se détende. Vérifie que la base repose bien sur toute la surface, sans plis, surtout sur un bureau en verre ou très lisse où un coin qui se soulève peut gêner la souris.
 
-Côté entretien, Logitech recommande pour ses tapis en tissu un **chiffon doux légèrement humide**, un peu de savon sur les taches, un rinçage au chiffon puis un séchage **à plat** (ni lave-linge, ni sèche-linge). Un passage régulier pour retirer miettes et poussière évite que la surface ne devienne rugueuse sous la souris. Un tapis à **bords cousus** vieillit mieux : sans cette finition, le tissu peut s'effilocher sur les tranches au fil des mois.
+Côté entretien, Logitech recommande pour ses tapis en tissu un **chiffon doux légèrement humide**, un peu de savon sur les taches, un rinçage au chiffon puis un séchage à plat (ni lave-linge, ni sèche-linge). Un passage régulier pour retirer miettes et poussière évite que la surface ne devienne rugueuse sous la souris. Un tapis à bords cousus vieillit mieux : sans cette finition, le tissu peut s'effilocher sur les tranches au fil des mois.
 
-## Notre choix
+## Le tapis XXL qu'on retient
 
-Le [Logitech G840 XL](https://www.amazon.fr/s?k=logitech+g840+xl&tag=monbureauconnecte0d-21), au format 90 x 40 cm, coche les cases essentielles pour un usage bureau au quotidien : surface tissu lisse et silencieuse, base en caoutchouc qui ne bouge pas même sur un plateau lisse, et une taille qui accueille confortablement un clavier compact et une souris sans empiéter sur le reste du bureau. Une valeur sûre plutôt qu'un choix spectaculaire, ce qui correspond bien à l'usage recherché ici.
+Le [Logitech G840 XL](https://www.amazon.fr/s?k=logitech+g840+xl&tag=monbureauconnecte0d-21), au format 90 x 40 cm, coche les cases essentielles pour un usage bureau : surface tissu lisse et silencieuse, base en caoutchouc qui ne bouge pas même sur un plateau lisse, et une taille qui accueille confortablement un clavier compact et une souris sans empiéter sur le reste du bureau. Une valeur sûre plutôt qu'un choix spectaculaire, ce qui correspond bien à l'usage recherché ici.
 
 > **L'essentiel à retenir**
-> Un tapis XXL **unifie** la zone clavier + souris sur une surface lisse, protège le plateau et met fin aux zones de glisse disparates. L'essentiel : une **taille adaptée** à ton bureau (80-90 cm sur un bureau standard) et une **base antidérapante** fiable. Le **tissu tissé** est le plus polyvalent, avec des **bords cousus** pour durer. Un modèle « gaming » sobre fait parfaitement l'affaire au bureau.
+> Un tapis XXL unifie la zone clavier + souris sur une surface lisse, protège le plateau et met fin aux zones de glisse disparates. L'essentiel : une taille adaptée à ton bureau (80-90 cm sur un bureau standard) et une base antidérapante fiable. Le tissu tissé est le plus polyvalent, avec des bords cousus pour durer. Un modèle « gaming » sobre fait parfaitement l'affaire au bureau.
 
 ## Ce qu'il faut vérifier, et ce qui relève du goût
 

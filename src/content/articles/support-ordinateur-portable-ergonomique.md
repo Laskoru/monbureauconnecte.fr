@@ -53,7 +53,7 @@ faq:
 
 ## Pourquoi un support d'ordinateur portable ergonomique soulage la nuque
 
-Un ordinateur portable posé à plat sur le bureau place l'écran **bien en dessous du niveau des yeux**, ce qui oblige à baisser la tête pendant des heures. Sur la durée, cette position penchée peut provoquer des **douleurs à la nuque et aux épaules** en télétravail (le fameux « cou du portable »), ce qu'un support d'ordinateur portable ergonomique aide à éviter. Il relève l'écran à une hauteur plus proche du regard, ce qui redresse naturellement la posture et soulage la chaîne cervicale.
+Un ordinateur portable posé à plat sur le bureau place l'écran **bien en dessous du niveau des yeux**, ce qui oblige à baisser la tête pendant des heures. Sur la durée, cette position penchée peut provoquer des douleurs à la nuque et aux épaules en télétravail (le fameux « cou du portable »), ce qu'un support d'ordinateur portable ergonomique aide à éviter. Il relève l'écran à une hauteur plus proche du regard, ce qui redresse naturellement la posture et soulage la chaîne cervicale.
 
 C'est, avec le clavier externe, l'un des changements les moins chers qu'on puisse faire sur un poste de travail nomade, pour un problème que beaucoup subissent sans y penser.
 
@@ -61,7 +61,7 @@ C'est, avec le clavier externe, l'un des changements les moins chers qu'on puiss
 
 ## Le duo indispensable : support + clavier externe
 
-C'est le point clé, souvent mal compris. Un support **relève l'écran** (parfait pour la nuque), mais il **éloigne du même coup le clavier intégré**, qui se retrouve trop haut et trop loin pour taper confortablement. Le support seul déplace donc le problème de la nuque vers les épaules et les poignets.
+C'est le point clé, souvent mal compris. Un support **relève l'écran** (parfait pour la nuque), mais il éloigne du même coup le clavier intégré, qui se retrouve trop haut et trop loin pour taper confortablement. Le support seul déplace donc le problème de la nuque vers les épaules et les poignets.
 
 La solution est simple : **support pour l'écran + clavier et souris externes** posés à bonne hauteur sur le bureau. On se rapproche alors de l'ergonomie d'un poste fixe (écran à hauteur du regard, avant-bras horizontaux) pour un budget dérisoire face à un écran externe. C'est la configuration minimale à viser dès qu'on travaille plusieurs heures par jour sur un portable ; quand c'est possible, l'INRS privilégie même un écran externe relié à une station d'accueil.
 
@@ -94,16 +94,16 @@ Pour un poste fixe, un modèle en aluminium avec plusieurs hauteurs et une bonne
 
 ## Support portable ou bras d'écran ?
 
-Deux solutions pour remonter l'écran, deux usages. Le **support portable** est idéal quand l'ordinateur portable **reste ton écran principal** : léger, souvent nomade, peu cher. Le [bras d'écran](/articles/bras-support-ecran-articule/) s'adresse plutôt à ceux qui branchent le portable sur un **moniteur externe** : il règle ce dernier au millimètre et libère le plateau. Beaucoup combinent d'ailleurs les deux : portable sur support en écran secondaire, moniteur externe sur bras en écran principal. Pour un simple portable, le support suffit et coûte bien moins cher qu'un moniteur externe sur bras.
+Deux solutions pour remonter l'écran, deux usages. Le **support portable** est idéal quand l'ordinateur portable reste ton écran principal : léger, souvent nomade, peu cher. Le [bras d'écran](/articles/bras-support-ecran-articule/) s'adresse plutôt à ceux qui branchent le portable sur un moniteur externe : il règle ce dernier au millimètre et libère le plateau. Beaucoup combinent d'ailleurs les deux : portable sur support en écran secondaire, moniteur externe sur bras en écran principal. Pour un simple portable, le support suffit et coûte bien moins cher qu'un moniteur externe sur bras.
 
 ## Bien régler la hauteur, éviter les erreurs
 
 Une fois le support en place, le réglage compte autant que l'achat. La règle est la même que pour un écran classique : le **haut de l'écran au niveau des yeux**, à environ une longueur de bras (50 à 70 cm selon l'INRS). Sur un portable, cela revient souvent à le surélever plus qu'on ne le croit : monte d'un cran de plus que ton premier réflexe, la tendance naturelle étant de rester trop bas. Si tu branches un moniteur externe, le [calculateur de taille d'écran et de distance](/calculateur-taille-ecran/) t'indique où le placer selon sa taille.
 
-Trois erreurs reviennent souvent. **Utiliser le support sans clavier externe** : on l'a dit, c'est le piège n°1, qui déplace la tension vers les épaules. **Choisir un support instable** : s'il vibre quand on touche l'écran ou le clavier intégré, on n'osera pas s'appuyer et on s'en méfiera. **Négliger la ventilation** sur un portable qui chauffe : un support plein peut piéger la chaleur, alors qu'un modèle ajouré l'évacue. Enfin, pense à la **connectique** : une fois l'ordinateur surélevé et fermé (ou en écran secondaire), un [hub USB-C ou station d'accueil](/articles/hub-usb-c-station-accueil/) évite de tendre les câbles vers un portable désormais en hauteur.
+Trois erreurs reviennent souvent. **Utiliser le support sans clavier externe** : on l'a dit, c'est le piège n°1, qui déplace la tension vers les épaules. Choisir un support instable : s'il vibre quand on touche l'écran ou le clavier intégré, on n'osera pas s'appuyer et on s'en méfiera. Négliger la ventilation sur un portable qui chauffe : un support plein peut piéger la chaleur, alors qu'un modèle ajouré l'évacue. Enfin, pense à la connectique : une fois l'ordinateur surélevé et fermé (ou en écran secondaire), un [hub USB-C ou station d'accueil](/articles/hub-usb-c-station-accueil/) évite de tendre les câbles vers un portable désormais en hauteur.
 
 > **L'essentiel à retenir**
-> Un support remonte l'écran du portable **au niveau des yeux** et soulage la nuque, mais **jamais seul** : il faut lui associer un **clavier et une souris externes**, sinon on déplace le problème vers les épaules. Vise un modèle **stable, ventilé, à plusieurs hauteurs** (fixe pour un poste, pliable si tu bouges). C'est l'ergonomie d'un vrai poste pour un budget modeste.
+> Un support remonte l'écran du portable au niveau des yeux et soulage la nuque, mais jamais seul : il faut lui associer un clavier et une souris externes, sinon on déplace le problème vers les épaules. Vise un modèle stable, ventilé, à plusieurs hauteurs (fixe pour un poste, pliable si tu bouges). C'est l'ergonomie d'un vrai poste pour un budget modeste.
 
 ## Le bilan
 

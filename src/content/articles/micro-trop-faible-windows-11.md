@@ -26,17 +26,17 @@ sources:
     url: "https://support.microsoft.com/fr-fr/windows/hardware/audio/fix-distorted-or-crackling-audio-in-windows"
 ---
 
-Un micro trop faible sous Windows 11 se règle en général dans **Paramètres > Système > Son**, section **Entrée** : choisis ton micro, puis monte le **volume d'entrée** en t'enregistrant avec le test intégré. Si ce n'est pas suffisant, vérifie que Windows utilise le bon micro, que ce micro est bien placé, et que ton logiciel de visio ne baisse pas le niveau de son côté.
+Un micro trop faible sous Windows 11 se règle en général dans **Paramètres > Système > Son**, section Entrée : choisis ton micro, puis monte le volume d'entrée en t'enregistrant avec le test intégré. Si ce n'est pas suffisant, vérifie que Windows utilise le bon micro, que ce micro est bien placé, et que ton logiciel de visio ne baisse pas le niveau de son côté.
 
 ## Micro trop faible Windows 11 : le volume d'entrée
 
-Ouvre **Démarrer > Paramètres > Système > Son**. Dans la section **Entrée**, clique sur ton micro pour afficher ses propriétés. Sous **Paramètres d'entrée**, lance **Démarrer le test**, parle normalement, arrête le test et écoute l'échantillon avec **Lire**. Ajuste ensuite le curseur de **volume d'entrée** et recommence jusqu'à obtenir une voix nette.
+Ouvre **Démarrer > Paramètres > Système > Son**. Dans la section Entrée, clique sur ton micro pour afficher ses propriétés. Sous Paramètres d'entrée, lance Démarrer le test, parle normalement, arrête le test et écoute l'échantillon avec Lire. Ajuste ensuite le curseur de volume d'entrée et recommence jusqu'à obtenir une voix nette.
 
 Cet aller-retour vaut mieux que de pousser le curseur à fond d'un coup. Un niveau trop haut fait saturer la voix sur les syllabes fortes et ramasse tous les bruits de la pièce.
 
 ## Le bon micro, au bon endroit
 
-Beaucoup de « micros trop faibles » sont en fait le mauvais micro. Un portable avec un casque branché peut continuer à écouter son micro intégré, loin de ta bouche. Dans la même page **Son**, à la ligne **Choisir un appareil pour parler ou enregistrer**, sélectionne le micro de ton casque ou ton micro USB.
+Beaucoup de « micros trop faibles » sont en fait le mauvais micro. Un portable avec un casque branché peut continuer à écouter son micro intégré, loin de ta bouche. Dans la même page **Son**, à la ligne Choisir un appareil pour parler ou enregistrer, sélectionne le micro de ton casque ou ton micro USB.
 
 Microsoft cite aussi deux vérifications évidentes et souvent oubliées :
 
@@ -47,7 +47,7 @@ Si ton casque a un bouton de sourdine sur le câble ou sur l'oreillette, vérifi
 
 ## L'amplification du micro : le niveau au-dessus
 
-Le curseur de volume a ses limites. L'ancienne fenêtre **Propriétés du microphone** offre un second réglage : dans l'onglet **Niveaux**, Microsoft décrit deux curseurs, **Microphone** et **Amplification du microphone**. L'amplification ajoute un gain supplémentaire, utile pour un micro intégré ou un micro-cravate faible.
+Le curseur de volume a ses limites. L'ancienne fenêtre **Propriétés du microphone** offre un second réglage : dans l'onglet Niveaux, Microsoft décrit deux curseurs, Microphone et Amplification du microphone. L'amplification ajoute un gain supplémentaire, utile pour un micro intégré ou un micro-cravate faible.
 
 Utilise-la avec parcimonie. Elle remonte la voix, mais aussi le souffle de l'ordinateur et le bruit de fond. Rapprocher le micro de quelques centimètres donne souvent plus qu'un palier d'amplification, sans le souffle.
 
@@ -57,7 +57,7 @@ Ta voix est bonne dans le test Windows mais faible en réunion ? Le logiciel de 
 
 1. Choisis le bon micro dans le menu **Microphone**.
 2. Active **Régler automatiquement la sensibilité du micro** : Microsoft le présente comme le moyen pour que tout le monde t'entende à un niveau sonore constant pendant une réunion.
-3. Dans **Suppression du bruit**, l'option **Bruit de fond uniquement** retire les bruits autour de toi, et **Isolation de la voix** supprime les autres voix captées par ton micro.
+3. Dans **Suppression du bruit**, l'option Bruit de fond uniquement retire les bruits autour de toi, et Isolation de la voix supprime les autres voix captées par ton micro.
 4. Lance **Passer un appel de test** pour vérifier le résultat.
 
 Discord, Zoom ou Google Meet ont des menus équivalents, avec leur propre choix de périphérique d'entrée et leur propre volume. Vérifie-les une fois, sinon le logiciel peut annuler ce que tu as réglé dans Windows.

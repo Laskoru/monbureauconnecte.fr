@@ -58,7 +58,7 @@ Rester assis sans bouger pendant des heures est l'un des points les plus documen
 
 Ce n'est pas un gadget réservé aux passionnés d'ergonomie. C'est un complément logique pour qui possède déjà un bureau réglable en hauteur et alterne entre position assise et debout : le tabouret comble l'entre-deux, ce moment où rester debout complètement devient fatigant mais où se rasseoir sur une chaise classique casse la dynamique. Il trouve aussi sa place devant un plan de travail haut fixe, pour des tâches courtes qui ne justifient pas une vraie chaise.
 
-## Les critères qui font vraiment la différence
+## Hauteur, assise et stabilité
 
 - **La plage de hauteur réglable** : plus elle est large, plus le tabouret s'adapte à un bureau fixe classique et à un bureau assis-debout relevé. Une plage étroite limite son usage à une seule configuration.
 - **La stabilité de la base** : un pied large avec des patins antidérapants évite les glissades sur un sol dur, surtout en carrelage ou parquet verni. Une base trop étroite donne une impression d'instabilité qui décourage l'usage régulier.
@@ -67,7 +67,7 @@ Ce n'est pas un gadget réservé aux passionnés d'ergonomie. C'est un compléme
 - **Le poids et la portabilité** : dans un bureau partagé ou pour un usage occasionnel, un modèle léger, facile à glisser sous le bureau ou à déplacer d'un poste à l'autre, est plus pratique qu'un tabouret volumineux fixe.
 - **La charge maximale annoncée** : un point à vérifier avant l'achat, en particulier sur les modèles les plus légers, dont la base étroite limite souvent le poids admissible.
 - **La présence d'un repose-pieds** : en position haute, les pieds ne touchent plus le sol. Sans repose-pieds réglable, tout le poids des jambes tire sur les cuisses et l'assise devient vite désagréable.
-## Comment choisir selon ton usage
+## Bureau haut, atelier ou alternance assis-debout
 
 **Pour des sessions longues derrière un plan de travail haut** : un siège assis-debout doté d'un dossier et d'un repose-pieds réglable soulage nettement plus qu'un tabouret nu. Le dossier ne sert pas à s'avachir mais à caler ponctuellement le bas du dos, et le repose-pieds évite que les jambes pendent dans le vide en position haute.
 
@@ -81,14 +81,14 @@ Ce n'est pas un gadget réservé aux passionnés d'ergonomie. C'est un compléme
 
 Un tabouret assis-debout ne dispense pas de se lever régulièrement et de marcher un peu : il reste une position assise, même active. Il ne corrige pas non plus un écran mal réglé ou un clavier trop loin : ces réglages restent à faire indépendamment de l'assise choisie. Et il ne convient pas à toutes les tâches : pour une session de visioconférence longue ou un travail qui demande une concentration soutenue sur plusieurs heures, une chaise avec dossier reste plus adaptée.
 
-Il vaut aussi la peine de vérifier, avant d'acheter, la hauteur du bureau utilisé au quotidien : un tabouret assis-debout n'a d'intérêt que si le plan de travail permet réellement une position semi-debout confortable. Sur un bureau bas fixe, il n'apporte rien de plus qu'une chaise classique.
+Il vaut aussi la peine de vérifier, avant d'acheter, la hauteur du bureau utilisé : un tabouret assis-debout n'a d'intérêt que si le plan de travail permet réellement une position semi-debout confortable. Sur un bureau bas fixe, il n'apporte rien de plus qu'une chaise classique.
 
 ## Combien ça coûte
 
-Les prix couvrent une large fourchette. Un **tabouret basculant simple** reste le plus abordable, largement suffisant pour de l'appoint. Un **tabouret dynamique** complet, avec hauteur généreuse, base large et parfois dossier ou repose-pieds, coûte davantage, et les **sièges selle** ergonomiques de qualité montent encore plus haut. Le bon repère : inutile de viser le plus cher si tu ne t'en sers qu'une ou deux heures par jour en complément d'une bonne chaise. C'est justement là que le tabouret prend tout son sens, pas en remplacement.
+Les prix couvrent une large fourchette. Un **tabouret basculant simple** reste le plus abordable, largement suffisant pour de l'appoint. Un tabouret dynamique complet, avec hauteur généreuse, base large et parfois dossier ou repose-pieds, coûte davantage, et les sièges selle ergonomiques de qualité montent encore plus haut. Le bon repère : inutile de viser le plus cher si tu ne t'en sers qu'une ou deux heures par jour en complément d'une bonne chaise. C'est justement là que le tabouret prend tout son sens, pas en remplacement.
 
 > **L'essentiel à retenir**
-> Un tabouret assis-debout sert à **alterner les appuis**, pas à remplacer la chaise : quelques créneaux, surtout quand le bureau est en position haute. Le **tabouret dynamique** (assise basculante) est polyvalent ; le **siège selle** ouvre les hanches mais demande de l'adaptation. Vérifie que la **hauteur** couvre ton bureau relevé, et vise une **base stable**. Utilisé en continu 8 h, il fatigue : alterne-le avec ta chaise.
+> Un tabouret assis-debout sert à alterner les appuis, pas à remplacer la chaise : quelques créneaux, surtout quand le bureau est en position haute. Le tabouret dynamique (assise basculante) est polyvalent ; le siège selle ouvre les hanches mais demande de l'adaptation. Vérifie que la hauteur couvre ton bureau relevé, et vise une base stable. Utilisé en continu 8 h, il fatigue : alterne-le avec ta chaise.
 
 Le tabouret assis-debout, qu'il prenne la forme d'une assise dynamique nue ou d'un siège haut avec dossier et repose-pieds, répond à un vrai besoin : casser la position statique sans repasser sans arrêt de la position assise à la position debout complète. Le choix se joue surtout sur la plage de hauteur réglable, la stabilité de la base et le type d'assise retenu, plus que sur le prix affiché. Utilisé en alternance avec une vraie chaise de bureau, quelques heures par jour, il apporte un vrai bénéfice de mouvement sans demander un changement complet de poste de travail.
 

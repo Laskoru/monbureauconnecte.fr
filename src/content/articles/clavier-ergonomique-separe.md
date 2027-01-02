@@ -53,7 +53,7 @@ faq:
 
 ## Pourquoi passer à un clavier ergonomique séparé
 
-Un clavier classique oblige les poignets à se tourner légèrement vers l'intérieur (déviation cubitale) pour aligner les mains sur les touches du centre, une position qui n'a rien de naturel sur plusieurs heures de frappe quotidienne. Un clavier ergonomique séparé, **scindé en deux parties** (ou simplement courbé), permet de garder les mains et les avant-bras dans un **alignement plus naturel**, ce qui réduit la tension répétée sur les poignets et les tendons.
+Un clavier classique oblige les poignets à se tourner légèrement vers l'intérieur (déviation cubitale) pour aligner les mains sur les touches du centre, une position qui n'a rien de naturel sur plusieurs heures de frappe quotidienne. Un clavier ergonomique séparé, **scindé en deux parties** (ou simplement courbé), permet de garder les mains et les avant-bras dans un alignement plus naturel, ce qui réduit la tension répétée sur les poignets et les tendons.
 
 Ce format intrigue au premier abord, mais il ne s'adresse pas qu'aux personnes déjà en douleur : c'est aussi un choix **préventif** intéressant pour qui tape beaucoup.
 
@@ -63,7 +63,7 @@ Ce format intrigue au premier abord, mais il ne s'adresse pas qu'aux personnes d
 
 ### Le degré de séparation
 
-C'est le grand curseur. On va de la **courbe en une seule pièce** (les deux moitiés sont écartées mais solidaires) aux **deux blocs totalement indépendants** que l'on positionne librement, écartés à la largeur des épaules. Plus la séparation est marquée, plus le poignet est relâché, et plus l'adaptation est longue. L'INRS note aussi qu'un clavier éclaté, plus long qu'un clavier classique, sollicite davantage les épaules et éloigne la souris.
+C'est le grand curseur. On va de la **courbe en une seule pièce** (les deux moitiés sont écartées mais solidaires) aux deux blocs totalement indépendants que l'on positionne librement, écartés à la largeur des épaules. Plus la séparation est marquée, plus le poignet est relâché, et plus l'adaptation est longue. L'INRS note aussi qu'un clavier éclaté, plus long qu'un clavier classique, sollicite davantage les épaules et éloigne la souris.
 
 ### Le repose-poignets
 
@@ -71,7 +71,7 @@ Un **repose-poignets rembourré** bien positionné évite de reposer le poignet 
 
 ### La disposition des touches
 
-Certains modèles déplacent des touches usuelles (**Entrée**, **Retour arrière**) ou adoptent une disposition en colonnes. À vérifier si tu tapes beaucoup : une disposition trop exotique rallonge l'adaptation. Vérifie aussi la présence d'une vraie disposition **AZERTY** française, car beaucoup de claviers ergonomiques sont d'abord pensés pour le QWERTY.
+Certains modèles déplacent des touches usuelles (**Entrée**, Retour arrière) ou adoptent une disposition en colonnes. À vérifier si tu tapes beaucoup : une disposition trop exotique rallonge l'adaptation. Vérifie aussi la présence d'une vraie disposition AZERTY française, car beaucoup de claviers ergonomiques sont d'abord pensés pour le QWERTY.
 
 ### La connectivité
 
@@ -88,24 +88,24 @@ Pour découvrir le format sans trop bouleverser ses habitudes, un clavier à cou
 
 ## Réussir l'adaptation (et ne pas abandonner)
 
-Les premiers jours sont les plus délicats : la vitesse chute, on tape à côté, on doute. C'est **normal** et temporaire. Quelques réflexes aident à passer le cap : garde le nouveau clavier **en usage principal** plutôt que d'alterner avec l'ancien (l'alternance rallonge l'adaptation), fais quelques minutes de **dactylo en ligne** par jour pour reprogrammer les automatismes, et règle bien l'**écartement** des deux moitiés (sur un modèle scindé) à la largeur de tes épaules, avant-bras dans l'axe. Avec une pratique régulière, la vitesse revient, et le confort du poignet, lui, est là dès le début.
+Les premiers jours sont les plus délicats : la vitesse chute, on tape à côté, on doute. C'est **normal** et temporaire. Quelques réflexes aident à passer le cap : garde le nouveau clavier en usage principal plutôt que d'alterner avec l'ancien (l'alternance rallonge l'adaptation), fais quelques minutes de dactylo en ligne par jour pour reprogrammer les automatismes, et règle bien l'écartement des deux moitiés (sur un modèle scindé) à la largeur de tes épaules, avant-bras dans l'axe. Avec une pratique régulière, la vitesse revient, et le confort du poignet, lui, est là dès le début.
 
 ## Penser le poste dans son ensemble
 
-Le clavier ne travaille jamais seul. Pour un vrai bénéfice, il gagne à s'inscrire dans un poste cohérent : une **souris** placée juste à côté (un [clavier compact TKL](/articles/clavier-compact-tkl-sans-pave-numerique/) rapproche la souris et soulage l'épaule), une **hauteur de bureau** qui garde les coudes à 90° ou un peu plus, et si besoin un [repose-poignet](/articles/repose-poignet-clavier-souris/) pour la souris. Côté touches, le débat **mécanique ou membrane** compte moins que l'ergonomie : les deux existent en format ergonomique, la mécanique offrant un retour plus franc et une meilleure durée de vie, la membrane un fonctionnement plus silencieux et moins cher. Choisis selon ta sensibilité au bruit et au toucher, pas l'inverse.
+Le clavier ne travaille jamais seul. Pour un vrai bénéfice, il gagne à s'inscrire dans un poste cohérent : une **souris** placée juste à côté (un [clavier compact TKL](/articles/clavier-compact-tkl-sans-pave-numerique/) rapproche la souris et soulage l'épaule), une hauteur de bureau qui garde les coudes à 90° ou un peu plus, et si besoin un [repose-poignet](/articles/repose-poignet-clavier-souris/) pour la souris. Côté touches, le débat mécanique ou membrane compte moins que l'ergonomie : les deux existent en format ergonomique, la mécanique offrant un retour plus franc et une meilleure durée de vie, la membrane un fonctionnement plus silencieux et moins cher. Choisis selon ta sensibilité au bruit et au toucher, pas l'inverse.
 
 ## Pour qui ce n'est (peut-être) pas utile
 
-Tout le monde n'a pas besoin d'un clavier ergonomique. Si tu tapes **peu** dans la journée, si tu n'as **aucune gêne** et si ton poste est déjà bien réglé, le bénéfice sera marginal et l'adaptation peut agacer pour rien. De même, si tu jongles souvent entre **plusieurs postes** (bureau, portable, salle de réunion), réapprendre un format à chaque fois est contre-productif : mieux vaut alors soigner sa posture et faire des pauses. Le clavier ergo brille surtout pour qui **tape des heures au même poste** et ressent, ou veut prévenir, des tensions au poignet.
+Tout le monde n'a pas besoin d'un clavier ergonomique. Si tu tapes **peu** dans la journée, si tu n'as aucune gêne et si ton poste est déjà bien réglé, le bénéfice sera marginal et l'adaptation peut agacer pour rien. De même, si tu jongles souvent entre plusieurs postes (bureau, portable, salle de réunion), réapprendre un format à chaque fois est contre-productif : mieux vaut alors soigner sa posture et faire des pauses. Le clavier ergo brille surtout pour qui tape des heures au même poste et ressent, ou veut prévenir, des tensions au poignet.
 
 Côté budget, un modèle d'entrée de gamme à courbe en une pièce coûte nettement moins qu'une référence comme l'ERGO K860 ou qu'un clavier scindé haut de gamme ; les prix bougent souvent, compare ceux du moment. Le bénéfice se ressent dès les premiers jours pour le confort, et la vitesse revient avec un peu de pratique : un investissement modéré au regard des années de frappe qu'il accompagne.
 
 ## Gauchers, petites mains, pavé numérique : les détails qui comptent
 
-Quelques points de vigilance avant de commander. Le **pavé numérique** : beaucoup de claviers ergonomiques l'intègrent, ce qui éloigne la souris vers la droite et sollicite l'épaule ; si tu ne t'en sers pas, un modèle **sans pavé** (ou un [pavé externe déporté](/articles/pave-numerique-externe-sans-fil/)) rapproche la souris et complète bien la démarche. Les **petites mains** apprécient les modèles à courbe modérée, moins larges, plutôt que les grands claviers scindés très écartés. Les **gauchers** ne sont pas pénalisés par un clavier (contrairement à certaines souris), mais si tu utilises le pavé numérique de la main gauche, un pavé externe placé à gauche est plus logique. Enfin, vérifie la présence des **touches multimédias** si tu y tiens : certains modèles ergonomiques épurés les suppriment.
+Quelques points de vigilance avant de commander. Le **pavé numérique** : beaucoup de claviers ergonomiques l'intègrent, ce qui éloigne la souris vers la droite et sollicite l'épaule ; si tu ne t'en sers pas, un modèle sans pavé (ou un [pavé externe déporté](/articles/pave-numerique-externe-sans-fil/)) rapproche la souris et complète bien la démarche. Les petites mains apprécient les modèles à courbe modérée, moins larges, plutôt que les grands claviers scindés très écartés. Les gauchers ne sont pas pénalisés par un clavier (contrairement à certaines souris), mais si tu utilises le pavé numérique de la main gauche, un pavé externe placé à gauche est plus logique. Enfin, vérifie la présence des touches multimédias si tu y tiens : certains modèles ergonomiques épurés les suppriment.
 
 > **L'essentiel à retenir**
-> Le clavier ergo remet les **poignets droits** et soulage la frappe prolongée. Débute avec une **courbe en une pièce** (adaptation rapide) ; passe à une **vraie séparation** si tu as déjà mal ou si tu tapes des heures. Vérifie le **repose-poignets** et la disposition **AZERTY**. Ce n'est pas un accélérateur de frappe, c'est un confort qui ménage les poignets.
+> Le clavier ergo remet les poignets droits et soulage la frappe prolongée. Débute avec une courbe en une pièce (adaptation rapide) ; passe à une vraie séparation si tu as déjà mal ou si tu tapes des heures. Vérifie le repose-poignets et la disposition AZERTY. Ce n'est pas un accélérateur de frappe, c'est un confort qui ménage les poignets.
 
 ## Pour aller plus loin
 

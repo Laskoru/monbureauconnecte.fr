@@ -34,7 +34,7 @@ Quand ta station d'accueil ne détecte pas l'écran, la cause est presque toujou
 
 ## Station d'accueil ne détecte pas l'écran : vérifie d'abord le câble et le port
 
-Un port USB-C ne transporte pas forcément la vidéo. Microsoft rappelle que pour afficher un écran externe, le PC doit disposer d'un port USB-C qui prend en charge le **mode alternatif DisplayPort** ou la norme **Thunderbolt** : un port réservé aux données ou à la charge n'affichera jamais rien, quelle que soit la station branchée dessus. Sur un portable avec plusieurs ports USB-C, ils n'ont pas toujours les mêmes capacités : regarde la fiche technique de ton modèle si le doute persiste.
+Un port USB-C ne transporte pas forcément la vidéo. Microsoft rappelle que pour afficher un écran externe, le PC doit disposer d'un port USB-C qui prend en charge le **mode alternatif DisplayPort** ou la norme Thunderbolt : un port réservé aux données ou à la charge n'affichera jamais rien, quelle que soit la station branchée dessus. Sur un portable avec plusieurs ports USB-C, ils n'ont pas toujours les mêmes capacités : regarde la fiche technique de ton modèle si le doute persiste.
 
 Côté Mac, Apple donne la même logique dans sa page sur les écrans externes sans image : l'adaptateur ou le câble doit lui aussi gérer le DisplayPort en mode alternatif, ou le Thunderbolt 3/4, sinon l'image ne passe pas même si le port du Mac le permet. Vérifie les deux bouts du câble, enfoncés à fond, et essaie un autre câble si tu en as un : un câble livré avec un simple chargeur ne transporte souvent que l'alimentation.
 
@@ -44,17 +44,17 @@ Le test le plus parlant reste de brancher l'écran **directement** sur l'ordinat
 
 Si le câble et le port sont bons mais que l'écran reste sur « Aucun signal », le pilote graphique est le suspect suivant. Microsoft indique que le raccourci **Windows + Ctrl + Maj + B** peut réinitialiser le pilote et faire réapparaître l'image en quelques secondes, tout en précisant que ça ne fonctionne pas toujours.
 
-Si rien ne se passe, l'étape suivante est un vrai redémarrage de l'ordinateur, puis, si besoin, une réinstallation du pilote : ouvre le **Gestionnaire de périphériques**, déplie **Cartes graphiques**, clic droit sur la carte, puis **Mettre à jour le pilote** et laisse Windows chercher automatiquement.
+Si rien ne se passe, l'étape suivante est un vrai redémarrage de l'ordinateur, puis, si besoin, une réinstallation du pilote : ouvre le **Gestionnaire de périphériques**, déplie Cartes graphiques, clic droit sur la carte, puis Mettre à jour le pilote et laisse Windows chercher automatiquement.
 
 Microsoft ajoute un conseil utile pour les stations d'accueil en particulier : débrancher temporairement tous les autres accessoires connectés au PC. Trop d'appareils en mode alternatif branchés en même temps peuvent créer des conflits et empêcher la détection d'un nouvel écran. Si tu passes par un [hub USB-C ou une station d'accueil](/articles/hub-usb-c-station-accueil/) chargée d'accessoires, allège-la un instant pour isoler le problème.
 
 ## Sur Mac : pourquoi un MacBook M1 ou M2 ne gère qu'un seul écran externe
 
-Sur Mac, une station d'accueil qui ne détecte le deuxième écran peut tout simplement se heurter à une limite matérielle, pas à une panne. Les fiches techniques Apple sont claires sur ce point : un MacBook Air à puce **M1** ou à puce **M2** prend en charge **un seul écran externe**, jusqu'à **6K à 60 Hz**, en plus de l'écran intégré. Une station d'accueil, même haut de gamme, ne fait pas apparaître un deuxième écran sur ces machines : la limite vient du processeur, pas du dock.
+Sur Mac, une station d'accueil qui ne détecte le deuxième écran peut tout simplement se heurter à une limite matérielle, pas à une panne. Les fiches techniques Apple sont claires sur ce point : un MacBook Air à puce **M1** ou à puce M2 prend en charge un seul écran externe, jusqu'à 6K à 60 Hz, en plus de l'écran intégré. Une station d'accueil, même haut de gamme, ne fait pas apparaître un deuxième écran sur ces machines : la limite vient du processeur, pas du dock.
 
 Si ton Mac est équipé d'une puce plus récente (M3 avec le capot fermé, M4 et au-delà), le nombre d'écrans gérés change : vérifie la fiche technique officielle de ton modèle précis avant de conclure à une panne.
 
-Pour le premier écran externe qui refuse de s'afficher, Apple détaille une suite de vérifications : s'assurer que les câbles d'alimentation et vidéo sont bien enfoncés aux deux extrémités, que l'adaptateur gère la résolution et la fréquence demandées, et brancher l'écran directement sur un port du Mac plutôt que via le hub en cas de doute. Si le Mac ne détecte toujours rien, Apple propose de débrancher puis rebrancher l'écran, ou de maintenir la touche **Option** et de cliquer sur **Détecter les moniteurs** dans les réglages Moniteurs.
+Pour le premier écran externe qui refuse de s'afficher, Apple détaille une suite de vérifications : s'assurer que les câbles d'alimentation et vidéo sont bien enfoncés aux deux extrémités, que l'adaptateur gère la résolution et la fréquence demandées, et brancher l'écran directement sur un port du Mac plutôt que via le hub en cas de doute. Si le Mac ne détecte toujours rien, Apple propose de débrancher puis rebrancher l'écran, ou de maintenir la touche **Option** et de cliquer sur Détecter les moniteurs dans les réglages Moniteurs.
 
 ## Quand changer de station d'accueil
 

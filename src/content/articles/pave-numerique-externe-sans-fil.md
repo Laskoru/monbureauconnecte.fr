@@ -53,22 +53,22 @@ faq:
 
 ## À quoi sert un pavé numérique sans fil ?
 
-Les **ordinateurs portables** et les **claviers compacts** (format TKL, sans pavé) font gagner de la place… mais quand il s'agit de **saisir beaucoup de chiffres** (tableur, comptabilité, saisie de données, caisse), l'absence de pavé numérique devient vite pénible. Un **pavé numérique sans fil** résout le problème : on le pose où l'on veut sur le bureau, sans câble, et la saisie des chiffres redevient rapide et confortable.
+Les **ordinateurs portables** et les claviers compacts (format TKL, sans pavé) font gagner de la place… mais quand il s'agit de saisir beaucoup de chiffres (tableur, comptabilité, saisie de données, caisse), l'absence de pavé numérique devient vite pénible. Un pavé numérique sans fil résout le problème : on le pose où l'on veut sur le bureau, sans câble, et la saisie des chiffres redevient rapide et confortable.
 
-Concrètement, le gain de temps est net. Saisir une colonne de chiffres à une main sur un vrai pavé, sans quitter l'écran des yeux, va bien plus vite que de viser la rangée de chiffres tout en haut du clavier, touche par touche. Pour quiconque manipule des nombres au quotidien, ce n'est pas un gadget mais un **outil de productivité**, au même titre qu'une bonne souris. Et comme il est sans fil, il n'ajoute aucun câble au bureau.
+Le gain de temps est net. Saisir une colonne de chiffres à une main sur un vrai pavé, sans quitter l'écran des yeux, va bien plus vite que de viser la rangée de chiffres tout en haut du clavier, touche par touche. Pour quiconque manipule des nombres, ce n'est pas un gadget mais un **outil de productivité**, au même titre qu'une bonne souris. Et comme il est sans fil, il n'ajoute aucun câble au bureau.
 
-## Les critères qui comptent vraiment
+## Connexion, touches et autonomie
 
 ### Le type de liaison : RF (dongle) ou Bluetooth
 
 C'est le choix structurant :
 
-- **RF 2,4 GHz (récepteur USB)** : on branche le dongle, ça fonctionne **immédiatement**, sans appairage ni pilote, avec une **latence minime**. Le plus simple et le plus fiable pour un poste fixe.
-- **Bluetooth** : n'occupe **aucun port USB**, se couple à un PC comme à une tablette, mais demande un **appairage** et parfois une reconnexion. Idéal si tu manques de ports ou travailles en nomade.
+- **RF 2,4 GHz (récepteur USB)** : on branche le dongle, ça fonctionne immédiatement, sans appairage ni pilote, avec une latence minime. Le plus simple et le plus fiable pour un poste fixe.
+- **Bluetooth** : n'occupe aucun port USB, se couple à un PC comme à une tablette, mais demande un appairage et parfois une reconnexion. Idéal si tu manques de ports ou travailles en nomade.
 
 ### L'alimentation et l'autonomie
 
-Deux écoles : **piles** (souvent AAA, autonomie de plusieurs mois avec veille auto) ou **batterie rechargeable USB** (pas de piles à acheter, mais recharge périodique). Dans les deux cas, vérifie la présence d'un **interrupteur** et d'une **mise en veille automatique** qui préserve l'autonomie.
+Deux écoles : **piles** (souvent AAA, autonomie de plusieurs mois avec veille auto) ou batterie rechargeable USB (pas de piles à acheter, mais recharge périodique). Dans les deux cas, vérifie la présence d'un interrupteur et d'une mise en veille automatique qui préserve l'autonomie.
 
 ### Le nombre de touches et l'agencement
 
@@ -76,36 +76,36 @@ Un pavé complet compte en général **une vingtaine de touches** (chiffres, op�
 
 ### La compacité et la stabilité
 
-Un [pavé **fin et léger**](https://www.amazon.fr/s?k=trust+pave+numerique+sans+fil&tag=monbureauconnecte0d-21) se glisse dans un sac et se pose facilement à droite **ou à gauche** du clavier. Des **patins antidérapants** évitent qu'il ne glisse pendant la frappe rapide.
+Un [pavé **fin et léger**](https://www.amazon.fr/s?k=trust+pave+numerique+sans+fil&tag=monbureauconnecte0d-21) se glisse dans un sac et se pose facilement à droite ou à gauche du clavier. Des patins antidérapants évitent qu'il ne glisse pendant la frappe rapide.
 
 ### La compatibilité
 
-La plupart des modèles fonctionnent sous **Windows, macOS et Linux** sans pilote. Attention à la gestion du **Verr. Num** sur certains portables et à quelques agencements pensés pour un OS précis.
-## Comment choisir selon ton usage
+La plupart des modèles fonctionnent sous **Windows, macOS et Linux** sans pilote. Attention à la gestion du Verr. Num sur certains portables et à quelques agencements pensés pour un OS précis.
+## Saisie comptable ou usage d'appoint
 
-- **Poste fixe, simplicité maximale** : un modèle **RF 2,4 GHz** avec dongle, plug and play.
-- **Manque de ports USB ou usage nomade** : un modèle **Bluetooth**.
-- **Saisie intensive (compta, data)** : privilégie un pavé **22 touches** avec bonne course de frappe.
-- **Tu alternes droite/gauche** : un modèle **compact et léger**, facile à déplacer.
+- **Poste fixe, simplicité maximale** : un modèle RF 2,4 GHz avec dongle, plug and play.
+- **Manque de ports USB ou usage nomade** : un modèle Bluetooth.
+- **Saisie intensive (compta, data)** : privilégie un pavé 22 touches avec bonne course de frappe.
+- **Tu alternes droite/gauche** : un modèle compact et léger, facile à déplacer.
 
-## Les idées reçues
+## Pavé numérique externe : les fausses pistes
 
-« Un pavé externe, c'est superflu » : pour qui saisit des chiffres au quotidien, c'est au contraire un **gain de temps considérable** et un vrai confort par rapport à la rangée de chiffres du portable.
+« Un pavé externe, c'est superflu » : pour qui saisit des chiffres, c'est au contraire un **gain de temps considérable** et un vrai confort par rapport à la rangée de chiffres du portable.
 
 « Sans fil = latence » : en RF 2,4 GHz, la latence est **imperceptible** en bureautique. Le sans-fil ne pénalise pas la saisie.
 
 ## Bien le placer et l'utiliser au quotidien
 
-Un pavé externe a un avantage qu'un clavier complet n'a pas : tu le poses **où tu veux**. Un droitier le met à droite du clavier, comme sur un clavier complet ; mais un **gaucher** peut le placer à gauche, ce qui libère la main droite pour la souris et évite de tendre le bras par-dessus le clavier, un vrai gain de confort trop souvent ignoré. Sur un bureau étroit, on peut aussi le glisser juste au-dessus du clavier compact quand on saisit, puis le ranger.
+Un pavé externe a un avantage qu'un clavier complet n'a pas : tu le poses **où tu veux**. Un droitier le met à droite du clavier, comme sur un clavier complet ; mais un gaucher peut le placer à gauche, ce qui libère la main droite pour la souris et évite de tendre le bras par-dessus le clavier, un vrai gain de confort trop souvent ignoré. Sur un bureau étroit, on peut aussi le glisser juste au-dessus du clavier compact quand on saisit, puis le ranger.
 
-Deux détails techniques valent la peine d'être vérifiés à la première utilisation. Le **Verrouillage numérique (Verr. Num)** : sur certains ordinateurs portables, l'état du Verr. Num est partagé avec le clavier intégré et peut désactiver le pavé externe. Une simple pression sur la touche règle généralement le souci. Et l'**agencement** : quelques modèles, pensés d'abord pour un marché anglophone, placent la virgule décimale ou la touche « = » différemment ; un coup d'œil aux touches avant l'achat évite la mauvaise surprise pour qui fait de la comptabilité.
+Deux détails techniques valent la peine d'être vérifiés à la première utilisation. Le **Verrouillage numérique (Verr. Num)** : sur certains ordinateurs portables, l'état du Verr. Num est partagé avec le clavier intégré et peut désactiver le pavé externe. Une simple pression sur la touche règle généralement le souci. Et l'agencement : quelques modèles, pensés d'abord pour un marché anglophone, placent la virgule décimale ou la touche « = » différemment ; un coup d'œil aux touches avant l'achat évite la mauvaise surprise pour qui fait de la comptabilité.
 
 ## Pavé numérique externe ou clavier complet ?
 
-La question se pose forcément quand on quitte un clavier complet. Le **clavier complet** intègre tout, sans accessoire à gérer ni pile à surveiller, mais il repousse la souris loin sur la droite, et l'INRS rappelle qu'une souris trop éloignée peut surcharger l'épaule. C'est pourquoi il conseille un clavier sans pavé numérique à qui s'en sert peu. Le duo **clavier compact + pavé externe** demande un périphérique de plus, mais offre une souplesse que le clavier complet n'a pas : la souris reste proche du clavier au quotidien, et le pavé ne rejoint le bureau que lors des séances de saisie chiffrée. Pour qui saisit des chiffres **par intermittence** (quelques heures par semaine), c'est souvent le meilleur des deux mondes ; pour de la saisie **intensive et permanente**, un clavier complet reste plus simple. Voir aussi notre guide du [clavier compact TKL](/articles/clavier-compact-tkl-sans-pave-numerique/), le compagnon naturel du pavé externe.
+La question se pose forcément quand on quitte un clavier complet. Le **clavier complet** intègre tout, sans accessoire à gérer ni pile à surveiller, mais il repousse la souris loin sur la droite, et l'INRS rappelle qu'une souris trop éloignée peut surcharger l'épaule. C'est pourquoi il conseille un clavier sans pavé numérique à qui s'en sert peu. Le duo clavier compact + pavé externe demande un périphérique de plus, mais offre une souplesse que le clavier complet n'a pas : la souris reste proche du clavier au quotidien, et le pavé ne rejoint le bureau que lors des séances de saisie chiffrée. Pour qui saisit des chiffres par intermittence (quelques heures par semaine), c'est souvent le meilleur des deux mondes ; pour de la saisie intensive et permanente, un clavier complet reste plus simple. Voir aussi notre guide du [clavier compact TKL](/articles/clavier-compact-tkl-sans-pave-numerique/), le compagnon naturel du pavé externe.
 
 > **L'essentiel à retenir**
-> Le choix se joue d'abord sur la **liaison** : **RF 2,4 GHz** (dongle) pour la simplicité et la fiabilité d'un poste fixe, **Bluetooth** pour économiser un port ou rester nomade. Ajoute une **bonne autonomie** (piles + veille auto, ou USB rechargeable), un **agencement adapté** à ta saisie et un format **compact et stable**. En bureautique, la latence sans fil est imperceptible.
+> Le choix se joue d'abord sur la liaison : RF 2,4 GHz (dongle) pour la simplicité et la fiabilité d'un poste fixe, Bluetooth pour économiser un port ou rester nomade. Ajoute une bonne autonomie (piles + veille auto, ou USB rechargeable), un agencement adapté à ta saisie et un format compact et stable. En bureautique, la latence sans fil est imperceptible.
 
 ## Pour aller plus loin
 

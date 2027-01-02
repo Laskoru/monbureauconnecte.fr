@@ -55,7 +55,7 @@ faq:
 
 ## Pourquoi passer à une souris ergonomique verticale
 
-Une souris classique impose au poignet une **rotation en pronation** permanente (paume tournée vers le bureau) plusieurs heures par jour. Sur la durée, cette position favorise les tensions dans l'avant-bras, voire des douleurs plus sérieuses comme la tendinite ou le syndrome du canal carpien, d'où l'intérêt d'une souris ergonomique verticale. Elle place la main dans une position proche de la **poignée de main** (pouce vers le haut), ce qui relâche cette rotation. En revanche, une étude menée auprès de personnes atteintes du syndrome du canal carpien n'a pas mesuré de baisse de pression dans le canal avec une souris verticale : elle change la position du poignet, sans effet démontré sur le nerf.
+Une souris classique impose au poignet une **rotation en pronation** permanente (paume tournée vers le bureau) plusieurs heures par jour. Sur la durée, cette position favorise les tensions dans l'avant-bras, voire des douleurs plus sérieuses comme la tendinite ou le syndrome du canal carpien, d'où l'intérêt d'une souris ergonomique verticale. Elle place la main dans une position proche de la poignée de main (pouce vers le haut), ce qui relâche cette rotation. En revanche, une étude menée auprès de personnes atteintes du syndrome du canal carpien n'a pas mesuré de baisse de pression dans le canal avec une souris verticale : elle change la position du poignet, sans effet démontré sur le nerf.
 
 Les auteurs de cette étude concluent que le choix d'un accessoire ergonomique reste surtout une affaire de **préférence personnelle**. Autrement dit : si la torsion du poignet te gêne, une verticale vaut l'essai, sans en attendre un effet médical.
 
@@ -65,7 +65,7 @@ Les auteurs de cette étude concluent que le choix d'un accessoire ergonomique r
 
 ### L'angle d'inclinaison
 
-C'est le cœur du sujet. L'inclinaison varie d'un modèle à l'autre : la Logitech MX Vertical, par exemple, est inclinée à **57°**. Plus la main se rapproche de la verticale, moins l'avant-bras tourne, mais plus l'adaptation est longue et plus la précision fine demande de l'habitude. Un modèle **moins incliné** convient pour découvrir le format ; un modèle **plus vertical** va plus loin dans la suppression de la torsion.
+C'est le cœur du sujet. L'inclinaison varie d'un modèle à l'autre : la Logitech MX Vertical, par exemple, est inclinée à **57°**. Plus la main se rapproche de la verticale, moins l'avant-bras tourne, mais plus l'adaptation est longue et plus la précision fine demande de l'habitude. Un modèle moins incliné convient pour découvrir le format ; un modèle plus vertical va plus loin dans la suppression de la torsion.
 
 ### La taille et la prise en main
 
@@ -73,7 +73,7 @@ Une souris trop grande pour une petite main (ou l'inverse) **annule une partie d
 
 ### Les boutons et le capteur
 
-Des **boutons programmables** (avant/arrière, copier-coller) évitent de changer de prise pour des actions courantes. Un **capteur** avec PPP (DPI) réglables aide à trouver le bon compromis entre précision et amplitude de mouvement, utile pour limiter les déplacements du bras.
+Des **boutons programmables** (avant/arrière, copier-coller) évitent de changer de prise pour des actions courantes. Un capteur avec PPP (DPI) réglables aide à trouver le bon compromis entre précision et amplitude de mouvement, utile pour limiter les déplacements du bras.
 
 ### La connectivité
 
@@ -92,24 +92,24 @@ La transition demande quelques jours, le temps que la main retrouve ses repères
 
 La verticale n'est pas la seule réponse aux douleurs de la main, et il vaut mieux viser la solution adaptée à **l'origine** de la gêne :
 
-- **La torsion du poignet te fait mal** (pronation) → la **souris verticale** est le choix le plus direct : elle remet l'avant-bras en position neutre.
-- **Tu manques de place ou ton épaule fatigue** → le [**trackball**](/articles/trackball-vs-souris-classique-poignet/) supprime le déplacement du bras : la main reste posée, seul le pouce ou l'index bouge.
-- **Tu veux un changement minimal** → une **souris ergonomique sculptée** (galbée mais posée à plat) soulage un peu moins mais ne demande aucune adaptation, et un [repose-poignet](/articles/repose-poignet-clavier-souris/) complète bien.
+- **La torsion du poignet te fait mal** (pronation) → la souris verticale est le choix le plus direct : elle remet l'avant-bras en position neutre.
+- **Tu manques de place ou ton épaule fatigue** → le [trackball](/articles/trackball-vs-souris-classique-poignet/) supprime le déplacement du bras : la main reste posée, seul le pouce ou l'index bouge.
+- **Tu veux un changement minimal** → une souris ergonomique sculptée (galbée mais posée à plat) soulage un peu moins mais ne demande aucune adaptation, et un [repose-poignet](/articles/repose-poignet-clavier-souris/) complète bien.
 
 Rien n'empêche d'ailleurs de combiner : beaucoup alternent verticale et trackball selon les tâches.
 
 ## Réussir la transition en une semaine
 
-Le passage au vertical se joue sur quelques jours, et un peu de méthode évite le découragement. Commence par **régler les PPP (DPI)** un cran au-dessus de ton réglage habituel : au début, la précision est moins bonne, une sensibilité légèrement plus haute compense. Les deux premiers jours, garde ton ancienne souris à portée pour les tâches précises, et bascule progressivement. **Positionne bien la souris** : le coude proche du corps, l'avant-bras détendu, sans tendre le bras vers l'écran. Enfin, ne juge pas trop vite : la vitesse revient avec l'habitude, au fil des jours. Si tu es **gaucher**, vérifie qu'une version gauchère existe : certaines références ne sont proposées qu'en droitier.
+Le passage au vertical se joue sur quelques jours, et un peu de méthode évite le découragement. Commence par **régler les PPP (DPI)** un cran au-dessus de ton réglage habituel : au début, la précision est moins bonne, une sensibilité légèrement plus haute compense. Les deux premiers jours, garde ton ancienne souris à portée pour les tâches précises, et bascule progressivement. Positionne bien la souris : le coude proche du corps, l'avant-bras détendu, sans tendre le bras vers l'écran. Enfin, ne juge pas trop vite : la vitesse revient avec l'habitude, au fil des jours. Si tu es gaucher, vérifie qu'une version gauchère existe : certaines références ne sont proposées qu'en droitier.
 
 ## Ce qu'une souris verticale ne fait pas
 
-Pour éviter les déceptions, autant être clair sur ses limites. Une souris verticale **ne soigne pas** une tendinite ou un canal carpien déjà installés : elle change la position du poignet, sans baisse mesurée de la pression dans le canal carpien, et une douleur persistante relève d'un avis médical, pas d'un accessoire. Elle ne dispense pas non plus des **bonnes habitudes** : faire des pauses, varier les positions, garder le coude près du corps et l'écran à bonne hauteur comptent autant que le matériel. Enfin, elle n'améliore pas la **précision** : au mieux, on retrouve son niveau d'avant après adaptation. Son rôle est ciblé (supprimer la torsion du poignet), et c'est déjà beaucoup pour qui souffre de cette gêne précise.
+Pour éviter les déceptions, autant être clair sur ses limites. Une souris verticale **ne soigne pas** une tendinite ou un canal carpien déjà installés : elle change la position du poignet, sans baisse mesurée de la pression dans le canal carpien, et une douleur persistante relève d'un avis médical, pas d'un accessoire. Elle ne dispense pas non plus des bonnes habitudes : faire des pauses, varier les positions, garder le coude près du corps et l'écran à bonne hauteur comptent autant que le matériel. Enfin, elle n'améliore pas la précision : au mieux, on retrouve son niveau d'avant après adaptation. Son rôle est ciblé (supprimer la torsion du poignet), et c'est déjà beaucoup pour qui souffre de cette gêne précise.
 
 Côté budget, l'entrée de gamme suffit pour découvrir le format, et les références haut de gamme sans fil multi-appareils coûtent nettement plus. Inutile de viser le plus cher : l'essentiel est la taille et l'angle, pas le nombre de fonctions.
 
 > **L'essentiel à retenir**
-> Une souris verticale soulage en supprimant la **torsion du poignet**. Choisis l'**inclinaison** selon ton cas (modérée pour découvrir, plus marquée si la torsion te gêne), prends une **taille adaptée à ta main**, et laisse-toi **quelques jours** d'adaptation. Elle change la position du poignet mais ne soigne pas : une douleur qui dure se montre à un médecin.
+> Une souris verticale soulage en supprimant la torsion du poignet. Choisis l'inclinaison selon ton cas (modérée pour découvrir, plus marquée si la torsion te gêne), prends une taille adaptée à ta main, et laisse-toi quelques jours d'adaptation. Elle change la position du poignet mais ne soigne pas : une douleur qui dure se montre à un médecin.
 
 ## Pour aller plus loin
 

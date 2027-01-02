@@ -33,7 +33,7 @@ sources:
     url: "https://www.quechoisir.org/guide-d-achat-radiateurs-soufflants-electriques-n2607/"
 faq:
   - question: "Un chauffage d'appoint électrique sous le bureau consomme-t-il beaucoup ?"
-    answer: "Un chauffe-pieds ou un petit panneau radiant de 300 à 600 W utilisé quelques heures par jour reste très raisonnable, de l'ordre de 2 à 5 kWh par semaine. C'est un radiateur soufflant poussé à 2 000 W en continu toute la journée qui fait vraiment grimper la facture, pas un appareil pensé pour chauffer seulement tes jambes."
+    answer: "Un chauffe-pieds ou un petit panneau radiant de 300 à 600 W utilisé quelques heures par jour reste très raisonnable, de l'ordre de 2 à 5 kWh par semaine. C'est un radiateur soufflant poussé à 2 000 W en continu toute la journée qui fait grimper la facture, pas un appareil pensé pour chauffer seulement tes jambes."
   - question: "Peut-on utiliser un chauffage d'appoint au gaz ou au pétrole dans un bureau fermé ?"
     answer: "Non, à éviter en intérieur sans ventilation constante : ces appareils à combustion dégagent du monoxyde de carbone, un gaz dangereux et indétectable sans détecteur. Pour un coin de bureau fermé plusieurs heures par jour, un modèle électrique reste la seule option sûre."
   - question: "Faut-il couper le chauffage d'appoint quand on s'absente du bureau ?"
@@ -58,7 +58,7 @@ C'est justement l'intérêt d'un chauffage d'appoint ciblé : il corrige l'incon
 
 Tous les chauffages d'appoint ne se valent pas pour un usage assis, plusieurs heures par jour, dans un espace souvent restreint sous une table.
 
-Le [**chauffe-pieds électrique fermé**](https://www.amazon.fr/s?k=beurer+chauffe+pieds&tag=monbureauconnecte0d-21) reste la solution la plus sobre : un boîtier isolé dans lequel tu glisses les pieds, chauffé par une résistance basse consommation (généralement 30 à 100 W). Il ne chauffe que toi, pas la pièce, ce qui en fait l'option la moins énergivore si le froid se limite vraiment aux extrémités.
+Le [**chauffe-pieds électrique fermé**](https://www.amazon.fr/s?k=beurer+chauffe+pieds&tag=monbureauconnecte0d-21) reste la solution la plus sobre : un boîtier isolé dans lequel tu glisses les pieds, chauffé par une résistance basse consommation (généralement 30 à 100 W). Il ne chauffe que toi, pas la pièce, ce qui en fait l'option la moins énergivore si le froid se limite aux extrémités.
 
 Le **panneau radiant** (mural, sur pied ou posé au sol, autour de 400 à 600 W) diffuse une chaleur par rayonnement, comme le soleil, qui réchauffe directement les jambes et le buste sans trop assécher l'air. Il met un peu plus de temps à se faire sentir qu'un soufflant, mais la sensation de chaleur est plus stable une fois la séance de travail commencée.
 
@@ -73,14 +73,14 @@ Un **chauffage d'appoint électrique** ne présente aucun de ces risques de comb
 
 Pour éviter que le câble d'alimentation vienne s'ajouter au désordre déjà présent sous la table, notre guide pour [ranger les câbles de son bureau](/articles/rangement-cables-bureau/) aide à garder un passage propre entre la multiprise et l'appareil.
 
-## Combien consomme vraiment un chauffage d'appoint sous le bureau
+## Combien consomme un chauffage d'appoint sous le bureau
 
 La puissance de l'appareil donne une bonne idée du coût. Pour fixer les idées, prenons un tarif de 0,25 € le kWh, un ordre de grandeur à ajuster selon ton contrat. Un chauffe-pieds de 50 W utilisé 6 heures par jour consomme 0,3 kWh, soit environ 0,08 € par jour et 0,40 € par semaine de 5 jours. Un panneau radiant de 500 W sur le même rythme monte à 3 kWh par jour, soit 0,75 € par jour et environ 3,75 € par semaine s'il tourne en continu, mais la plupart des modèles intègrent un thermostat qui coupe l'alimentation une fois la température de consigne atteinte, ce qui réduit nettement la consommation réelle. Un radiateur soufflant de 2 000 W poussé à pleine puissance toute la journée devient vite le poste le plus coûteux du trio, raison pour laquelle il convient mieux à un usage court (faire remonter la température avant de s'installer) qu'à un fonctionnement continu.
 
 L'ADEME rappelle que baisser le chauffage général d'1 °C réduit la consommation d'énergie du logement de 7 %, ce qui remet les choses en perspective : un chauffage d'appoint ciblé de quelques dizaines ou centaines de watts, utilisé seulement pendant les heures de travail, coûte presque toujours moins cher que de maintenir toute la maison 1 ou 2 degrés plus chaude pour une seule pièce occupée.
 ## Quel modèle choisir selon ta situation
 
-Si le froid se limite vraiment aux pieds et que le reste du corps va bien, un **chauffe-pieds fermé** suffit et reste le choix le moins cher à l'usage. Si tu sens le froid remonter aux jambes et au bas du dos, un **panneau radiant** de 400 à 600 W avec thermostat offre le meilleur compromis entre confort et consommation, sans le bruit d'un ventilateur. Réserve le **radiateur soufflant** aux pièces vraiment mal isolées où il faut remonter rapidement la température avant de t'installer, puis coupe-le une fois la chaleur installée. La couverture chauffante dépanne en complément, à petit budget, mais ne remplace pas un vrai chauffage d'appoint si le bureau reste froid toute la journée.
+Si le froid se limite aux pieds et que le reste du corps va bien, un **chauffe-pieds fermé** suffit et reste le choix le moins cher à l'usage. Si tu sens le froid remonter aux jambes et au bas du dos, un panneau radiant de 400 à 600 W avec thermostat offre le meilleur compromis entre confort et consommation, sans le bruit d'un ventilateur. Réserve le radiateur soufflant aux pièces mal isolées où il faut remonter rapidement la température avant de t'installer, puis coupe-le une fois la chaleur installée. La couverture chauffante dépanne en complément, à petit budget, mais ne remplace pas un vrai chauffage d'appoint si le bureau reste froid toute la journée.
 
 Un repose-pieds réglable peut aussi limiter le contact direct avec un sol froid, en complément d'un chauffe-pieds ou d'un panneau radiant : notre guide sur le [repose-pieds ergonomique de bureau](/articles/repose-pieds-ergonomique-bureau/) détaille les modèles qui isolent le mieux du sol. Pour les bureaux posés sur un carrelage ou un sol froid, un [tapis de sol pour chaise de bureau](/articles/tapis-sol-chaise-bureau/) apporte aussi une barrière utile entre les pieds et la dalle, en plus de protéger le revêtement.
 
@@ -92,7 +92,7 @@ Vérifie aussi que le câble d'alimentation ne traverse pas la zone où tu fais 
 
 Enfin, un chauffage d'appoint ne remplace pas un bureau correctement isolé du sol : si le froid vient surtout d'un carrelage ou d'une dalle béton non recouverte, la chaleur de l'appareil se dissipe plus vite qu'avec un sol en bois ou un tapis adapté. Combiner un tapis et un chauffage ciblé donne un résultat plus durable que de pousser la puissance de l'appareil seul.
 
-## Notre avis
+## Le chauffage d'appoint qu'on retient pour un bureau
 
 Pour un usage quotidien en télétravail, le panneau radiant avec thermostat reste le meilleur équilibre : assez puissant pour sentir une vraie différence, assez sobre pour tourner plusieurs heures sans faire exploser la facture, et silencieux contrairement à un soufflant. Le chauffe-pieds garde sa place pour qui veut l'option la plus économique, et le soufflant reste utile en appoint ponctuel, pas en fonctionnement continu toute la journée. Dans tous les cas, exclus d'emblée les appareils à combustible : aucun avantage ne compense le risque d'intoxication au monoxyde de carbone dans un espace fermé où tu passes des heures.
 

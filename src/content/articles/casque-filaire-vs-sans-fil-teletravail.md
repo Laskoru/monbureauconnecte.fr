@@ -44,18 +44,18 @@ faq:
   - question: "Un casque filaire est-il plus fiable pour le travail sérieux ?"
     answer: "Oui dans un sens précis : une fois branché, il ne peut ni se déconnecter ni tomber en panne de batterie en pleine réunion. C'est un vrai argument pour qui enchaîne les appels professionnels toute la journée et ne veut prendre aucun risque. En contrepartie, il impose de rester à portée du câble et de gérer son enchevêtrement avec la souris ou le clavier."
   - question: "Faut-il un casque filaire ET un casque sans fil ?"
-    answer: "Garder les deux est une bonne combinaison : le sans-fil pour le confort au quotidien et la liberté de mouvement, un filaire simple en secours pour les appels vraiment critiques (entretien, présentation client) où aucune coupure n'est tolérée. Ce n'est pas indispensable, mais un filaire d'appoint coûte peu cher pour cette tranquillité d'esprit."
+    answer: "Garder les deux est une bonne combinaison : le sans-fil pour le confort et la liberté de mouvement, un filaire simple en secours pour les appels critiques (entretien, présentation client) où aucune coupure n'est tolérée. Ce n'est pas indispensable, mais un filaire d'appoint coûte peu cher pour cette tranquillité d'esprit."
 ---
 
 **En télétravail, un casque filaire (USB ou jack) garde le même son en appel que pour la musique. Un casque Bluetooth classique, lui, perd en qualité dès que son micro s'active, parce qu'il bascule sur un profil d'appel moins fidèle.** Si tu veux le sans-fil pour tes visios, choisis un modèle livré avec son adaptateur USB, ou garde le micro du casque désactivé et parle dans un micro séparé.
 
 ## Casque filaire vs sans fil en télétravail : un choix qui compte
 
-Le casque est devenu l'accessoire qu'on porte le plus longtemps en télétravail : plusieurs heures par jour, souvent sans même y penser, entre les réunions, les appels rapides et parfois la musique en fond. Le duel casque **filaire** vs **sans fil** en télétravail ne se limite donc pas à une question de câble qui traîne : il touche à la fiabilité de tes réunions, au confort sur la durée et, pour certains usages, à la réactivité du son. Or les deux mondes ont beaucoup progressé ces dernières années : le sans-fil moderne n'a plus grand-chose à voir avec les casques Bluetooth capricieux d'il y a dix ans, et le filaire reste une valeur sûre trop vite écartée par réflexe.
+Le casque est devenu l'accessoire qu'on porte le plus longtemps en télétravail : plusieurs heures par jour, souvent sans même y penser, entre les réunions, les appels rapides et parfois la musique en fond. Le duel casque **filaire** vs sans fil en télétravail ne se limite donc pas à une question de câble qui traîne : il touche à la fiabilité de tes réunions, au confort sur la durée et, pour certains usages, à la réactivité du son. Or les deux mondes ont beaucoup progressé ces dernières années : le sans-fil moderne n'a plus grand-chose à voir avec les casques Bluetooth capricieux d'il y a dix ans, et le filaire reste une valeur sûre trop vite écartée par réflexe.
 
 Avant de trancher, il vaut la peine de comprendre ce qui différencie réellement les deux technologies, plutôt que de choisir par habitude ou par mode.
 
-## Les critères qui font vraiment la différence
+## Micro, latence et autonomie
 
 - **La latence (le délai audio)** : c'est le temps entre le moment où le son est émis par l'ordinateur et celui où tu l'entends. Nulle en filaire (signal électrique direct), elle est très faible mais non nulle en Bluetooth. Pour de la visio classique, l'écart est en pratique imperceptible ; il peut se voir davantage sur un usage exigeant en synchronisation son/image très précise.
 - **L'autonomie et la gestion de la batterie** : un filaire fonctionne tant qu'il est branché, sans jamais tomber en panne d'énergie. Un sans-fil doit être rechargé régulièrement (de quelques heures à plusieurs jours selon le modèle), ce qui ajoute une contrainte d'organisation, surtout la première semaine où l'on n'a pas encore le réflexe.
@@ -63,11 +63,11 @@ Avant de trancher, il vaut la peine de comprendre ce qui différencie réellemen
 - **La liberté de mouvement** : c'est l'argument massue du sans-fil. Se lever, aller chercher un café, marcher pendant un appel long : le filaire limite ce mouvement à la longueur de son câble, en général un à deux mètres.
 - **Le prix à qualité équivalente** : un filaire évite le coût de l'électronique sans fil et de la batterie, ce qui permet souvent d'obtenir un meilleur son ou un meilleur micro au même budget.
 - **La contrainte quotidienne** : câble qui s'accroche au bras de la chaise ou s'emmêle avec celui de la souris d'un côté, recharge à anticiper de l'autre. Aucune des deux options n'est parfaite, chacune déplace simplement le désagrément.
-## Comment choisir selon ton usage
+## Visio toute la journée ou musique entre deux appels
 
-**Si tu enchaînes les réunions professionnelles toute la journée** et que la moindre coupure serait gênante (entretiens, présentations client, réunions à enjeu), le **filaire** reste le choix le plus rassurant : zéro risque de batterie à plat en plein appel, zéro micro-coupure possible. C'est aussi l'option la plus simple si tu restes toujours assis au même poste, sans besoin de bouger.
+**Si tu enchaînes les réunions professionnelles toute la journée** et que la moindre coupure serait gênante (entretiens, présentations client, réunions à enjeu), le filaire reste le choix le plus rassurant : zéro risque de batterie à plat en plein appel, zéro micro-coupure possible. C'est aussi l'option la plus simple si tu restes toujours assis au même poste, sans besoin de bouger.
 
-**Si tu bouges pendant tes appels**, que tu passes d'une pièce à l'autre, ou que tu apprécies simplement de ne pas être relié à l'ordinateur par un fil, le **sans-fil** change vraiment le quotidien. Les modèles récents affichent une autonomie confortable (souvent plusieurs jours en usage modéré) et une portée largement suffisante pour rester dans la pièce, voire au-delà avec certains protocoles. Le confort au long cours joue aussi : sans câble qui tire sur l'oreille au moindre mouvement de tête.
+**Si tu bouges pendant tes appels**, que tu passes d'une pièce à l'autre, ou que tu apprécies simplement de ne pas être relié à l'ordinateur par un fil, le sans-fil change le quotidien. Les modèles récents affichent une autonomie confortable (souvent plusieurs jours en usage modéré) et une portée largement suffisante pour rester dans la pièce, voire au-delà avec certains protocoles. Le confort au long cours joue aussi : sans câble qui tire sur l'oreille au moindre mouvement de tête.
 
 **Si le budget est serré**, un bon [casque filaire USB](https://www.amazon.fr/s?k=logitech+h390+casque+usb&tag=monbureauconnecte0d-21) offre généralement un meilleur rapport qualité de son / micro pour le même prix, l'argent n'étant pas dépensé dans l'électronique sans fil. C'est une option pertinente pour qui veut avant tout bien entendre et être bien entendu, sans se soucier de mobilité.
 
@@ -100,10 +100,10 @@ Côté visio, l'essentiel se joue aussi ailleurs que dans le casque : une bonne 
 
 ## Éviter les mauvaises surprises avec le sans-fil
 
-Pour qui bascule vers le sans-fil, quelques précautions évitent les déconvenues classiques : privilégie un modèle qui affiche clairement son autonomie **en usage réel** (pas seulement en veille), vérifie qu'il propose une **connexion filaire de secours** via câble jack ou USB en cas de batterie vide, et que le micro du casque reste actif dans ce mode : sur certains modèles, comme le Sony WH-CH720N, le câble fourni ne transmet que le son et il faut alors parler dans le micro du téléphone, et regarde s'il gère le **multipoint** (connexion simultanée à deux appareils, pratique pour basculer entre l'ordinateur professionnel et le téléphone sans redémarrer l'appairage). Ces détails, plus que la marque ou le design, font la différence entre un casque sans fil agréable au quotidien et un autre qui finit vite dans un tiroir.
+Pour qui bascule vers le sans-fil, quelques précautions évitent les déconvenues classiques : privilégie un modèle qui affiche clairement son autonomie **en usage réel** (pas seulement en veille), vérifie qu'il propose une connexion filaire de secours via câble jack ou USB en cas de batterie vide, et que le micro du casque reste actif dans ce mode : sur certains modèles, comme le Sony WH-CH720N, le câble fourni ne transmet que le son et il faut alors parler dans le micro du téléphone, et regarde s'il gère le multipoint (connexion simultanée à deux appareils, pratique pour basculer entre l'ordinateur professionnel et le téléphone sans redémarrer l'appairage). Ces détails, plus que la marque ou le design, font la différence entre un casque sans fil agréable et un autre qui finit vite dans un tiroir.
 
 > **L'essentiel à retenir**
-> Le **filaire** garantit zéro coupure et zéro gestion de batterie, pour un budget souvent mieux investi dans le son. Le **sans-fil** apporte une vraie liberté de mouvement et un confort au long cours, au prix d'une recharge à anticiper. Pour de la visio classique, la **latence** ne doit pas être un critère décisif dans un sens ou dans l'autre.
+> Le filaire garantit zéro coupure et zéro gestion de batterie, pour un budget souvent mieux investi dans le son. Le sans-fil apporte une vraie liberté de mouvement et un confort au long cours, au prix d'une recharge à anticiper. Pour de la visio classique, la latence ne doit pas être un critère décisif dans un sens ou dans l'autre.
 
 ## Le bon casque selon tes journées de travail
 

@@ -52,7 +52,7 @@ faq:
 
 ## Pourquoi un clavier TKL change quelque chose
 
-TKL veut dire « Tenkeyless », littéralement « sans les dix touches » : un clavier TKL supprime le pavé numérique situé à droite d'un clavier complet, tout en gardant les touches de fonction, les flèches et les touches de navigation. Sur un bureau standard, ce bloc numérique occupe pourtant une bande de plusieurs centimètres qui ne sert à rien si tu ne tapes pas de longues séries de chiffres au quotidien.
+TKL veut dire « Tenkeyless », littéralement « sans les dix touches » : un clavier TKL supprime le pavé numérique situé à droite d'un clavier complet, tout en gardant les touches de fonction, les flèches et les touches de navigation. Sur un bureau standard, ce bloc numérique occupe pourtant une bande de plusieurs centimètres qui ne sert à rien si tu ne tapes pas de longues séries de chiffres.
 
 Le résultat concret d'un passage au TKL est simple : la souris se retrouve plus proche du clavier, dans l'axe naturel de l'épaule plutôt que décalée sur le côté. L'INRS le conseille d'ailleurs : si la souris est placée à côté du clavier et que tu utilises peu le pavé numérique, mieux vaut un clavier qui n'en a pas. Ce détail compte plus qu'il n'y paraît, en particulier sur une surface de bureau étendue où l'objectif est justement d'unifier toute la zone de frappe et de déplacement : un clavier compact laisse davantage de marge de manœuvre à la souris sans avoir à tendre le bras.
 
@@ -60,7 +60,7 @@ Sur un petit bureau, ou un poste partagé entre plusieurs usages (ordinateur pro
 
 C'est aussi un choix qui a du sens pour qui travaille sur un support d'ordinateur portable surélevé : moins l'espace disponible devant l'écran est large, plus chaque centimètre gagné à droite du clavier compte pour garder une position naturelle du bras avec la souris. Dans un usage bureautique courant fait de mails, de navigation web et de rédaction, le pavé numérique sert d'ailleurs peu.
 
-## Les critères qui font vraiment la différence
+## Format, switchs et connexion
 
 - **La largeur réelle du clavier** : vérifie les dimensions annoncées plutôt que de te fier au terme « compact », qui recouvre des tailles assez différentes selon les marques et les gammes.
 - **La présence des touches de navigation** : un [vrai TKL](https://www.amazon.fr/s?k=clavier+tkl+azerty+logitech&tag=monbureauconnecte0d-21) garde les flèches, Inser/Suppr, Origine/Fin et Pg préc/suiv à droite des lettres. Un format encore plus réduit (75 %, 65 % ou 60 %, comme le Logitech MX Keys Mini en 75 %) supprime tout ou partie de ces touches ou les renvoie sur la touche Fn, ce qui demande un vrai temps d'adaptation pour qui les utilise souvent.
@@ -69,7 +69,7 @@ C'est aussi un choix qui a du sens pour qui travaille sur un support d'ordinateu
 - **La disposition AZERTY complète** : certains modèles compacts, pensés d'abord pour un marché anglophone, réorganisent ou suppriment des touches spécifiques au français (accents, touches mortes). À vérifier avant d'acheter, surtout sur les modèles gaming importés.
 - **La compatibilité multi-appareils** : utile si tu bascules régulièrement entre un ordinateur professionnel et un ordinateur personnel dans la même journée.
 - **La qualité de fabrication du châssis** : un clavier compact repose souvent sur un socle plus fin qu'un clavier complet ; vérifie qu'il ne fléchit pas au centre lors d'une frappe rapide, un défaut fréquent sur les modèles d'entrée de gamme les moins chers.
-## Comment choisir selon ton usage
+## Beaucoup de chiffres ou bureau encombré
 
 Pour un usage bureautique classique (mails, navigateur, traitement de texte, tableur avec peu de saisie numérique), un TKL sans fil à membrane suffit largement et reste le choix le plus économique. L'essentiel du bénéfice (place gagnée pour la souris) est déjà là, sans surcoût lié à la frappe mécanique.
 
@@ -79,7 +79,7 @@ Pour qui jongle encore régulièrement avec des chiffres (comptabilité, saisie 
 
 Enfin, si le sujet de fond est surtout la tension dans les poignets plus que la place sur le bureau, le format TKL seul n'y changera pas grand-chose : notre article sur le [clavier ergonomique séparé](/articles/clavier-ergonomique-separe/) traite spécifiquement de cet angle-là, avec des modèles pensés pour l'alignement naturel des mains plutôt que pour le gain d'espace.
 
-## Ce que tu perds vraiment (et ce que tu ne perds pas)
+## Ce que tu perds (et ce que tu ne perds pas)
 
 La seule vraie contrepartie du format TKL est l'absence du pavé numérique lui-même : pas de raccourcis clavier perdus, pas de touches de fonction sacrifiées, pas de compromis sur les flèches de navigation. C'est un point souvent mal compris : un vrai TKL n'impose pas de réapprendre ses habitudes, la disposition des lettres et des raccourcis reste identique à un clavier complet.
 
@@ -92,6 +92,6 @@ Un clavier compact sans fil n'a d'intérêt que si le reste du bureau suit la m�
 Pense aussi à l'autonomie annoncée si tu optes pour un modèle sans fil : un clavier qui se recharge via USB-C toutes les quelques semaines reste largement gérable, à condition de ne pas attendre la panne totale de batterie pour y penser. Certains modèles conservent en plus quelques heures d'utilisation après une charge très courte, pratique si tu oublies régulièrement de recharger tes périphériques.
 
 > **L'essentiel à retenir**
-> Le TKL supprime **le pavé numérique**, rien d'autre : aucun raccourci ni touche de navigation perdu, la disposition des lettres reste identique. Le vrai gain, c'est la **souris qui se rapproche** dans l'axe de l'épaule. Vérifie la présence des **flèches**, la **disposition AZERTY**, et, si tu saisis des chiffres, ajoute un pavé externe plutôt que de renoncer au format.
+> Le TKL supprime le pavé numérique, rien d'autre : aucun raccourci ni touche de navigation perdu, la disposition des lettres reste identique. Le vrai gain, c'est la souris qui se rapproche dans l'axe de l'épaule. Vérifie la présence des flèches, la disposition AZERTY, et, si tu saisis des chiffres, ajoute un pavé externe plutôt que de renoncer au format.
 
-Avec ces détails réglés, le format TKL est l'un des changements les plus simples à mettre en place pour gagner de la place sur un bureau, sans sacrifier aucune fonction essentielle au quotidien. Vérifie surtout la présence des touches de navigation et la disposition AZERTY complète avant d'acheter, et privilégie le sans-fil si tu veux garder un bureau dégagé de câbles inutiles.
+Avec ces détails réglés, le format TKL est l'un des changements les plus simples à mettre en place pour gagner de la place sur un bureau, sans sacrifier aucune fonction essentielle. Vérifie surtout la présence des touches de navigation et la disposition AZERTY complète avant d'acheter, et privilégie le sans-fil si tu veux garder un bureau dégagé de câbles inutiles.

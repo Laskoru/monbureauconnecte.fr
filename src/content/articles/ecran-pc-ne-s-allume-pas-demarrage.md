@@ -70,10 +70,10 @@ Ces manipulations se font PC éteint et débranché. Si tu montes ta propre mach
 Là, le matériel fonctionne et Windows bloque. Microsoft propose plusieurs raccourcis à tester à l'aveugle :
 
 1. **Windows + Ctrl + Maj + B** réinitialise le pilote graphique.
-2. **Windows + P**, puis **P** et **Entrée**, fait tourner les modes d'affichage, utile si Windows envoie l'image vers un écran absent.
+2. **Windows + P**, puis P et Entrée, fait tourner les modes d'affichage, utile si Windows envoie l'image vers un écran absent.
 3. Si rien ne répond, maintiens le bouton d'alimentation **20 secondes** pour forcer le redémarrage.
 
-Ensuite, démarre en **mode sans échec avec mise en réseau** : interromps le démarrage plusieurs fois de suite pour arriver au mode de récupération, puis choisis l'option avec la touche **F5**. Si l'image s'affiche dans ce mode, le pilote graphique est en cause : restaure-le ou mets-le à jour dans le Gestionnaire de périphériques, ou reviens à un point de restauration antérieur.
+Ensuite, démarre en **mode sans échec avec mise en réseau** : interromps le démarrage plusieurs fois de suite pour arriver au mode de récupération, puis choisis l'option avec la touche F5. Si l'image s'affiche dans ce mode, le pilote graphique est en cause : restaure-le ou mets-le à jour dans le Gestionnaire de périphériques, ou reviens à un point de restauration antérieur.
 
 Un écran qui s'allume normalement puis devient noir de temps en temps relève d'un autre diagnostic : celui de l'[écran PC noir par intermittence](/articles/ecran-pc-noir-par-intermittence/).
 

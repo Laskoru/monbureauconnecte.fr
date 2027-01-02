@@ -64,7 +64,7 @@ Le même raccourci explique le cas inverse : un pavé tactile qui ne répond plu
 
 Un curseur qui part trop loin au moindre geste donne la même impression qu'une souris qui bouge seule. Logitech rappelle que si la vitesse du pointeur est trop élevée, son comportement peut sembler anormal.
 
-Sous Windows 11, ouvre **Paramètres > Bluetooth et appareils > Souris** et baisse la **vitesse du pointeur**. Pour aller plus loin, **Paramètres supplémentaires de la souris** ouvre l'ancienne fenêtre, avec l'onglet Options du pointeur. Si la sensibilité change d'une application à l'autre, désactive **Améliorer la précision du pointeur** dans cet onglet.
+Sous Windows 11, ouvre **Paramètres > Bluetooth et appareils > Souris** et baisse la vitesse du pointeur. Pour aller plus loin, Paramètres supplémentaires de la souris ouvre l'ancienne fenêtre, avec l'onglet Options du pointeur. Si la sensibilité change d'une application à l'autre, désactive Améliorer la précision du pointeur dans cet onglet.
 
 Ta souris a un bouton DPI ? Il modifie la sensibilité du capteur lui-même. Une [souris gaming utilisée au bureau](/articles/souris-gaming-pour-le-travail/) peut être réglée très haut par défaut : redescends d'un cran avant de toucher aux réglages de Windows. Les souris Logitech se règlent aussi dans Logi Options+, rubrique Pointer et faire défiler.
 

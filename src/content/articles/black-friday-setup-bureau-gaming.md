@@ -30,7 +30,7 @@ sources:
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34344"
 faq:
   - question: "Faut-il vraiment attendre le Black Friday pour acheter une chaise de bureau ?"
-    answer: "Si ta chaise actuelle te fait déjà mal au dos, non : le confort au quotidien passe avant une remise de quelques dizaines d'euros. En revanche, si tu peux patienter sans souffrance et sans urgence, la chaise fait partie des catégories les plus souvent en promotion pendant le Black Friday, donc l'attente vaut généralement le coup."
+    answer: "Si ta chaise actuelle te fait déjà mal au dos, non : le confort passe avant une remise de quelques dizaines d'euros. En revanche, si tu peux patienter sans souffrance et sans urgence, la chaise fait partie des catégories les plus souvent en promotion pendant le Black Friday, donc l'attente vaut généralement le coup."
   - question: "Comment savoir si une promo Black Friday est une vraie bonne affaire ?"
     answer: "Compare le prix affiché avec celui que le produit avait dans les semaines précédentes, pas seulement avec le prix barré du jour, qui peut être gonflé artificiellement. Si le tarif du Black Friday est proche de ce que tu voyais déjà un mois avant, ce n'est pas une vraie remise, juste une étiquette qui donne cette impression."
   - question: "Le Black Friday est-il aussi intéressant pour le PC gaming complet que pour les périphériques ?"
@@ -41,7 +41,7 @@ faq:
 
 Chaque année, le même réflexe revient : tout repousser au Black Friday pour son setup de bureau, en espérant une remise miracle fin novembre. Le problème, c'est que **toutes les catégories ne se valent pas** face au Black Friday. Certaines affichent de vraies économies chaque année ; d'autres restent à peu près au même prix toute l'année, avec juste une étiquette rouge en plus pour faire illusion.
 
-Ce guide sépare les deux : ce qu'il vaut mieux **attendre** pour ton setup bureau ou gaming, et ce que tu peux **acheter dès maintenant**, sans regret ni faux espoir d'économie.
+Ce guide sépare les deux : ce qu'il vaut mieux **attendre** pour ton setup bureau ou gaming, et ce que tu peux acheter dès maintenant, sans regret ni faux espoir d'économie.
 
 ![Écran d'ordinateur posé sur un bureau en bois clair dans un espace de travail lumineux](https://images.unsplash.com/photo-1616440347437-b1c73416efc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8aG9tZSUyMG9mZmljZSUyMGRlc2slMjBzZXR1cCUyMGdhbWluZyUyMGNvbXB1dGVyfGVufDB8MHx8fDE3OTAyNjkzMzd8Mg&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -53,7 +53,7 @@ Trois catégories concentrent l'essentiel des vraies remises pendant le Black Fr
 - Les **écrans** : catégorie où les enseignes se battent fort, avec des remises réelles sur les références sorties depuis quelques mois.
 - Les **casques et webcams** : régulièrement mis en avant pendant les soldes, souvent avec des baisses franches par rapport au prix habituel.
 
-Le **PC gaming complet** et les **composants** (carte graphique en tête) méritent aussi d'attendre, mais avec une vigilance en plus : les configurations et les prix bougent vite d'une semaine à l'autre, donc une remise affichée n'est pas toujours calculée sur le bon prix de référence. Notre [guide de config PC gaming par budget](/articles/quelle-config-pc-gaming-choisir/) t'aide à savoir ce que tu dois viser selon ton usage, pour comparer une offre à une vraie base plutôt qu'à un prix barré arbitraire.
+Le **PC gaming complet** et les composants (carte graphique en tête) méritent aussi d'attendre, mais avec une vigilance en plus : les configurations et les prix bougent vite d'une semaine à l'autre, donc une remise affichée n'est pas toujours calculée sur le bon prix de référence. Notre [guide de config PC gaming par budget](/articles/quelle-config-pc-gaming-choisir/) t'aide à savoir ce que tu dois viser selon ton usage, pour comparer une offre à une vraie base plutôt qu'à un prix barré arbitraire.
 
 ## Ce qu'il ne faut pas attendre pour acheter
 
@@ -84,7 +84,7 @@ Quelques réflexes simples pour aborder la période sereinement plutôt que dans
 - **Priorise un ou deux postes**, plutôt que de vouloir tout changer d'un coup. Notre [comparatif du coût réel d'un setup gaming complet](/articles/cout-reel-setup-gaming-complet/) aide à voir où concentrer le budget en premier.
 - **Protège ce que tu achètes** : un nouvel écran ou un nouveau PC mérite une bonne [multiprise parasurtenseur](https://www.amazon.fr/s?k=multiprise+parafoudre+apc+surgearrest&tag=monbureauconnecte0d-21), pour ne pas perdre le bénéfice de la promo à la première surtension.
 - **Pense aux cadeaux de fin d'année en même temps** : si tu comptes offrir du matériel, nos [idées cadeaux télétravail et gaming classées par budget](/articles/idees-cadeaux-teletravail-gaming-budget/) t'aident à fixer ta liste avant que les offres s'enchaînent.
-- **Ne coche pas l'extension de garantie par réflexe** : un écran ou un PC neuf a déjà deux ans de garantie légale, et ce guide aide à voir [quand une extension de garantie vaut vraiment son prix](https://www.quellegarantie.fr/articles/extension-de-garantie-vaut-elle-le-coup/).
+- **Ne coche pas l'extension de garantie par réflexe** : un écran ou un PC neuf a déjà deux ans de garantie légale, et ce guide aide à voir [quand une extension de garantie vaut son prix](https://www.quellegarantie.fr/articles/extension-de-garantie-vaut-elle-le-coup/).
 
 ## Cyber Monday : la suite logique du Black Friday
 

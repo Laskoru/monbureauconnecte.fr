@@ -49,11 +49,11 @@ Le casque à réduction de bruit fait très bien son travail, mais il a un défa
 
 Ce n'est pas qu'une question d'apparence. Des écouteurs se glissent dans une poche entre deux réunions, ne dérangent pas des cheveux longs ou une paire de lunettes, et permettent de garder un profil neutre en visio comme en présentiel. Pour qui alterne toute la journée entre concentration et interactions, cette souplesse compte souvent plus que quelques décibels d'isolation supplémentaires.
 
-## Écouteurs ANC ou casque : ce qui change vraiment
+## Écouteurs ANC ou casque : ce qui change
 
-Les deux formats visent le même résultat (couper le bruit ambiant) mais n'y arrivent pas de la même façon ni avec les mêmes compromis. Le tableau en fin d'article résume l'essentiel : le casque garde l'avantage en autonomie brute et en efficacité d'isolation pure, tandis que les écouteurs l'emportent largement sur la discrétion, le confort avec des lunettes et l'encombrement au quotidien. Aucun des deux n'est strictement meilleur ; le bon choix dépend surtout de l'environnement de travail et de la durée de port visée dans une même session.
+Les deux formats visent le même résultat (couper le bruit ambiant) mais n'y arrivent pas de la même façon ni avec les mêmes compromis. Le tableau en fin d'article résume l'essentiel : le casque garde l'avantage en autonomie brute et en efficacité d'isolation pure, tandis que les écouteurs l'emportent largement sur la discrétion, le confort avec des lunettes et l'encombrement. Aucun des deux n'est strictement meilleur ; le bon choix dépend surtout de l'environnement de travail et de la durée de port visée dans une même session.
 
-## Les critères qui font vraiment la différence
+## Réduction de bruit, micro et confort
 
 ### L'isolation active vs l'isolation passive (les embouts)
 
@@ -81,14 +81,14 @@ Au-delà de l'apparence, les écouteurs limitent aussi les fuites sonores vers l
 - **Port continu sur de longues plages, sans interruption** : un [casque à réduction de bruit](/articles/casque-reduction-bruit-teletravail/) reste plus confortable sur la durée et n'a pas besoin d'être rechargé en cours de journée.
 - **Déplacements fréquents entre le bureau et l'extérieur** : le format compact des écouteurs, qui tient dans une poche, l'emporte largement sur l'encombrement d'un casque.
 
-## Les idées reçues à écarter
+## Ce qu'on croit à tort sur les écouteurs en open space
 
 « Des écouteurs, c'est forcément moins efficace qu'un casque contre le bruit » : c'était vrai il y a quelques années, ça ne l'est plus autant aujourd'hui. Les meilleurs modèles intra-auriculaires récents rivalisent avec de bons casques sur les bruits de fond constants, à condition de bien choisir la taille d'embout. Sur les voix, en revanche, ni les uns ni les autres ne font de miracle.
 
 « Le mode transparence rend les écouteurs presque aussi pratiques qu'un casque ouvert » : c'est même un vrai atout des écouteurs modernes (on le retrouve aussi sur les casques ANC récents), qui permet de garder l'ANC coupé en un geste pour une conversation rapide, sans jamais retirer l'accessoire.
 
 > **L'essentiel à retenir**
-> Les écouteurs à réduction de bruit gagnent sur la **discrétion**, le **confort avec des lunettes** et l'**encombrement** ; le casque garde l'avantage sur l'**autonomie brute** et l'**isolation passive**. Le choix de la bonne **taille d'embout** compte souvent plus que le modèle lui-même.
+> Les écouteurs à réduction de bruit gagnent sur la discrétion, le confort avec des lunettes et l'encombrement ; le casque garde l'avantage sur l'autonomie brute et l'isolation passive. Le choix de la bonne taille d'embout compte souvent plus que le modèle lui-même.
 
 ## Ce qui compte plus que la marque
 

@@ -54,23 +54,23 @@ Le reste des composants a un rôle de **support** : le processeur alimente la ca
 
 ### Le processeur (CPU)
 
-Pour jouer, un bon **milieu de gamme récent** suffit largement (côté AMD, un Ryzen 5 est le sweet spot ; côté Intel, un Core i5). Inutile de viser le haut de gamme si c'est pour jouer : le gain en jeu est faible face au surcoût. Un CPU plus musclé se justifie surtout pour la **création de contenu**, le streaming, ou les jeux très dépendants du processeur.
+Pour jouer, un bon **milieu de gamme récent** suffit largement (côté AMD, un Ryzen 5 est le sweet spot ; côté Intel, un Core i5). Inutile de viser le haut de gamme si c'est pour jouer : le gain en jeu est faible face au surcoût. Un CPU plus musclé se justifie surtout pour la création de contenu, le streaming, ou les jeux très dépendants du processeur.
 
 ### La carte graphique (GPU)
 
-Le cœur du sujet. C'est ici que doit partir la plus grosse part du budget. Repère la définition que tu vises : une carte d'entrée/milieu de gamme suffit en **1080p** ; il faut monter d'un cran pour du **1440p** fluide, et bien plus pour la **4K**. Ne te fie pas qu'au nom : regarde la quantité de mémoire vidéo (8 Go est un plancher aujourd'hui) et les tests dans les jeux qui t'intéressent.
+Le cœur du sujet. C'est ici que doit partir la plus grosse part du budget. Repère la définition que tu vises : une carte d'entrée/milieu de gamme suffit en **1080p** ; il faut monter d'un cran pour du 1440p fluide, et bien plus pour la 4K. Ne te fie pas qu'au nom : regarde la quantité de mémoire vidéo (8 Go est un plancher aujourd'hui) et les tests dans les jeux qui t'intéressent.
 
 ### La RAM
 
-**16 Go** sont un minimum confortable, **32 Go** un bon investissement si tu gardes la machine longtemps ou si tu streames. Prends de la DDR récente à une fréquence correcte, en kit de deux barrettes (le mode double canal aide les performances).
+**16 Go** sont un minimum confortable, 32 Go un bon investissement si tu gardes la machine longtemps ou si tu streames. Prends de la DDR récente à une fréquence correcte, en kit de deux barrettes (le mode double canal aide les performances).
 
 ### Le stockage (SSD)
 
-Un **SSD NVMe** est indispensable : chargements courts, système réactif. Vise **500 Go à 1 To** : les jeux récents pèsent lourd (50 à 150 Go pièce ; Larian demande 150 Go d'espace libre pour Baldur's Gate 3), et un disque plein se traîne.
+Un **SSD NVMe** est indispensable : chargements courts, système réactif. Vise 500 Go à 1 To : les jeux récents pèsent lourd (50 à 150 Go pièce ; Larian demande 150 Go d'espace libre pour Baldur's Gate 3), et un disque plein se traîne.
 
 ### L'alimentation et le boîtier
 
-Deux pièces qu'on néglige à tort. Une [**alimentation** fiable](https://www.amazon.fr/s?k=alimentation+pc+80+plus+gold+corsair&tag=monbureauconnecte0d-21), à la bonne puissance et certifiée 80+ (un label de rendement énergétique), protège tous les autres composants. Ce n'est pas là qu'il faut économiser au rabais. Le **boîtier**, lui, doit surtout bien ventiler ; le style vient après.
+Deux pièces qu'on néglige à tort. Une [**alimentation** fiable](https://www.amazon.fr/s?k=alimentation+pc+80+plus+gold+corsair&tag=monbureauconnecte0d-21), à la bonne puissance et certifiée 80+ (un label de rendement énergétique), protège tous les autres composants. Ce n'est pas là qu'il faut économiser au rabais. Le boîtier, lui, doit surtout bien ventiler ; le style vient après.
 ## Quelle config PC gaming selon ton budget
 
 Voici les grands paliers. Ils bougent avec les prix, mais la **logique** reste stable : on ajuste le GPU et la plateforme, le reste suit.
@@ -81,7 +81,7 @@ Voici les grands paliers. Ils bougent avec les prix, mais la **logique** reste s
 | **~1000-1100 €** | 1080p + marge d'évolution | Ryzen 5 (AM5, DDR5) + RTX 5060 (ou 4060) + 16-32 Go |
 | **~1400-1600 €** | 1440p / haut rafraîchissement | Ryzen 7 + RTX 5070 ou 4070 (et +) + 32 Go + SSD 1 To |
 
-Pour un premier PC, le palier **800-900 €** offre le meilleur rapport plaisir/prix : sur la plateforme AM4 (plus ancienne, donc moins chère), tout le budget se concentre sur la carte graphique. Le palier **1000 €** bascule sur la plateforme actuelle : un peu plus cher, mais tu pourras changer de processeur dans quelques années sans remplacer la carte mère et la RAM. Au-delà, on gagne en définition et en confort sur la durée.
+Pour un premier PC, le palier **800-900 €** offre le meilleur rapport plaisir/prix : sur la plateforme AM4 (plus ancienne, donc moins chère), tout le budget se concentre sur la carte graphique. Le palier 1000 € bascule sur la plateforme actuelle : un peu plus cher, mais tu pourras changer de processeur dans quelques années sans remplacer la carte mère et la RAM. Au-delà, on gagne en définition et en confort sur la durée.
 
 Envie d'un détail pièce par pièce avec des liens directs vers chaque composant ? Notre **[guide PC gaming interactif](/guide-pc-gaming/)** propose des configurations complètes par budget, prêtes à comparer.
 
@@ -89,15 +89,15 @@ Envie d'un détail pièce par pièce avec des liens directs vers chaque composan
 
 C'est la grande question, et il n'y a pas de mauvais choix, juste le tien.
 
-- **Monter soi-même** revient généralement **moins cher**, et tu choisis chaque pièce. Il faut un peu de temps, deux tutoriels vidéo et de la rigueur, mais rien d'insurmontable aujourd'hui.
-- **Acheter un PC pré-assemblé** est plus simple, garanti d'un seul tenant, et te fait gagner du temps. Le piège : certains prébuilts économisent sur des pièces invisibles à première vue (**alimentation** au rabais, **carte graphique** d'un cran en dessous du nom affiché). Compare toujours la fiche détaillée, GPU et alimentation en tête. Même vigilance pendant les promotions de fin d'année : notre article [Black Friday setup bureau : quoi acheter maintenant](/articles/black-friday-setup-bureau-gaming/) explique comment vérifier qu'une remise sur un PC ou une carte graphique est réelle.
+- **Monter soi-même** revient généralement moins cher, et tu choisis chaque pièce. Il faut un peu de temps, deux tutoriels vidéo et de la rigueur, mais rien d'insurmontable aujourd'hui.
+- **Acheter un PC pré-assemblé** est plus simple, garanti d'un seul tenant, et te fait gagner du temps. Le piège : certains prébuilts économisent sur des pièces invisibles à première vue (alimentation au rabais, carte graphique d'un cran en dessous du nom affiché). Compare toujours la fiche détaillée, GPU et alimentation en tête. Même vigilance pendant les promotions de fin d'année : notre article [Black Friday setup bureau : quoi acheter maintenant](/articles/black-friday-setup-bureau-gaming/) explique comment vérifier qu'une remise sur un PC ou une carte graphique est réelle.
 
 ## Ne pas oublier le reste du poste
 
 Un bon PC dans un mauvais poste, c'est du potentiel gâché. Une fois la config choisie, pense à ce qui te met **face** à la machine : un [écran adapté](/guides/setup-gaming/), une [chaise gaming](/articles/meilleures-chaises-gaming/) qui tient sur les longues sessions, une [souris gaming](/articles/souris-gaming-pour-le-travail/) précise, et un [casque](/articles/casque-reduction-bruit-teletravail/) pour l'immersion. C'est souvent là que se joue le vrai confort de jeu, autant que dans les images par seconde.
 
 > **L'essentiel à retenir**
-> Priorité absolue à la **carte graphique** : c'est elle qui fait les FPS. Autour, vise un **CPU milieu de gamme**, **16-32 Go** de RAM et un **SSD NVMe**, ni plus ni moins. Choisis le budget selon la définition (1080p vers 800-1000 €, 1440p vers 1500 €). **Monter** coûte moins cher, **acheter monté** est plus simple : les deux sont valables, à condition de vérifier GPU et alimentation.
+> Priorité absolue à la carte graphique : c'est elle qui fait les FPS. Autour, vise un CPU milieu de gamme, 16-32 Go de RAM et un SSD NVMe, ni plus ni moins. Choisis le budget selon la définition (1080p vers 800-1000 €, 1440p vers 1500 €). Monter coûte moins cher, acheter monté est plus simple : les deux sont valables, à condition de vérifier GPU et alimentation.
 
 ## Les deux pièces à ne jamais brader
 

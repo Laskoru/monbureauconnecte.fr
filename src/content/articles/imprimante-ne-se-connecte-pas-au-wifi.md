@@ -72,7 +72,7 @@ En attendant d'avoir résolu le problème, deux solutions dépannent le temps de
 
 Pour les pannes plus larges du poste de travail (écran, clavier, souris), le [guide de dépannage par panne](/articles/sos-poste-de-travail-guide-depannage/) regroupe les diagnostics les plus fréquents dans le même esprit : dans l'ordre, sans tout réinstaller d'entrée.
 
-## Ce qu'il faut retenir
+## Les étapes dans l'ordre
 
 - Même réseau, même bande (2,4 GHz de préférence), imprimante proche du routeur le temps du test.
 - HP : réinstalle via 123.hp.com plutôt que de chercher un réglage isolé.

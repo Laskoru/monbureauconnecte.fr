@@ -58,23 +58,23 @@ Rester assis huit heures par jour n'est pas anodin : tensions dans le bas du dos
 
 L'idée n'est pas de travailler debout toute la journée (ce serait aussi fatigant que l'inverse), mais de **casser l'immobilité**. Passer debout pour lire ses mails, répondre au téléphone ou tenir une visio, puis se rasseoir pour les tâches de concentration : c'est ce va-et-vient qui soulage le dos et relance l'attention.
 
-## Ce que l'alternance change vraiment
+## Ce que l'alternance change
 
 Se lever et bouger quelques minutes, idéalement toutes les 30 minutes comme le conseille l'INRS, aide à réactiver la circulation et à relâcher les muscles posturaux qui se figent en position assise prolongée. Debout, on bouge aussi davantage (un pas de côté, un appui qui change) là où la chaise nous cloue.
 
 À l'inverse, rester **trop longtemps debout** crée ses propres douleurs : plante des pieds, genoux, bas du dos. Le bon réflexe est donc de viser l'équilibre, pas le record. Un tapis anti-fatigue sous les pieds et une paire de chaussures correctes limitent l'inconfort quand on débute.
 
-## Les critères qui comptent vraiment
+## Moteurs, plage de hauteur et stabilité
 
 C'est là que se joue la différence entre un bureau qu'on adore et un bureau qui prend la poussière en position basse. Les critères suivent, par ordre d'importance.
 
 ### Un ou deux moteurs
 
-Le critère numéro un. Un [**double moteur**](https://www.amazon.fr/s?k=flexispot+bureau+assis+debout+double+moteur&tag=monbureauconnecte0d-21) (un dans chaque pied) monte plus vite, plus silencieusement, supporte une charge plus lourde et surtout **flotte beaucoup moins** en position haute. Un simple moteur coûte moins cher et convient à un petit plateau léger, mais il montre vite ses limites dès qu'on installe deux écrans ou qu'on s'appuie sur le bureau. Si tu hésites et que le budget le permet, prends le double moteur : c'est l'écart le plus rentable de toute la fiche.
+Le critère numéro un. Un [**double moteur**](https://www.amazon.fr/s?k=flexispot+bureau+assis+debout+double+moteur&tag=monbureauconnecte0d-21) (un dans chaque pied) monte plus vite, plus silencieusement, supporte une charge plus lourde et surtout flotte beaucoup moins en position haute. Un simple moteur coûte moins cher et convient à un petit plateau léger, mais il montre vite ses limites dès qu'on installe deux écrans ou qu'on s'appuie sur le bureau. Si tu hésites et que le budget le permet, prends le double moteur : c'est l'écart le plus rentable de toute la fiche.
 
 ### La plage de hauteur
 
-Vise une **plage large**, et compare-la à tes propres mesures : notre [calculateur de hauteur de bureau](/calculateur-hauteur-bureau/) te donne ta hauteur assise et debout. Trop souvent, les modèles d'entrée de gamme ne descendent pas assez bas pour une personne petite, ou ne montent pas assez haut pour quelqu'un de grand en position debout. Vérifie que **ta** hauteur assise **et** ta hauteur debout tombent bien dans la plage, sinon le bureau ne sera confortable que dans une seule position, ce qui ruine tout l'intérêt.
+Vise une **plage large**, et compare-la à tes propres mesures : notre [calculateur de hauteur de bureau](/calculateur-hauteur-bureau/) te donne ta hauteur assise et debout. Trop souvent, les modèles d'entrée de gamme ne descendent pas assez bas pour une personne petite, ou ne montent pas assez haut pour quelqu'un de grand en position debout. Vérifie que ta hauteur assise et ta hauteur debout tombent bien dans la plage, sinon le bureau ne sera confortable que dans une seule position, ce qui ruine tout l'intérêt.
 
 ### La mémoire de positions
 
@@ -86,7 +86,7 @@ Ce capteur arrête le plateau s'il rencontre un obstacle en montant ou en descen
 
 ### La charge et le plateau
 
-Regarde la **charge maximale** annoncée (de préférence la charge dynamique, celle que le moteur soulève) et garde de la marge : deux écrans, un bras articulé, un PC posé sur le plateau, ça monte vite. Côté plateau, un **monobloc** est plus rigide et plus net qu'un plateau en deux parties ; les dimensions 120×60 cm sont le format le plus courant, mais l'INRS recommande au moins 80 cm de profondeur pour un poste sur écran : vise plus profond si ta pièce le permet.
+Regarde la **charge maximale** annoncée (de préférence la charge dynamique, celle que le moteur soulève) et garde de la marge : deux écrans, un bras articulé, un PC posé sur le plateau, ça monte vite. Côté plateau, un monobloc est plus rigide et plus net qu'un plateau en deux parties ; les dimensions 120×60 cm sont le format le plus courant, mais l'INRS recommande au moins 80 cm de profondeur pour un poste sur écran : vise plus profond si ta pièce le permet.
 
 ![Bureau assis-debout électrique en position haute avec fauteuil ergonomique](/covers/bureau-assis-debout-inbody.webp)
 
@@ -95,7 +95,7 @@ Regarde la **charge maximale** annoncée (de préférence la charge dynamique, c
 Un bureau qui **tremble** dès qu'on tape au clavier en position haute est un bureau qu'on n'utilisera pas debout. La stabilité dépend du nombre de moteurs, de la section des pieds et de la qualité du cadre. C'est le point le plus difficile à évaluer sur une fiche produit : fie-toi au nombre de moteurs, au poids total du bureau (plus lourd = souvent plus stable) et aux retours d'utilisateurs qui mentionnent le comportement « en hauteur ».
 ## Cadre seul ou bureau complet ?
 
-Deux façons d'acheter. Le **bureau complet** (cadre + plateau) est prêt à l'emploi et esthétiquement cohérent, le choix simple pour la plupart des gens. Le **cadre seul** (le piètement motorisé, sans plateau) permet de réutiliser un beau plateau que tu possèdes déjà ou d'en choisir un sur mesure ; c'est plus flexible mais il faut être à l'aise pour percer et fixer le plateau soi-même. Pour un premier achat, prends un ensemble complet.
+Deux façons d'acheter. Le **bureau complet** (cadre + plateau) est prêt à l'emploi et esthétiquement cohérent, le choix simple pour la plupart des gens. Le cadre seul (le piètement motorisé, sans plateau) permet de réutiliser un beau plateau que tu possèdes déjà ou d'en choisir un sur mesure ; c'est plus flexible mais il faut être à l'aise pour percer et fixer le plateau soi-même. Pour un premier achat, prends un ensemble complet.
 
 ## Électrique (motorisé), manuel ou alternatives ?
 
@@ -109,14 +109,14 @@ Le rehausseur (ou « convertisseur ») posé sur un bureau classique dépanne à
 
 ## Bien l'installer, éviter les erreurs
 
-Quelques réflexes pour ne pas gâcher un bon bureau : règle d'abord ta **hauteur assise** correctement (coudes à 90° ou un peu plus, haut de l'écran à hauteur des yeux) avant de mémoriser les positions ; passe les câbles dans une **goulotte ou un chemin de câbles** pour qu'ils suivent le mouvement sans se tendre ni s'accrocher ; et pense à la **hauteur du plafond incliné** ou d'une étagère basse avant d'activer la montée automatique. Un bureau bien réglé au départ, c'est un bureau qu'on utilise vraiment dans ses deux positions.
+Quelques réflexes pour ne pas gâcher un bon bureau : règle d'abord ta **hauteur assise** correctement (coudes à 90° ou un peu plus, haut de l'écran à hauteur des yeux) avant de mémoriser les positions ; passe les câbles dans une goulotte ou un chemin de câbles pour qu'ils suivent le mouvement sans se tendre ni s'accrocher ; et pense à la hauteur du plafond incliné ou d'une étagère basse avant d'activer la montée automatique. Un bureau bien réglé au départ, c'est un bureau qu'on utilise dans ses deux positions.
 
 > **L'essentiel à retenir**
-> Le bon bureau assis-debout, c'est **deux moteurs** (stabilité et silence), une **plage de hauteur** qui couvre ta position assise ET debout, une **mémoire** de positions pour que l'alternance reste sans effort, et une **charge** avec de la marge pour tes écrans. Le reste est du confort. Et souviens-toi : le but, c'est d'**alterner**, pas de rester debout des heures.
+> Le bon bureau assis-debout, c'est deux moteurs (stabilité et silence), une plage de hauteur qui couvre ta position assise ET debout, une mémoire de positions pour que l'alternance reste sans effort, et une charge avec de la marge pour tes écrans. Le reste est du confort. Et souviens-toi : le but, c'est d'alterner, pas de rester debout des heures.
 
 ## Notre choix pour télétravailler assis et debout
 
-Le bureau assis-debout n'est pas un gadget : c'est l'un des achats qui a le plus d'impact réel sur le confort en télétravail, à condition de bien dimensionner la **hauteur** et la **stabilité** selon ton setup. Vise un double moteur avec mémoire, garde de la marge sur la charge, et tu auras un poste qui t'accompagne aussi bien assis que debout, année après année.
+Le bureau assis-debout n'est pas un gadget : c'est l'un des achats qui a le plus d'impact réel sur le confort en télétravail, à condition de bien dimensionner la **hauteur** et la stabilité selon ton setup. Vise un double moteur avec mémoire, garde de la marge sur la charge, et tu auras un poste qui t'accompagne aussi bien assis que debout, année après année.
 
 ## Pour aller plus loin
 

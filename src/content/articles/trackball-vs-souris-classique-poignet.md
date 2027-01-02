@@ -62,7 +62,7 @@ Le revers de la médaille : l'effort ne disparaît pas, il se déplace. Sur un t
 
 Il faut aussi distinguer le trackball du pavé tactile qui équipe certains claviers ou ordinateurs portables : le principe de déplacement sans bouger la main est proche, mais la précision et le confort sur la durée n'ont rien à voir. Un trackball dédié reste bien plus adapté à un usage bureau prolongé qu'un pavé tactile pensé pour un usage occasionnel en mobilité.
 
-## Les critères qui font vraiment la différence
+## Prise en main, précision et douleur au poignet
 
 - **Le type de contrôle** : au pouce (compact, boîtier plus petit, effort concentré sur un seul doigt), aux doigts (index + majeur, répartit l'effort mais demande un boîtier plus large), ou à la paume (boule centrale, plus rare, souvent réservé aux usages pro spécifiques comme la CAO)
 - **La taille de la boule** : une boule large roule plus lentement mais avec plus de précision ; une petite boule est plus rapide à faire tourner mais pardonne moins les gestes imprécis
@@ -72,13 +72,13 @@ Il faut aussi distinguer le trackball du pavé tactile qui équipe certains clav
 - **La possibilité de nettoyer la boule** : un trackball accumule poussière et gras à cet endroit ; un modèle qui se démonte facilement pour un nettoyage rapide évite les pertes de précision avec le temps
 - **Le poids et la stabilité du boîtier** : un trackball trop léger a tendance à glisser légèrement sous la pression du pouce ou des doigts, ce qui oblige à le retenir de l'autre main en permanence ; un boîtier lesté ou muni de patins antidérapants reste immobile même en usage intensif
 - **La compatibilité multi-appareils** : plusieurs modèles récents permettent de basculer d'un ordinateur à un autre (poste pro et poste personnel, par exemple) d'une simple pression, un vrai gain de temps si tu changes souvent de machine dans la journée
-## Comment choisir selon ton usage
+## Poignet douloureux, bureau étroit ou graphisme
 
 **Pour un usage bureautique classique (mail, navigation, tableurs)**, un trackball à contrôle au pouce d'entrée ou moyenne gamme suffit largement. C'est le format le plus simple pour une première transition depuis une souris classique, avec un temps d'adaptation raisonnable.
 
 **Pour un usage de précision prolongée (retouche photo, dessin technique, design)**, privilégie un modèle à contrôle par les doigts avec un capteur optique haut de gamme : la répartition de l'effort sur deux doigts fatigue moins sur de longues sessions, et la précision fine y gagne. Si le poste combine aussi beaucoup de saisie clavier, un [clavier ergonomique séparé](/articles/clavier-ergonomique-separe/) complète bien la démarche en réduisant la tension sur les deux mains à la fois. Et si ta précision sert surtout à dessiner à main levée ou à annoter des documents, une [tablette graphique d'entrée de gamme](/articles/tablette-graphique-entree-de-gamme/) reproduit le geste du stylo, ce que ni une souris ni un trackball ne font.
 
-**Pour un bureau déjà encombré ou de petite taille**, le trackball est un net avantage puisqu'il reste immobile : plus besoin de dégager une zone de glissement comme avec une souris classique, même montée sur un [tapis XXL](/articles/tapis-souris-xxl-bureau/). Si l'espace est vraiment la contrainte principale, c'est souvent l'argument qui fait pencher la balance avant même la question ergonomique.
+**Pour un bureau déjà encombré ou de petite taille**, le trackball est un net avantage puisqu'il reste immobile : plus besoin de dégager une zone de glissement comme avec une souris classique, même montée sur un [tapis XXL](/articles/tapis-souris-xxl-bureau/). Si l'espace est la contrainte principale, c'est souvent l'argument qui fait pencher la balance avant même la question ergonomique.
 
 **Pour un usage mixte bureau et gaming**, sois honnête sur tes priorités : le trackball reste peu adapté aux jeux d'action rapide. Si le gaming occasionnel compte davantage que le confort du poignet, une souris classique ergonomique bien profilée restera un compromis plus polyvalent.
 
@@ -93,7 +93,7 @@ Côté entretien, un coup de chiffon sec régulier sur la boule et sur les capte
 Enfin, ne néglige pas l'ensemble du poste de travail : un trackball bien choisi ne compense pas une chaise mal réglée ou un écran trop bas, qui restent des causes fréquentes de tensions au poignet et à la nuque par ricochet. L'accessoire fait sa part, mais il s'inscrit dans un ensemble.
 
 > **L'essentiel à retenir**
-> Le trackball soulage le poignet et l'épaule parce que **la main ne se déplace plus** : seul le pouce ou le doigt bouge. Il gagne aussi de la place (aucune zone de déplacement). En échange : une vraie **adaptation**, et l'effort se reporte sur le pouce. Débute par un **trackball à pouce** (transition douce) ; pour la précision fine, une souris verticale peut rester plus adaptée.
+> Le trackball soulage le poignet et l'épaule parce que la main ne se déplace plus : seul le pouce ou le doigt bouge. Il gagne aussi de la place (aucune zone de déplacement). En échange : une vraie adaptation, et l'effort se reporte sur le pouce. Débute par un trackball à pouce (transition douce) ; pour la précision fine, une souris verticale peut rester plus adaptée.
 
 ## Par quoi commencer si ton poignet te gêne
 

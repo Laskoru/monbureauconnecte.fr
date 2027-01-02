@@ -63,7 +63,7 @@ Ce n'est pas non plus un sujet réservé aux parquets anciens. Même un stratifi
 
 ![Roulette de chaise de bureau sur un sol à protéger](/covers/tapis-sol-chaise-bureau-inbody.webp)
 
-## Les critères qui font vraiment la différence
+## Matière, épaisseur et type de sol
 
 - **Le matériau** : le PVC et le vinyle sont les standards pour les sols durs, avec un bon compromis glisse/durabilité. Le polycarbonate, plus rigide et sans plastifiant, coûte plus cher mais garde mieux sa forme. Les tapis en polyester à poils courts existent aussi, mais sont surtout pensés pour la moquette, pas pour protéger un parquet.
 - **L'épaisseur** : un tapis trop fin plie facilement et se déforme sous le poids répété d'une chaise. Une épaisseur plus généreuse tient mieux dans la durée et reste plus stable au sol : compare l'épaisseur annoncée d'un modèle à l'autre.
@@ -72,7 +72,7 @@ Ce n'est pas non plus un sujet réservé aux parquets anciens. Même un stratifi
 - **La taille par rapport au bureau** : il faut couvrir toute la zone de débattement de la chaise, pas seulement l'espace sous le siège au repos, sous peine de rouler régulièrement hors du tapis.
 - **La compatibilité avec le sol existant** : certains modèles sont pensés spécifiquement pour sols durs (parquet, stratifié, carrelage), d'autres pour moquette ; les confondre réduit fortement l'efficacité de la protection ou la fluidité du roulement.
 
-## Comment choisir selon ton usage
+## Parquet, carrelage ou moquette
 
 **Pour un usage simple, sur un parquet en bon état** : un [tapis transparent standard](https://www.amazon.fr/s?k=floortex+tapis+chaise+bureau+transparent&tag=monbureauconnecte0d-21) en PVC, autour de 75 x 120 cm, suffit largement. C'est la solution la plus discrète et la moins chère, idéale si l'objectif est surtout préventif.
 
@@ -88,7 +88,7 @@ Un tapis mal posé perd une bonne partie de son intérêt. Avant l'installation,
 Côté entretien, un simple passage à l'aspirateur ou un coup de chiffon humide suffit dans la majorité des cas, à condition de ne pas laisser s'accumuler du sable ou des graviers ramenés de l'extérieur, qui agissent comme un abrasif entre le tapis et le sol. Si le tapis commence à se soulever sur les bords ou à glisser malgré sa base antidérapante, c'est souvent le signe qu'il est temps de le remplacer plutôt que d'attendre qu'il n'assure plus vraiment sa fonction de protection.
 
 > **L'essentiel à retenir**
-> Les roulettes d'une chaise finissent par marquer un **parquet** ou un **stratifié**. Un tapis encaisse le frottement à la place du sol, pour bien moins cher qu'une réparation. Choisis un **matériau adapté au sol dur** (PVC, vinyle ou polycarbonate), une **épaisseur suffisante**, une **base antidérapante**, et surtout une **taille qui couvre toute la zone de roulement**. Sur carrelage/béton, c'est surtout du confort de glisse.
+> Les roulettes d'une chaise finissent par marquer un parquet ou un stratifié. Un tapis encaisse le frottement à la place du sol, pour bien moins cher qu'une réparation. Choisis un matériau adapté au sol dur (PVC, vinyle ou polycarbonate), une épaisseur suffisante, une base antidérapante, et surtout une taille qui couvre toute la zone de roulement. Sur carrelage/béton, c'est surtout du confort de glisse.
 
 ## Pour aller plus loin
 

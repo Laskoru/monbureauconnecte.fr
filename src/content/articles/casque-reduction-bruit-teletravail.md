@@ -54,15 +54,15 @@ faq:
 
 Travailler à la maison n'élimine pas les distractions sonores, et c'est souvent là qu'un casque à réduction de bruit pour le télétravail devient utile : voisinage, travaux, bruits domestiques ou membres du foyer. En open space, c'est l'inverse : trop de monde et de conversations. Dans les deux cas, la **réduction de bruit active (ANC)** coupe une bonne partie de ce bruit de fond et aide à rester concentré sur les tâches qui demandent de l'attention.
 
-L'effet est parfois spectaculaire dès qu'on l'active : le bruit de la ventilation, de la circulation ou de la machine à café passe au second plan. Encore faut-il choisir un modèle adapté à **ce qui te dérange vraiment**, car tous les bruits ne se traitent pas de la même façon.
+L'effet est parfois spectaculaire dès qu'on l'active : le bruit de la ventilation, de la circulation ou de la machine à café passe au second plan. Encore faut-il choisir un modèle adapté à **ce qui te dérange**, car tous les bruits ne se traitent pas de la même façon.
 
 ![Casque à réduction de bruit posé sur un ordinateur portable](/covers/casque-reduction-bruit-teletravail-inbody.webp)
 
-## Ce qui fait vraiment la différence
+## Ce qui fait la différence
 
 ### L'efficacité de l'ANC sur les basses fréquences
 
-L'ANC excelle sur les **bruits constants et graves** : ventilation, moteur, ronronnement de la rue. C'est là que se crée la sensation de silence. En revanche, il atténue **moins bien les voix** et les bruits soudains : ne compte pas sur un casque pour effacer complètement une conversation animée à côté de toi.
+L'ANC excelle sur les **bruits constants et graves** : ventilation, moteur, ronronnement de la rue. C'est là que se crée la sensation de silence. En revanche, il atténue moins bien les voix et les bruits soudains : ne compte pas sur un casque pour effacer complètement une conversation animée à côté de toi.
 
 ### Le confort sur la durée
 
@@ -74,7 +74,7 @@ L'autonomie est souvent annoncée **avec** la réduction de bruit active (enviro
 
 ### La qualité du micro
 
-Déterminante si le casque sert aussi pour les **visios**. Un micro à réduction de bruit intégré suffit pour des appels clairs ; un **micro-perche** garantit d'être bien entendu même en environnement bruyant. Si tu utilises déjà un micro USB séparé, ce critère devient secondaire.
+Déterminante si le casque sert aussi pour les **visios**. Un micro à réduction de bruit intégré suffit pour des appels clairs ; un micro-perche garantit d'être bien entendu même en environnement bruyant. Si tu utilises déjà un micro USB séparé, ce critère devient secondaire.
 ## Quel budget pour quel usage
 
 | Budget | Ce que tu obtiens | Pour qui |
@@ -87,22 +87,22 @@ Pour découvrir la réduction de bruit sans investir immédiatement dans le haut
 
 ## ANC ou isolation passive : ne pas confondre
 
-Ce sont deux choses différentes, souvent mélangées dans les fiches produit. L'**isolation passive**, c'est la capacité physique des coussinets à bloquer le son ; elle dépend de la forme du casque et de la qualité des mousses, et elle agit sur toutes les fréquences, y compris les voix. La **réduction active (ANC)**, elle, génère un contre-son électronique pour annuler les bruits **constants et graves**. Les meilleurs casques combinent les deux : une bonne isolation passive qui coupe le brouhaha, et une ANC qui gomme le fond continu. Un casque **fermé** (circum-aural) isole naturellement mieux qu'un modèle ouvert ou posé sur l'oreille.
+Ce sont deux choses différentes, souvent mélangées dans les fiches produit. L'**isolation passive**, c'est la capacité physique des coussinets à bloquer le son ; elle dépend de la forme du casque et de la qualité des mousses, et elle agit sur toutes les fréquences, y compris les voix. La réduction active (ANC), elle, génère un contre-son électronique pour annuler les bruits constants et graves. Les meilleurs casques combinent les deux : une bonne isolation passive qui coupe le brouhaha, et une ANC qui gomme le fond continu. Un casque fermé (circum-aural) isole naturellement mieux qu'un modèle ouvert ou posé sur l'oreille.
 
 ## Filaire, Bluetooth et confort au quotidien
 
-Pour les **visios**, la question de la latence se pose : en Bluetooth, un léger décalage son/image est possible selon le casque et la plateforme. La plupart des modèles récents gèrent bien la voix, mais si tu veux zéro latence, un mode **filaire** (jack ou USB) reste la valeur sûre, pratique aussi quand la batterie est à plat. Beaucoup de casques permettent les deux : Bluetooth pour la mobilité, câble en secours. Vérifie seulement que le micro reste actif en filaire : avec le câble fourni du Sony WH-CH720N, Sony indique qu'il faut parler dans le micro du téléphone.
+Pour les **visios**, la question de la latence se pose : en Bluetooth, un léger décalage son/image est possible selon le casque et la plateforme. La plupart des modèles récents gèrent bien la voix, mais si tu veux zéro latence, un mode filaire (jack ou USB) reste la valeur sûre, pratique aussi quand la batterie est à plat. Beaucoup de casques permettent les deux : Bluetooth pour la mobilité, câble en secours. Vérifie seulement que le micro reste actif en filaire : avec le câble fourni du Sony WH-CH720N, Sony indique qu'il faut parler dans le micro du téléphone.
 
-Côté confort sur 8 heures, surveille le **poids**, la pression de l'arceau et la matière des coussinets (le similicuir chauffe plus que le tissu). Pense à **nettoyer les coussinets** régulièrement ; sur les bons modèles, ils sont remplaçables, ce qui prolonge la vie du casque. Enfin, le **mode transparence**, qui laisse entrer les sons extérieurs d'une pression, est très pratique pour répondre à quelqu'un ou entendre une sonnette sans retirer le casque.
+Côté confort sur 8 heures, surveille le **poids**, la pression de l'arceau et la matière des coussinets (le similicuir chauffe plus que le tissu). Pense à nettoyer les coussinets régulièrement ; sur les bons modèles, ils sont remplaçables, ce qui prolonge la vie du casque. Enfin, le mode transparence, qui laisse entrer les sons extérieurs d'une pression, est très pratique pour répondre à quelqu'un ou entendre une sonnette sans retirer le casque.
 
 ## Trois erreurs fréquentes à l'achat
 
-D'abord, **choisir sur la seule fiche technique** : deux casques annoncés « ANC » n'offrent pas le même silence, et le ressenti dépend beaucoup de la forme des coussinets et de ta tête. Les retours d'utilisateurs sur le confort valent souvent mieux que les chiffres. Ensuite, **négliger le micro** quand on enchaîne les visios : un excellent casque à l'écoute peut donner une voix médiocre à tes interlocuteurs. Enfin, **surpayer pour de l'audiophilie** dont tu n'as pas besoin : pour du télétravail, un bon milieu de gamme confortable et endurant bat souvent un modèle premium pensé pour la musique. Cible l'usage réel (se concentrer et être bien entendu), pas la fiche la plus impressionnante.
+D'abord, **choisir sur la seule fiche technique** : deux casques annoncés « ANC » n'offrent pas le même silence, et le ressenti dépend beaucoup de la forme des coussinets et de ta tête. Les retours d'utilisateurs sur le confort valent souvent mieux que les chiffres. Ensuite, négliger le micro quand on enchaîne les visios : un excellent casque à l'écoute peut donner une voix médiocre à tes interlocuteurs. Enfin, surpayer pour de l'audiophilie dont tu n'as pas besoin : pour du télétravail, un bon milieu de gamme confortable et endurant bat souvent un modèle premium pensé pour la musique. Cible l'usage réel (se concentrer et être bien entendu), pas la fiche la plus impressionnante.
 
 Un mot sur les **intras à réduction de bruit** : plus discrets et nomades, ils dépannent très bien, mais fatiguent parfois l'oreille sur une journée entière. Pour un poste fixe, le casque circum-aural reste généralement plus reposant sur la durée. Si la discrétion en open space passe avant tout, notre guide des [écouteurs à réduction de bruit pour l'open space](/articles/ecouteurs-reduction-bruit-open-space/) détaille comment les choisir, embouts et micro compris.
 
 > **L'essentiel à retenir**
-> L'ANC efface surtout les **bruits continus** (ventilation, rue), moins les voix. Choisis selon **ce qui te gêne** : basses fréquences pour un bruit de fond, bon **micro** si tu enchaînes les visios, et surtout un **confort** qui tient 8 h. Vérifie que l'autonomie annoncée l'est **avec l'ANC activée**.
+> L'ANC efface surtout les bruits continus (ventilation, rue), moins les voix. Choisis selon ce qui te gêne : basses fréquences pour un bruit de fond, bon micro si tu enchaînes les visios, et surtout un confort qui tient 8 h. Vérifie que l'autonomie annoncée l'est avec l'ANC activée.
 
 ## Pour aller plus loin
 

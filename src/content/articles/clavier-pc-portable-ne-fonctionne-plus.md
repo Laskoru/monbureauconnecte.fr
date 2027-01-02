@@ -36,11 +36,11 @@ Autre indice : est-ce que le clavier répond avant Windows, par exemple pour ent
 
 ## Clavier ne fonctionne plus sous Windows 11 : pilote et dépanneur
 
-Ouvre le **Gestionnaire de périphériques** (clic droit sur Démarrer), déplie **Claviers**, puis fais un clic droit sur chaque appareil de la liste et choisis **Désinstaller l'appareil**. Asus conseille de supprimer tous les périphériques de cette catégorie puis de redémarrer : Windows réinstalle le pilote tout seul au démarrage.
+Ouvre le **Gestionnaire de périphériques** (clic droit sur Démarrer), déplie Claviers, puis fais un clic droit sur chaque appareil de la liste et choisis Désinstaller l'appareil. Asus conseille de supprimer tous les périphériques de cette catégorie puis de redémarrer : Windows réinstalle le pilote tout seul au démarrage.
 
 Si cela ne suffit pas :
 
-1. Lance l'utilitaire de dépannage **Clavier** : sous Windows 11, il se trouve dans les paramètres de dépannage, rubrique **Autres utilitaires de résolution des problèmes**.
+1. Lance l'utilitaire de dépannage **Clavier** : sous Windows 11, il se trouve dans les paramètres de dépannage, rubrique Autres utilitaires de résolution des problèmes.
 2. Fais les mises à jour de Windows, du BIOS et des pilotes du fabricant (MyASUS chez Asus, l'équivalent chez les autres marques).
 3. Si le problème date de quelques jours, reviens à un **point de restauration** antérieur.
 
@@ -58,15 +58,15 @@ La solution immédiate : refais **Alt + Maj**, ou clique sur l'indicateur de lan
 
 ## Clavier qui efface quand j'écris
 
-Le texte à droite du curseur disparaît à mesure que tu tapes ? Ce n'est pas une panne mais le **mode Refrappe** : Microsoft explique que la touche **Inser** permet, dans Word, de remplacer le texte existant au lieu de l'insérer. Un appui involontaire sur Inser suffit à l'activer.
+Le texte à droite du curseur disparaît à mesure que tu tapes ? Ce n'est pas une panne mais le **mode Refrappe** : Microsoft explique que la touche Inser permet, dans Word, de remplacer le texte existant au lieu de l'insérer. Un appui involontaire sur Inser suffit à l'activer.
 
-Appuie une fois sur **Inser** pour revenir à la normale. Dans Word, tu peux couper ce comportement pour de bon : **Fichier > Options > Options avancées**, puis décoche « Utiliser la touche Inser pour contrôler le mode Refrappe ».
+Appuie une fois sur **Inser** pour revenir à la normale. Dans Word, tu peux couper ce comportement pour de bon : Fichier > Options > Options avancées, puis décoche « Utiliser la touche Inser pour contrôler le mode Refrappe ».
 
 ## Pavé numérique et touches de fonction
 
 Les chiffres ne sortent pas du pavé numérique ? Vérifie le **Verr Num** : Asus le cite parmi les causes de caractères incorrects. Sur un portable sans voyant, le clavier à l'écran (commande osk) montre si la touche est active. Le détail des autres causes est dans [pavé numérique qui ne fonctionne plus](/articles/pave-numerique-ne-fonctionne-plus/). Et si tu tapes beaucoup de chiffres sur un portable qui n'a pas de pavé, un [pavé numérique externe sans fil](/articles/pave-numerique-externe-sans-fil/) évite ces acrobaties.
 
-Pour les touches F1 à F12 qui font autre chose que prévu (volume, luminosité), la touche **Fn** est en cause. Chez Asus, **Fn + Échap** active ou désactive le verrouillage des touches de fonction, et chaque raccourci dépend d'un utilitaire du fabricant (ASUS System Control Interface, ATKACPI selon les générations). Si ces raccourcis ne répondent plus après une mise à jour, réinstalle ces utilitaires depuis le site de la marque.
+Pour les touches F1 à F12 qui font autre chose que prévu (volume, luminosité), la touche **Fn** est en cause. Chez Asus, Fn + Échap active ou désactive le verrouillage des touches de fonction, et chaque raccourci dépend d'un utilitaire du fabricant (ASUS System Control Interface, ATKACPI selon les générations). Si ces raccourcis ne répondent plus après une mise à jour, réinstalle ces utilitaires depuis le site de la marque.
 
 ## Quand c'est le clavier lui-même
 

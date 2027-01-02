@@ -143,12 +143,7 @@ faq:
 ## Structure du corps (Markdown)
 
 - Vise **800 mots minimum** de contenu utile (exigence SEO).
-- 4 à 6 titres `##` (h2), formulés naturellement, incluant le vocabulaire du
-  titre. Structure type qui fonctionne bien :
-  - `## Pourquoi [le sujet] compte / change quelque chose`
-  - `## Les critères qui font vraiment la différence` (avec une liste à puces)
-  - `## Comment choisir selon ton usage` (par budget / par profil)
-  - une fin variée selon le sujet (intertitre propre au sujet comme « Notre choix selon ton budget », checklist, ou paragraphe final sans intertitre) : jamais de `## Conclusion` ni de `## En résumé` systématiques
+- 4 à 6 titres `##` (h2), formulés naturellement et propres au sujet : jamais le même plan d'un article à l'autre. Exemples : « Réservoir, tasses par cycle, arrêt automatique » plutôt que « Les critères qui comptent », « Seul, en couple ou en famille » plutôt que « Comment choisir selon ton usage ». Fin variée (intertitre lié au sujet, checklist, paragraphe final sans intertitre), jamais de `## Conclusion`, `## En résumé`, `## Ce qu'il faut retenir` ou `## Notre avis` systématiques. Voir « Pas de moule répété » dans ROUTINE.md.
 - Ponctuation : jamais de tiret long (—) ni de demi-cadratin (–) comme ponctuation ; virgule, deux-points ou parenthèses à la place.
 - Ton : tutoiement, direct, honnête, sans jargon marketing. On assume les
   compromis, on ne survend pas.
@@ -204,7 +199,7 @@ Seulement en dernier recours, après plusieurs recherches infructueuses : laisse
 - **N'ajoute pas de bloc `comparison`.** Ce format a été abandonné (il
   comparait deux SKU précis, ce qui devenait faux dès que l'un des deux
   changeait de prix ou de stock). Si tu veux comparer des approches, fais-le en
-  prose dans une section `## Comment choisir selon ton usage` — les
+  prose dans une section sur les usages (intertitre propre au sujet), les
   caractéristiques générales restent vraies même quand un produit précis ne
   l'est plus.
 

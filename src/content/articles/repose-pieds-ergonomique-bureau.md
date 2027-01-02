@@ -52,13 +52,13 @@ faq:
 
 ## Pourquoi utiliser un repose-pieds ergonomique
 
-Sur un bureau standard (ou un bureau assis-debout mal réglé), les pieds ne touchent pas toujours le sol de façon stable, surtout pour les personnes de **petite taille** ou quand le plateau est un peu haut. Un repose-pieds ergonomique compense cet écart et **ramène les cuisses à l'horizontale**, ce qui enlève la pression sur l'arrière des cuisses et des genoux. L'INRS le prévoit noir sur blanc : si les pieds ne reposent pas au sol une fois le siège réglé, un repose-pieds doit être proposé, et le Code du travail impose d'en fournir un au salarié qui le demande (article R. 4542-9).
+Sur un bureau standard (ou un bureau assis-debout mal réglé), les pieds ne touchent pas toujours le sol de façon stable, surtout pour les personnes de **petite taille** ou quand le plateau est un peu haut. Un repose-pieds ergonomique compense cet écart et ramène les cuisses à l'horizontale, ce qui enlève la pression sur l'arrière des cuisses et des genoux. L'INRS le prévoit noir sur blanc : si les pieds ne reposent pas au sol une fois le siège réglé, un repose-pieds doit être proposé, et le Code du travail impose d'en fournir un au salarié qui le demande (article R. 4542-9).
 
 Mais son intérêt le plus sous-estimé est ailleurs : il aide à **casser l'immobilité**. Garder les jambes figées plusieurs heures ralentit la circulation et crée des tensions, bien plus qu'un simple problème de hauteur. Un bon repose-pieds invite à bouger les chevilles, à varier les appuis, à basculer légèrement, autant de micro-mouvements qui font du bien sur une longue journée assise.
 
-## Pour qui c'est vraiment utile
+## Pour qui c'est utile
 
-Certains profils tirent un bénéfice bien plus net d'un repose-pieds que la moyenne. Les **personnes de petite taille** en premier lieu : sur un bureau standard non réglable, leurs pieds pendent presque toujours, et le repose-pieds est alors la solution la plus simple. Les personnes aux **jambes lourdes** ou sujettes aux **gonflements** en fin de journée y gagnent aussi : Ameli rappelle que les flexions du pied actionnent la pompe musculaire du mollet, qui aide le sang à remonter vers le cœur, et un repose-pieds inclinable invite justement à ce mouvement. Pendant une **grossesse**, qui favorise les jambes lourdes, il peut apporter un soulagement appréciable. À l'inverse, quelqu'un de grand avec un bureau bien dimensionné et une chaise réglable n'en ressentira quasiment pas le besoin. D'où l'intérêt de partir de **sa** morphologie et de son poste, plutôt que d'acheter par principe.
+Certains profils tirent un bénéfice bien plus net d'un repose-pieds que la moyenne. Les **personnes de petite taille** en premier lieu : sur un bureau standard non réglable, leurs pieds pendent presque toujours, et le repose-pieds est alors la solution la plus simple. Les personnes aux jambes lourdes ou sujettes aux gonflements en fin de journée y gagnent aussi : Ameli rappelle que les flexions du pied actionnent la pompe musculaire du mollet, qui aide le sang à remonter vers le cœur, et un repose-pieds inclinable invite justement à ce mouvement. Pendant une grossesse, qui favorise les jambes lourdes, il peut apporter un soulagement appréciable. À l'inverse, quelqu'un de grand avec un bureau bien dimensionné et une chaise réglable n'en ressentira quasiment pas le besoin. D'où l'intérêt de partir de sa morphologie et de son poste, plutôt que d'acheter par principe.
 
 ## Ce qui différencie un bon modèle
 
@@ -68,12 +68,12 @@ Au moins **2 à 3 paliers** pour s'adapter à différentes chaises et différent
 
 ### L'inclinaison réglable
 
-Elle permet d'**alterner les angles** au fil de la journée plutôt que de garder les pieds à plat en permanence. Certains modèles proposent même une [légère **bascule**](https://www.amazon.fr/s?k=fellowes+repose+pieds+bascule&tag=monbureauconnecte0d-21) qui sollicite doucement les mollets.
+Elle permet d'**alterner les angles** au fil de la journée plutôt que de garder les pieds à plat en permanence. Certains modèles proposent même une [légère bascule](https://www.amazon.fr/s?k=fellowes+repose+pieds+bascule&tag=monbureauconnecte0d-21) qui sollicite doucement les mollets.
 
 ### La stabilité et la surface
 
-Une **surface antidérapante** évite que le repose-pieds glisse au moindre mouvement, surtout sur sol dur. Un **socle assez lourd** ne bascule pas sous la pression. Enfin, un **revêtement texturé ou en mousse** est bien plus agréable qu'un plastique dur sous les pieds pendant des heures.
-## Comment choisir selon ton usage
+Une **surface antidérapante** évite que le repose-pieds glisse au moindre mouvement, surtout sur sol dur. Un socle assez lourd ne bascule pas sous la pression. Enfin, un revêtement texturé ou en mousse est bien plus agréable qu'un plastique dur sous les pieds pendant des heures.
+## Quand il sert, et quand il ne sert à rien
 
 | Ton cas | Modèle conseillé |
 | --- | --- |
@@ -83,22 +83,22 @@ Une **surface antidérapante** évite que le repose-pieds glisse au moindre mouv
 
 Pour un usage occasionnel ou un poste déjà bien réglé, un modèle simple à un seul réglage de hauteur suffit. Pour des journées longues assises ou une chaise qui ne s'ajuste pas parfaitement à ta morphologie, un modèle avec **plusieurs hauteurs et une inclinaison** apporte un vrai confort, surtout parce qu'il t'invite à varier les appuis sans y penser.
 
-Côté budget, c'est l'un des accessoires ergonomiques les plus abordables : on trouve de bons modèles réglables **entre 20 et 40 €**, et il n'y a pas grand intérêt à monter plus haut. Ce qui compte, ce n'est pas le prix mais la présence des **bons réglages** (hauteur et inclinaison) et une **surface stable et antidérapante**. Un repose-pieds bien choisi se garde des années, et se transporte facilement d'un poste à l'autre si tu changes de bureau ou alternes entre le travail et la maison.
+Côté budget, c'est l'un des accessoires ergonomiques les plus abordables : on trouve de bons modèles réglables **entre 20 et 40 €**, et il n'y a pas grand intérêt à monter plus haut. Ce qui compte, ce n'est pas le prix mais la présence des bons réglages (hauteur et inclinaison) et une surface stable et antidérapante. Un repose-pieds bien choisi se garde des années, et se transporte facilement d'un poste à l'autre si tu changes de bureau ou alternes entre le travail et la maison.
 
 ## À vérifier avant d'acheter : le bon réglage d'abord
 
-Un repose-pieds n'a de sens qu'**après** un bon réglage du poste. La règle : on règle d'abord la **chaise** pour que les avant-bras arrivent à la hauteur du bureau (priorité au haut du corps). Si, à cette hauteur, les pieds ne reposent plus à plat, alors le repose-pieds comble l'écart. Autrement dit, il est souvent la **conséquence logique** d'un bon réglage de chaise sur un bureau un peu haut, pas un gadget acheté au hasard. Avant de commander, jette un œil à nos [réglages ergonomiques gratuits](/articles/bien-regler-chaise-ecran-ergonomie-gratuite/) : ils te diront si un repose-pieds est vraiment ce qu'il te faut.
+Un repose-pieds n'a de sens qu'**après** un bon réglage du poste. La règle : on règle d'abord la chaise pour que les avant-bras arrivent à la hauteur du bureau (priorité au haut du corps). Si, à cette hauteur, les pieds ne reposent plus à plat, alors le repose-pieds comble l'écart. Autrement dit, il est souvent la conséquence logique d'un bon réglage de chaise sur un bureau un peu haut, pas un gadget acheté au hasard. Avant de commander, jette un œil à nos [réglages ergonomiques gratuits](/articles/bien-regler-chaise-ecran-ergonomie-gratuite/) : ils te diront si un repose-pieds est ce qu'il te faut.
 
 ## Repose-pieds ou tapis anti-fatigue : ne pas confondre
 
-Deux produits proches de nom, deux usages opposés. Le **repose-pieds** s'utilise **assis** : il soutient les pieds quand ils ne touchent pas bien le sol. Le **tapis anti-fatigue**, lui, s'utilise **debout** : c'est un tapis matelassé qu'on place devant un bureau assis-debout en position haute, pour soulager la plante des pieds et les jambes pendant les phases debout. Si tu passes au [bureau assis-debout](/articles/bureau-assis-debout-electrique/), c'est le tapis anti-fatigue qu'il te faut pour la position debout, pas le repose-pieds. Beaucoup les confondent et achètent le mauvais : vérifie bien lequel correspond à ton cas.
+Deux produits proches de nom, deux usages opposés. Le **repose-pieds** s'utilise assis : il soutient les pieds quand ils ne touchent pas bien le sol. Le tapis anti-fatigue, lui, s'utilise debout : c'est un tapis matelassé qu'on place devant un bureau assis-debout en position haute, pour soulager la plante des pieds et les jambes pendant les phases debout. Si tu passes au [bureau assis-debout](/articles/bureau-assis-debout-electrique/), c'est le tapis anti-fatigue qu'il te faut pour la position debout, pas le repose-pieds. Beaucoup les confondent et achètent le mauvais : vérifie bien lequel correspond à ton cas.
 
 ## Les fausses bonnes idées
 
-Avant d'acheter, un mot sur les substituts improvisés qu'on voit souvent. Un **carton**, une **pile de livres** ou une **poubelle retournée** peuvent dépanner une journée, mais ils partagent le même défaut : aucun réglage, une surface qui glisse ou s'écrase, et surtout **rien qui invite à bouger**. Or c'est le mouvement des jambes qui compte le plus. Ils figent les pieds dans une position unique, ce qui va à l'encontre du but recherché. De même, viser un repose-pieds **trop mou** (un simple coussin) n'apporte pas la stabilité nécessaire : le pied s'enfonce sans appui franc. L'intérêt d'un vrai repose-pieds réglable, c'est justement de combiner **appui stable** et **possibilité de varier l'angle**, deux choses qu'un objet de fortune ne fait pas. Pour quelques dizaines d'euros, autant prendre celui qui fait réellement le travail.
+Avant d'acheter, un mot sur les substituts improvisés qu'on voit souvent. Un **carton**, une pile de livres ou une poubelle retournée peuvent dépanner une journée, mais ils partagent le même défaut : aucun réglage, une surface qui glisse ou s'écrase, et surtout rien qui invite à bouger. Or c'est le mouvement des jambes qui compte le plus. Ils figent les pieds dans une position unique, ce qui va à l'encontre du but recherché. De même, viser un repose-pieds trop mou (un simple coussin) n'apporte pas la stabilité nécessaire : le pied s'enfonce sans appui franc. L'intérêt d'un vrai repose-pieds réglable, c'est justement de combiner appui stable et possibilité de varier l'angle, deux choses qu'un objet de fortune ne fait pas. Pour quelques dizaines d'euros, autant prendre celui qui fait réellement le travail.
 
 > **L'essentiel à retenir**
-> Le repose-pieds sert surtout quand, **chaise bien réglée**, tes pieds ne touchent plus le sol à plat (petite taille, bureau haut). Il ramène les cuisses à l'horizontale **et** t'aide à bouger les jambes contre l'immobilité. Vise un modèle **réglable en hauteur** et **inclinable**, comme le préconise l'INRS, avec une surface antidérapante. Poste déjà parfait ? Le gain sera marginal.
+> Le repose-pieds sert surtout quand, chaise bien réglée, tes pieds ne touchent plus le sol à plat (petite taille, bureau haut). Il ramène les cuisses à l'horizontale et t'aide à bouger les jambes contre l'immobilité. Vise un modèle réglable en hauteur et inclinable, comme le préconise l'INRS, avec une surface antidérapante. Poste déjà parfait ? Le gain sera marginal.
 
 ## Alors, utile ou gadget ?
 

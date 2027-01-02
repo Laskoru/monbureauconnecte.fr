@@ -53,13 +53,13 @@ faq:
     answer: "Souvent oui : les webcams intégrées aux portables sont généralement basiques (capteur minuscule, mauvaise tenue en basse lumière) et placées en contre-plongée. Une webcam externe posée sur l'écran améliore nettement l'image et l'angle, pour un budget modéré."
 ---
 
-## Le 1080p suffit-il vraiment ?
+## Le 1080p suffit-il ?
 
-Pour l'immense majorité des visioconférences (Teams, Zoom, Google Meet), le **Full HD 1080p reste largement suffisant** : ces plateformes compressent de toute façon le flux vidéo, ce qui réduit l'écart visible entre 1080p et 4K pour l'interlocuteur en face. Autrement dit, même si ta webcam de télétravail filme en 4K, ton collègue verra souvent une image ramenée en dessous : Teams plafonne à 1080p, et Zoom envoie en 720p sur ses offres payantes, le 1080p étant réservé aux comptes Business et Enterprise et activé sur demande. La vraie différence de qualité se joue **ailleurs** que dans le nombre de pixels.
+Pour l'immense majorité des visioconférences (Teams, Zoom, Google Meet), le **Full HD 1080p reste largement suffisant** : ces plateformes compressent de toute façon le flux vidéo, ce qui réduit l'écart visible entre 1080p et 4K pour l'interlocuteur en face. Autrement dit, même si ta webcam de télétravail filme en 4K, ton collègue verra souvent une image ramenée en dessous : Teams plafonne à 1080p, et Zoom envoie en 720p sur ses offres payantes, le 1080p étant réservé aux comptes Business et Enterprise et activé sur demande. La différence de qualité se joue ailleurs que dans le nombre de pixels.
 
 ![Personne en visioconférence vue par sa webcam](/covers/webcams-1080p-vs-4k-inbody.webp)
 
-## Ce qui fait vraiment la différence
+## Ce qui fait la différence
 
 ### La gestion de la lumière
 
@@ -67,7 +67,7 @@ C'est **le** critère le plus déterminant pour un rendu net. Une webcam avec un
 
 ### L'autofocus et le champ de vision
 
-L'**autofocus** évite l'image floue quand tu te penches vers l'écran ou que tu montres un objet. Le **champ de vision** compte selon l'usage : un angle serré met en valeur une personne seule ; un angle large est pratique à plusieurs ou pour montrer un tableau. Certains modèles proposent un cadrage automatique qui te suit.
+L'**autofocus** évite l'image floue quand tu te penches vers l'écran ou que tu montres un objet. Le champ de vision compte selon l'usage : un angle serré met en valeur une personne seule ; un angle large est pratique à plusieurs ou pour montrer un tableau. Certains modèles proposent un cadrage automatique qui te suit.
 
 ### Le micro intégré
 
@@ -75,13 +75,13 @@ Utile en dépannage, mais un **micro externe** reste préférable pour un usage 
 
 ## Quand la 4K devient utile
 
-Une [webcam **4K**](https://www.amazon.fr/s?k=logitech+brio+4k&tag=monbureauconnecte0d-21) a un vrai intérêt dans deux cas : les **présentations** où le partage d'écran zoome sur des détails, et l'**enregistrement de contenu** (formations, démonstrations) destiné à être revu ou monté ensuite. La 4K autorise alors un recadrage net sans perte visible. Pour de la visio classique au quotidien, l'investissement supplémentaire se justifie moins, et le débit plus lourd peut même poser problème sur une connexion modeste.
+Une [webcam **4K**](https://www.amazon.fr/s?k=logitech+brio+4k&tag=monbureauconnecte0d-21) a un vrai intérêt dans deux cas : les présentations où le partage d'écran zoome sur des détails, et l'enregistrement de contenu (formations, démonstrations) destiné à être revu ou monté ensuite. La 4K autorise alors un recadrage net sans perte visible. Pour de la visio classique, l'investissement supplémentaire se justifie moins, et le débit plus lourd peut même poser problème sur une connexion modeste.
 ## 1080p ou 4K : le récapitulatif
 
 | Critère | 1080p | 4K |
 | --- | --- | --- |
 | **Visio Teams/Zoom** | Idéal | Surdimensionné |
-| **Enregistrement / montage** | Correct | Vraiment utile |
+| **Enregistrement / montage** | Correct | utile |
 | **Débit / charge PC** | Léger | Plus lourd |
 | **Prix** | Accessible | Plus élevé |
 
@@ -89,30 +89,30 @@ Une [webcam **4K**](https://www.amazon.fr/s?k=logitech+brio+4k&tag=monbureauconn
 
 Une webcam moyenne bien installée rend mieux qu'une 4K mal placée. Trois réglages font l'essentiel du résultat :
 
-- **La hauteur** : place la caméra **à hauteur des yeux**, pas en contre-plongée. Une webcam externe posée sur l'écran (ou sur un petit trépied) évite l'angle « plongée sur le menton » des caméras de portable. Comme la webcam suit la hauteur de l'écran, commence par placer celui-ci correctement : notre [calculateur de taille d'écran et de distance](/calculateur-taille-ecran/) donne la distance et la hauteur conseillées pour le tien.
-- **La lumière** : la source principale doit venir **de face**, pas de derrière. Une fenêtre ou une lampe devant toi éclaire le visage ; une fenêtre dans le dos te transforme en silhouette. Une [ring light](/articles/ring-light-eclairage-visio/) règle le problème dans une pièce sombre.
+- **La hauteur** : place la caméra à hauteur des yeux, pas en contre-plongée. Une webcam externe posée sur l'écran (ou sur un petit trépied) évite l'angle « plongée sur le menton » des caméras de portable. Comme la webcam suit la hauteur de l'écran, commence par placer celui-ci correctement : notre [calculateur de taille d'écran et de distance](/calculateur-taille-ecran/) donne la distance et la hauteur conseillées pour le tien.
+- **La lumière** : la source principale doit venir de face, pas de derrière. Une fenêtre ou une lampe devant toi éclaire le visage ; une fenêtre dans le dos te transforme en silhouette. Une [ring light](/articles/ring-light-eclairage-visio/) règle le problème dans une pièce sombre.
 - **Le fond** : un arrière-plan dégagé et pas trop lumineux aide la webcam à bien t'exposer.
 
 ## Réglages, fixation et confidentialité
 
-La plupart des webcams s'installent en **plug-and-play**, mais un petit logiciel constructeur permet souvent d'ajuster l'exposition, la balance des blancs ou le champ de vision, cinq minutes qui améliorent nettement le rendu. Vérifie la **fixation** : une pince universelle tient sur la majorité des écrans, et un pas de vis standard permet de la monter sur un trépied si besoin. Côté **confidentialité**, un modèle avec **cache d'objectif** intégré (ou un simple [cache adhésif de confidentialité](/articles/webcam-cache-confidentialite/)) évite de se demander si la caméra est active, un détail rassurant quand la webcam reste branchée en permanence.
+La plupart des webcams s'installent en **plug-and-play**, mais un petit logiciel constructeur permet souvent d'ajuster l'exposition, la balance des blancs ou le champ de vision, cinq minutes qui améliorent nettement le rendu. Vérifie la fixation : une pince universelle tient sur la majorité des écrans, et un pas de vis standard permet de la monter sur un trépied si besoin. Côté confidentialité, un modèle avec cache d'objectif intégré (ou un simple [cache adhésif de confidentialité](/articles/webcam-cache-confidentialite/)) évite de se demander si la caméra est active, un détail rassurant quand la webcam reste branchée en permanence.
 
 ## Cadrage automatique, IA et micro : utiles ou gadgets ?
 
-Les webcams récentes multiplient les fonctions « intelligentes ». Le **cadrage automatique** (la caméra te suit et te recentre) est pratique si tu bouges ou animes un atelier debout ; inutile si tu restes assis face à l'écran. Les **corrections IA** (retouche de la lumière, flou d'arrière-plan matériel) peuvent aider, mais la plupart des plateformes de visio proposent déjà un flou logiciel gratuit : ne paie pas deux fois pour la même chose.
+Les webcams récentes multiplient les fonctions « intelligentes ». Le **cadrage automatique** (la caméra te suit et te recentre) est pratique si tu bouges ou animes un atelier debout ; inutile si tu restes assis face à l'écran. Les corrections IA (retouche de la lumière, flou d'arrière-plan matériel) peuvent aider, mais la plupart des plateformes de visio proposent déjà un flou logiciel gratuit : ne paie pas deux fois pour la même chose.
 
-Quant au **micro intégré**, considère-le comme un dépannage : il est loin de ta bouche et capte la pièce. Si la qualité de ta voix compte, un [micro USB dédié](/articles/micro-usb-visioconference-podcast/) fera bien plus pour être compris qu'une webcam à micro « amélioré ». Paie pour ce que tu utiliseras vraiment : lumière et cadrage d'abord, gadgets ensuite.
+Quant au **micro intégré**, considère-le comme un dépannage : il est loin de ta bouche et capte la pièce. Si la qualité de ta voix compte, un [micro USB dédié](/articles/micro-usb-visioconference-podcast/) fera bien plus pour être compris qu'une webcam à micro « amélioré ». Paie pour ce que tu utiliseras : lumière et cadrage d'abord, gadgets ensuite.
 
 ## Et utiliser son téléphone comme webcam ?
 
-C'est une option souvent oubliée : un smartphone récent possède un capteur bien meilleur que la plupart des webcams, et des applications (ou des fonctions intégrées selon l'OS) permettent de l'utiliser comme caméra pour l'ordinateur, en Wi-Fi ou en USB. La qualité d'image peut être **bluffante**, notamment en basse lumière. Les limites : il faut un **support** pour le maintenir à hauteur des yeux, penser à le **brancher** pour ne pas vider la batterie, et la mise en route est un peu moins immédiate qu'une webcam toujours prête. Pour un usage ponctuel où l'image doit impressionner, c'est une excellente solution gratuite ; pour des visios quotidiennes sans y penser, une webcam dédiée reste plus simple.
+C'est une option souvent oubliée : un smartphone récent possède un capteur bien meilleur que la plupart des webcams, et des applications (ou des fonctions intégrées selon l'OS) permettent de l'utiliser comme caméra pour l'ordinateur, en Wi-Fi ou en USB. La qualité d'image peut être **bluffante**, notamment en basse lumière. Les limites : il faut un support pour le maintenir à hauteur des yeux, penser à le brancher pour ne pas vider la batterie, et la mise en route est un peu moins immédiate qu'une webcam toujours prête. Pour un usage ponctuel où l'image doit impressionner, c'est une excellente solution gratuite ; pour des visios quotidiennes sans y penser, une webcam dédiée reste plus simple.
 
 > **L'essentiel à retenir**
-> Pour la visio du quotidien, le **1080p suffit** : les plateformes compressent le flux. Ce qui compte vraiment, c'est la **gestion de la lumière**, l'**autofocus** et le **champ de vision**, pas les pixels. Garde la **4K** pour l'enregistrement et les présentations qui zooment sur les détails.
+> Pour la visio du quotidien, le 1080p suffit : les plateformes compressent le flux. Ce qui compte, c'est la gestion de la lumière, l'autofocus et le champ de vision, pas les pixels. Garde la 4K pour l'enregistrement et les présentations qui zooment sur les détails.
 
 ## Quelle webcam pour ton télétravail ?
 
-Pour la majorité des télétravailleurs, une bonne **1080p** avec une correction de lumière fiable couvre largement les besoins, et une webcam externe reste un net progrès face à la caméra intégrée d'un portable. La **4K** devient pertinente pour un usage plus exigeant : présentations client récurrentes, enregistrement de contenu, ou setup où l'image doit vraiment impressionner. Dans tous les cas, soigne d'abord ta **lumière** : c'est elle, avant la résolution, qui fait une belle image.
+Pour la majorité des télétravailleurs, une bonne **1080p** avec une correction de lumière fiable couvre largement les besoins, et une webcam externe reste un net progrès face à la caméra intégrée d'un portable. La 4K devient pertinente pour un usage plus exigeant : présentations client récurrentes, enregistrement de contenu, ou setup où l'image doit impressionner. Dans tous les cas, soigne d'abord ta lumière : c'est elle, avant la résolution, qui fait une belle image.
 
 ## Pour aller plus loin
 

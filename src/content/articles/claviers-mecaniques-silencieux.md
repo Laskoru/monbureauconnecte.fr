@@ -53,7 +53,7 @@ faq:
 
 ## Pourquoi un clavier mécanique silencieux
 
-Un clavier mécanique procure une frappe plus **précise** et plus **agréable** qu'un clavier à membrane : chaque touche a une course franche, un point d'activation net, et une durabilité qui se compte en dizaines de millions de frappes (Cherry garantit plus de 50 millions de frappes pour son MX Silent Red). Le revers, c'est le **bruit**, d'où l'intérêt d'un clavier mécanique silencieux : en open space ou pendant une visio où le micro capte chaque clic, le claquement répété devient vite gênant pour l'entourage. Les modèles à switches **silencieux** gardent l'essentiel du ressenti mécanique tout en réduisant nettement le bruit à l'impact.
+Un clavier mécanique procure une frappe plus **précise** et plus agréable qu'un clavier à membrane : chaque touche a une course franche, un point d'activation net, et une durabilité qui se compte en dizaines de millions de frappes (Cherry garantit plus de 50 millions de frappes pour son MX Silent Red). Le revers, c'est le bruit, d'où l'intérêt d'un clavier mécanique silencieux : en open space ou pendant une visio où le micro capte chaque clic, le claquement répété devient vite gênant pour l'entourage. Les modèles à switches silencieux gardent l'essentiel du ressenti mécanique tout en réduisant nettement le bruit à l'impact.
 
 « Silencieux » ne veut pas dire « mou ». Un bon switch silent conserve un point d'activation franc (on sait qu'on a tapé) mais amortit le claquement mécanique et le retour de la touche, les deux sources principales de bruit. Le résultat, une fois bien réglé, est un clavier qu'on entend à peine depuis le bureau voisin, sans rien perdre du plaisir de frappe qui fait tout l'intérêt du mécanique.
 
@@ -63,16 +63,16 @@ Un clavier mécanique procure une frappe plus **précise** et plus **agréable**
 
 Le bruit d'un clavier mécanique vient surtout de son type de **switch**. Trois grandes familles :
 
-- **Linéaires (rouges)** : course douce et régulière, sans à-coup. Les versions **« silent »** intègrent un amortisseur qui étouffe le bruit à la descente comme au retour. C'est le plus discret, idéal en open space.
+- **Linéaires (rouges)** : course douce et régulière, sans à-coup. Les versions « silent » intègrent un amortisseur qui étouffe le bruit à la descente comme au retour. C'est le plus discret, idéal en open space.
 - **Tactiles (bruns)** : une petite bosse signale l'activation, appréciée en bureautique. Les versions silencieuses réduisent le bruit tout en gardant ce retour tactile.
-- **Clicky (bleus)** : un clic sonore volontaire à chaque frappe. Très satisfaisant… et **à proscrire** en environnement partagé ou en visio.
+- **Clicky (bleus)** : un clic sonore volontaire à chaque frappe. Très satisfaisant… et à proscrire en environnement partagé ou en visio.
 
-Retiens surtout le mot **« silent »** ou **« silencieux »** dans le nom du switch (par exemple les [Cherry MX Silent Red](https://www.amazon.fr/s?k=clavier+cherry+mx+silent+red+azerty&tag=monbureauconnecte0d-21)) : un mécanique « normal » présenté comme « moins bruyant » ne vaut pas un vrai switch conçu pour le silence.
+Retiens surtout le mot **« silent »** ou « silencieux » dans le nom du switch (par exemple les [Cherry MX Silent Red](https://www.amazon.fr/s?k=clavier+cherry+mx+silent+red+azerty&tag=monbureauconnecte0d-21)) : un mécanique « normal » présenté comme « moins bruyant » ne vaut pas un vrai switch conçu pour le silence.
 
 ## Ce qui compte, au-delà du switch
 
 - **L'amorti interne (foam)** : certains claviers ajoutent des mousses qui absorbent la résonance du châssis. À ressenti équivalent de switch, un clavier bien amorti sonne plus « feutré » et moins creux.
-- **Le format** : un modèle **compact** (sans pavé numérique) libère de la place pour la souris. Voir notre guide [clavier compact TKL](/articles/clavier-compact-tkl-sans-pave-numerique/).
+- **Le format** : un modèle compact (sans pavé numérique) libère de la place pour la souris. Voir notre guide [clavier compact TKL](/articles/clavier-compact-tkl-sans-pave-numerique/).
 - **La connectivité** : sans-fil (Bluetooth ou récepteur USB) pour un bureau dégagé ; vérifie l'autonomie annoncée.
 - **La compatibilité multi-appareils** : pratique si tu alternes entre un ordinateur pro et un ordinateur personnel dans la même journée.
 - **La disposition AZERTY** : à confirmer, surtout sur les modèles importés d'abord pensés pour le QWERTY.
@@ -86,18 +86,18 @@ Retiens surtout le mot **« silent »** ou **« silencieux »** dans le nom du s
 
 ## Réduire encore le bruit, sans changer de clavier
 
-Même avec de bons switches, quelques gestes aident : pose le clavier sur un **tapis** ou un sous-main plutôt que directement sur un plateau qui résonne, évite de **taper trop fort** (les switches silencieux s'activent avant le fond de course, inutile d'écraser la touche), et vérifie que les **pieds** du clavier sont stables pour limiter les vibrations. Sur certains modèles, ajouter des **amortisseurs de touches** (o-rings) réduit encore le bruit du retour. Ces détails, combinés à un switch silencieux, suffisent souvent à rendre un clavier quasi inaudible pour les voisins.
+Même avec de bons switches, quelques gestes aident : pose le clavier sur un **tapis** ou un sous-main plutôt que directement sur un plateau qui résonne, évite de taper trop fort (les switches silencieux s'activent avant le fond de course, inutile d'écraser la touche), et vérifie que les pieds du clavier sont stables pour limiter les vibrations. Sur certains modèles, ajouter des amortisseurs de touches (o-rings) réduit encore le bruit du retour. Ces détails, combinés à un switch silencieux, suffisent souvent à rendre un clavier quasi inaudible pour les voisins.
 
 ## Mécanique silencieux ou membrane : le vrai match
 
-Face à un clavier à membrane basique (souvent le plus silencieux par défaut), le mécanique silencieux se justifie-t-il ? Tout dépend de ce que tu cherches. La **membrane** est discrète, légère et bon marché, mais sa frappe est molle, imprécise, et elle s'use : avec les années d'usage intensif, certaines touches accrochent. Le **mécanique silencieux** conserve le meilleur du mécanique (une course nette, un point d'activation précis, une durabilité qui se compte en dizaines de millions de frappes) tout en ramenant le bruit à un niveau acceptable en environnement partagé. Si tu tapes **beaucoup** et que le confort de frappe compte, l'écart de prix se rentabilise vite en plaisir d'usage et en longévité. Si tu ne tapes qu'occasionnellement et que seul le silence importe, une bonne membrane suffit.
+Face à un clavier à membrane basique (souvent le plus silencieux par défaut), le mécanique silencieux se justifie-t-il ? Tout dépend de ce que tu cherches. La **membrane** est discrète, légère et bon marché, mais sa frappe est molle, imprécise, et elle s'use : avec les années d'usage intensif, certaines touches accrochent. Le mécanique silencieux conserve le meilleur du mécanique (une course nette, un point d'activation précis, une durabilité qui se compte en dizaines de millions de frappes) tout en ramenant le bruit à un niveau acceptable en environnement partagé. Si tu tapes beaucoup et que le confort de frappe compte, l'écart de prix se rentabilise vite en plaisir d'usage et en longévité. Si tu ne tapes qu'occasionnellement et que seul le silence importe, une bonne membrane suffit.
 
 ## Budget et notre méthode
 
-Les claviers mécaniques silencieux couvrent une large gamme de prix, des modèles filaires d'entrée de gamme aux références sans fil premium (AZERTY, multi-appareils, bien amorties) ; compare les tarifs du moment. Pour trier, on regarde d'abord le **type de switch** annoncé (le mot « silent » doit y figurer), puis la **qualité du châssis** et de l'amorti (un clavier trop léger sonne creux), la **disposition AZERTY** complète, et enfin la connectivité et l'autonomie sur les modèles sans fil. On se méfie des fiches qui vantent un clavier « silencieux » sans préciser le switch : c'est souvent un mécanique ordinaire à peine atténué. Un bon modèle bien choisi t'accompagnera plusieurs années, sur plusieurs ordinateurs.
+Les claviers mécaniques silencieux couvrent une large gamme de prix, des modèles filaires d'entrée de gamme aux références sans fil premium (AZERTY, multi-appareils, bien amorties) ; compare les tarifs du moment. Pour trier, on regarde d'abord le **type de switch** annoncé (le mot « silent » doit y figurer), puis la qualité du châssis et de l'amorti (un clavier trop léger sonne creux), la disposition AZERTY complète, et enfin la connectivité et l'autonomie sur les modèles sans fil. On se méfie des fiches qui vantent un clavier « silencieux » sans préciser le switch : c'est souvent un mécanique ordinaire à peine atténué. Un bon modèle bien choisi t'accompagnera plusieurs années, sur plusieurs ordinateurs.
 
 > **L'essentiel à retenir**
-> Le silence d'un mécanique se joue sur le **switch** : vise des **linéaires « silent » (rouges)** en open space, des **tactiles bruns silencieux** si tu veux garder du retour, et fuis les **clicky (bleus)**. Un châssis **bien amorti**, un **tapis** dessous et une frappe pas trop appuyée finissent le travail. Le mot-clé à chercher, c'est **« silent »**.
+> Le silence d'un mécanique se joue sur le switch : vise des linéaires « silent » (rouges) en open space, des tactiles bruns silencieux si tu veux garder du retour, et fuis les clicky (bleus). Un châssis bien amorti, un tapis dessous et une frappe pas trop appuyée finissent le travail. Le mot-clé à chercher, c'est « silent ».
 
 ## Silence ou confort de frappe, selon ton bureau
 

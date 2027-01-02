@@ -34,11 +34,11 @@ faq:
 
 ## Pourquoi une tablette graphique a sa place au bureau
 
-On associe souvent la tablette graphique aux illustrateurs et graphistes, mais même une tablette graphique pas chère rend de vrais services dans un usage bureautique classique. **Annoter un PDF** à main levée pendant une relecture, **signer électroniquement** un document sans passer par une signature scannée approximative, **surligner ou entourer** un élément à l'écran pendant une visioconférence, ou simplement s'initier au dessin numérique sur son temps de pause : autant d'usages où une souris reste maladroite et où un stylet retrouve la précision d'un geste manuscrit.
+On associe souvent la tablette graphique aux illustrateurs et graphistes, mais même une tablette graphique pas chère rend de vrais services dans un usage bureautique classique. **Annoter un PDF** à main levée pendant une relecture, signer électroniquement un document sans passer par une signature scannée approximative, surligner ou entourer un élément à l'écran pendant une visioconférence, ou simplement s'initier au dessin numérique sur son temps de pause : autant d'usages où une souris reste maladroite et où un stylet retrouve la précision d'un geste manuscrit.
 
 Pour ces usages, il n'est pas nécessaire d'investir dans du matériel professionnel. Une **tablette d'entrée de gamme** couvre très largement les besoins, à condition de savoir quels critères regarder pour éviter un modèle frustrant à l'usage.
 
-## Les critères qui comptent vraiment
+## Taille, stylet et pilotes
 
 ### La zone active et sa correspondance avec l'écran
 
@@ -50,7 +50,7 @@ Le nombre de **niveaux de pression** (souvent 4096 à 16 384 sur les modèles d'
 
 ### Le stylet : avec ou sans pile, et le nombre de boutons
 
-Les stylets récents fonctionnent le plus souvent **sans pile** (alimentés par la tablette elle-même), ce qui évite l'entretien et le risque de tomber en panne au mauvais moment. Vérifie aussi la présence de **boutons latéraux programmables** sur le stylet : ils permettent d'assigner des raccourcis utiles (annuler, gomme, clic droit) sans quitter la main de la surface.
+Les stylets récents fonctionnent le plus souvent **sans pile** (alimentés par la tablette elle-même), ce qui évite l'entretien et le risque de tomber en panne au mauvais moment. Vérifie aussi la présence de boutons latéraux programmables sur le stylet : ils permettent d'assigner des raccourcis utiles (annuler, gomme, clic droit) sans quitter la main de la surface.
 
 ### La connectique et la compatibilité logicielle
 
@@ -67,7 +67,7 @@ Certains modèles ajoutent des **touches programmables directement sur le bord d
 - **Initiation au dessin numérique ou à la retouche photo légère** : privilégie une zone active un peu plus grande et une sensibilité à la pression plus fine, pour progresser sans être bridé par le matériel.
 - **Usage intensif en illustration** : au-delà de l'entrée de gamme, mieux vaut se tourner vers des modèles plus avancés (grande zone active, voire écran intégré), qui sortent du cadre de cette sélection.
 
-## Les idées reçues à écarter
+## Ce qu'on croit à tort avant sa première tablette
 
 « Sans écran intégré, c'est trop compliqué à utiliser » : après quelques minutes d'habitude, regarder son moniteur pendant qu'on dessine sur la tablette devient naturel, comme pour une souris que l'on ne regarde jamais non plus en l'utilisant.
 
@@ -75,7 +75,7 @@ Certains modèles ajoutent des **touches programmables directement sur le bord d
 
 ## Installer et bien démarrer
 
-L'installation se limite en général à brancher la tablette en USB et à laisser le système d'exploitation ou le pilote constructeur la reconnaître automatiquement. Un premier réglage utile consiste à ajuster la **zone active mappée** dans les paramètres du pilote si ton écran est très large ou en format inhabituel, pour que le stylet couvre bien tout l'espace visible sans zone morte. Prends aussi quelques minutes pour tester la **sensibilité à la pression** dans un logiciel de dessin simple ou un lecteur PDF : la plupart des pilotes permettent d'ajuster la courbe de pression si le trait te semble trop dur ou trop mou par défaut.
+L'installation se limite en général à brancher la tablette en USB et à laisser le système d'exploitation ou le pilote constructeur la reconnaître automatiquement. Un premier réglage utile consiste à ajuster la **zone active mappée** dans les paramètres du pilote si ton écran est très large ou en format inhabituel, pour que le stylet couvre bien tout l'espace visible sans zone morte. Prends aussi quelques minutes pour tester la sensibilité à la pression dans un logiciel de dessin simple ou un lecteur PDF : la plupart des pilotes permettent d'ajuster la courbe de pression si le trait te semble trop dur ou trop mou par défaut.
 
 ## Les petits soucis du début, et comment les régler
 

@@ -62,7 +62,7 @@ Le passage à la LED a rendu ces lampes plus fines, moins chaudes et bien plus r
 
 ![Lampe de bureau LED allumée sur un plan de travail clair](/covers/lampe-bureau-led-anti-fatigue-inbody.webp)
 
-## Ce qui fait vraiment la différence
+## Ce qui fait la différence
 
 ### La luminosité réglable
 
@@ -70,37 +70,37 @@ Pouvoir **faire varier l'intensité** est essentiel : on baisse la lumière en s
 
 ### La température de couleur ajustable
 
-Passer du **blanc neutre** (journée, travail sur écran) au **blanc chaud** (soirée) aide à limiter la fatigue et à ne pas trop stimuler l'organisme avant le coucher. Les bons modèles offrent plusieurs teintes, de ~2700 K à ~6000 K.
+Passer du **blanc neutre** (journée, travail sur écran) au blanc chaud (soirée) aide à limiter la fatigue et à ne pas trop stimuler l'organisme avant le coucher. Les bons modèles offrent plusieurs teintes, de ~2700 K à ~6000 K.
 
 ### L'absence de scintillement
 
-Le **flicker** est un défaut invisible à l'œil nu sur certaines LED bon marché, mais responsable d'une fatigue oculaire diffuse. Cherche la mention **« sans scintillement »** ou « flicker-free » sur la fiche des [lampes de bureau LED](https://www.amazon.fr/s?k=xiaomi+lampe+de+bureau+led&tag=monbureauconnecte0d-21) que tu compares.
+Le **flicker** est un défaut invisible à l'œil nu sur certaines LED bon marché, mais responsable d'une fatigue oculaire diffuse. Cherche la mention « sans scintillement » ou « flicker-free » sur la fiche des [lampes de bureau LED](https://www.amazon.fr/s?k=xiaomi+lampe+de+bureau+led&tag=monbureauconnecte0d-21) que tu compares.
 
 ### Le bras articulé et l'IRC
 
-Un **bras articulé** oriente précisément la lumière et évite les reflets sur l'écran. Et pour un travail sur les couleurs, un **indice de rendu des couleurs (IRC) élevé**, nettement au-dessus du seuil de 80 que l'INRS retient pour un éclairage de bureau, restitue fidèlement les teintes, crucial en photo, dessin ou couture.
+Un **bras articulé** oriente précisément la lumière et évite les reflets sur l'écran. Et pour un travail sur les couleurs, un indice de rendu des couleurs (IRC) élevé, nettement au-dessus du seuil de 80 que l'INRS retient pour un éclairage de bureau, restitue fidèlement les teintes, crucial en photo, dessin ou couture.
 ## À poser, à pince ou sur pied ?
 
-Le format compte autant que la lumière. La lampe **à poser** (socle lesté) est la plus simple et stable, mais occupe une place sur le plateau. La lampe **à pince** se fixe sur le bord du bureau ou une étagère et libère toute la surface, idéale sur un petit bureau, à condition d'un rebord accessible. Le modèle **sur pied ou à long bras articulé** couvre un très grand plan de travail et s'écarte quand on n'en a pas besoin. Pense aussi à l'alimentation : certaines lampes intègrent une **prise USB** ou une base à **charge sans fil** pour le téléphone, ce qui libère une prise et un accessoire de plus sur le bureau.
+Le format compte autant que la lumière. La lampe **à poser** (socle lesté) est la plus simple et stable, mais occupe une place sur le plateau. La lampe à pince se fixe sur le bord du bureau ou une étagère et libère toute la surface, idéale sur un petit bureau, à condition d'un rebord accessible. Le modèle sur pied ou à long bras articulé couvre un très grand plan de travail et s'écarte quand on n'en a pas besoin. Pense aussi à l'alimentation : certaines lampes intègrent une prise USB ou une base à charge sans fil pour le téléphone, ce qui libère une prise et un accessoire de plus sur le bureau.
 
 ## Bien la placer, un réglage gratuit qui compte
 
-La meilleure lampe mal placée éblouit ou crée des reflets. Quelques règles simples : positionne-la **du côté opposé à ta main d'écriture** (à gauche pour un droitier) pour ne pas travailler dans l'ombre de ta main ; oriente le faisceau **vers le plan de travail**, jamais vers l'écran ni vers les yeux ; et surtout, **garde l'éclairage ambiant** de la pièce allumé. Une lampe de bureau seule dans une pièce sombre crée un contraste violent entre la zone éclairée et le reste, ce qui fatigue les yeux au lieu de les soulager. La lampe **complète** l'éclairage général, elle ne le remplace pas.
+La meilleure lampe mal placée éblouit ou crée des reflets. Quelques règles simples : positionne-la **du côté opposé à ta main d'écriture** (à gauche pour un droitier) pour ne pas travailler dans l'ombre de ta main ; oriente le faisceau vers le plan de travail, jamais vers l'écran ni vers les yeux ; et surtout, garde l'éclairage ambiant de la pièce allumé. Une lampe de bureau seule dans une pièce sombre crée un contraste violent entre la zone éclairée et le reste, ce qui fatigue les yeux au lieu de les soulager. La lampe complète l'éclairage général, elle ne le remplace pas.
 
 ## Quelle lampe de bureau LED selon ton usage
 
-Pour un usage bureautique classique, un modèle avec plusieurs **températures de couleur**, une **intensité réglable** et la mention **sans scintillement** couvre largement les besoins. Pour un travail exigeant sur les couleurs, ajoute un **IRC élevé**. Et si ton plan de travail est large, un **bras articulé** généreux évite les zones d'ombre. Inutile de courir après le maximum de lumens : au-delà d'un certain confort, c'est la qualité et le réglage de la lumière qui comptent, pas sa puissance brute.
+Pour un usage bureautique classique, un modèle avec plusieurs **températures de couleur**, une intensité réglable et la mention sans scintillement couvre largement les besoins. Pour un travail exigeant sur les couleurs, ajoute un IRC élevé. Et si ton plan de travail est large, un bras articulé généreux évite les zones d'ombre. Inutile de courir après le maximum de lumens : au-delà d'un certain confort, c'est la qualité et le réglage de la lumière qui comptent, pas sa puissance brute.
 
 ## Faut-il s'inquiéter de la « lumière bleue » ?
 
-C'est l'argument marketing du moment. La **lumière bleue** est une composante naturelle de la lumière du jour ; le soir, un excès de lumière froide (riche en bleu) peut retarder l'endormissement en freinant la production de mélatonine. Côté rétine, l'Anses confirme la toxicité de la lumière bleue, mais l'INRS précise que les LED des éclairages de bureau et des écrans émettent très peu et sont classées sans risque (groupe 0). Et côté **fatigue oculaire en journée**, son rôle est très exagéré par les fiches produit : ce qui fatigue vraiment les yeux au travail, c'est un **éclairage mal dosé**, le **scintillement** et les **reflets**, bien plus que la teinte bleue en elle-même. La bonne réponse n'est donc pas une lampe « anti-lumière bleue » gadget, mais une lampe à **température ajustable** : lumière neutre le jour pour rester alerte, blanc chaud le soir pour préparer le repos. C'est exactement ce que fait une bonne lampe réglable, sans filtre miracle.
+C'est l'argument marketing du moment. La **lumière bleue** est une composante naturelle de la lumière du jour ; le soir, un excès de lumière froide (riche en bleu) peut retarder l'endormissement en freinant la production de mélatonine. Côté rétine, l'Anses confirme la toxicité de la lumière bleue, mais l'INRS précise que les LED des éclairages de bureau et des écrans émettent très peu et sont classées sans risque (groupe 0). Et côté fatigue oculaire en journée, son rôle est très exagéré par les fiches produit : ce qui fatigue les yeux au travail, c'est un éclairage mal dosé, le scintillement et les reflets, bien plus que la teinte bleue en elle-même. La bonne réponse n'est donc pas une lampe « anti-lumière bleue » gadget, mais une lampe à température ajustable : lumière neutre le jour pour rester alerte, blanc chaud le soir pour préparer le repos. C'est exactement ce que fait une bonne lampe réglable, sans filtre miracle.
 
 ## Combien de lumens, quel budget ?
 
-Inutile de courir après les lumens : pour une lampe de bureau, on n'éclaire qu'une zone de travail à courte distance, et **trop de lumière** dans une pièce par ailleurs sombre est aussi fatigant que pas assez. Un modèle offrant plusieurs niveaux d'intensité couvre tous les cas, du plein jour à la session tardive. Côté budget, on trouve de très bonnes lampes LED réglables (intensité + température + sans scintillement) **entre 25 et 50 €** ; au-delà, on paie surtout le design, un IRC élevé (utile pour les métiers de la couleur) ou des fonctions comme la minuterie et la charge sans fil intégrée. La règle : mieux vaut une lampe **bien réglable à 35 €** qu'une lampe très puissante mais fixe à 20 €. Le confort visuel se joue sur le contrôle de la lumière, pas sur sa quantité brute. À ce prix, c'est aussi un cadeau qui s'adapte à presque tous les bureaux, raison pour laquelle c'est elle que met en avant notre [guide des idées cadeaux télétravail et gaming](/articles/idees-cadeaux-teletravail-gaming-budget/).
+Inutile de courir après les lumens : pour une lampe de bureau, on n'éclaire qu'une zone de travail à courte distance, et **trop de lumière** dans une pièce par ailleurs sombre est aussi fatigant que pas assez. Un modèle offrant plusieurs niveaux d'intensité couvre tous les cas, du plein jour à la session tardive. Côté budget, on trouve de très bonnes lampes LED réglables (intensité + température + sans scintillement) entre 25 et 50 € ; au-delà, on paie surtout le design, un IRC élevé (utile pour les métiers de la couleur) ou des fonctions comme la minuterie et la charge sans fil intégrée. La règle : mieux vaut une lampe bien réglable à 35 € qu'une lampe très puissante mais fixe à 20 €. Le confort visuel se joue sur le contrôle de la lumière, pas sur sa quantité brute. À ce prix, c'est aussi un cadeau qui s'adapte à presque tous les bureaux, raison pour laquelle c'est elle que met en avant notre [guide des idées cadeaux télétravail et gaming](/articles/idees-cadeaux-teletravail-gaming-budget/).
 
 > **L'essentiel à retenir**
-> Une bonne lampe anti-fatigue, c'est une **intensité réglable**, une **température de couleur ajustable** (neutre le jour, chaud le soir) et **zéro scintillement**. Pour les couleurs, vise un **IRC élevé**. Place-la à l'opposé de ta main d'écriture, oriente-la vers le plan de travail, et **garde la lumière ambiante** de la pièce.
+> Une bonne lampe anti-fatigue, c'est une intensité réglable, une température de couleur ajustable (neutre le jour, chaud le soir) et zéro scintillement. Pour les couleurs, vise un IRC élevé. Place-la à l'opposé de ta main d'écriture, oriente-la vers le plan de travail, et garde la lumière ambiante de la pièce.
 
 ## Les bons réflexes pour ménager tes yeux
 

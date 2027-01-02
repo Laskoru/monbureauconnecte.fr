@@ -40,7 +40,7 @@ sources:
     url: "https://www.songmics.fr/products/songmics-chaise-de-bureau-avec-accoudoirs-rabattables-obn37"
 faq:
   - question: "Une chaise sans accoudoirs est-elle vraiment moins confortable ?"
-    answer: "Pas nécessairement. Les accoudoirs aident surtout à relâcher les épaules pendant les pauses ou la lecture, mais ils ne sont pas indispensables pour taper au clavier : une bonne hauteur d'assise et un dossier qui soutient le bas du dos comptent davantage au quotidien. Le vrai compromis, c'est l'absence de point d'appui pour les bras entre deux tâches."
+    answer: "Pas nécessairement. Les accoudoirs aident surtout à relâcher les épaules pendant les pauses ou la lecture, mais ils ne sont pas indispensables pour taper au clavier : une bonne hauteur d'assise et un dossier qui soutient le bas du dos comptent davantage. Le vrai compromis, c'est l'absence de point d'appui pour les bras entre deux tâches."
   - question: "Quelle hauteur libre sous le bureau pour glisser une chaise sans accoudoirs ?"
     answer: "Sans accoudoirs, une chaise se glisse généralement sous un plateau standard, alors qu'un modèle avec accoudoirs 4D bute souvent contre le rebord : compare la hauteur libre sous ton bureau à celle de la chaise réglée au plus bas. Elle prend aussi moins de largeur, ce qui libère la circulation dans la pièce, pas seulement sous le bureau."
   - question: "Peut-on ajouter des accoudoirs après coup sur une chaise qui n'en a pas ?"
@@ -55,7 +55,7 @@ L'autre avantage, moins évident, concerne les bureaux bas ou les tables standar
 
 Ce choix n'est pas réservé aux petits espaces à tout prix : il convient aussi à qui alterne beaucoup entre le clavier et d'autres tâches manuelles sur le bureau (dessin, écriture, montage), où des accoudoirs fixes gênent plus qu'ils n'aident.
 
-## Les critères qui font vraiment la différence
+## Assise, dossier et encombrement
 
 - **La plage de hauteur réglable** : plus elle est large, plus la chaise s'adapte à un bureau fixe standard et à une table plus haute. Une chaise coincée entre 42 et 47 cm ne conviendra pas à tout le monde (l'INRS donne comme repère une hauteur d'assise comprise entre 37 et 53,5 cm pour un siège de bureau classique).
 - **Le soutien lombaire** : sans accoudoirs pour relâcher les épaules, le dossier doit compenser. Un renfort ou une cambrure au niveau des reins fait une vraie différence sur une journée complète.
@@ -63,7 +63,7 @@ Ce choix n'est pas réservé aux petits espaces à tout prix : il convient aussi
 - **La stabilité du piètement** : sur une base à 5 branches classique, vérifier le diamètre des roulettes et leur compatibilité avec le type de sol (dures pour moquette, souples pour parquet ou carrelage).
 - **L'encombrement replié** : au-delà de la largeur de l'assise, regarder la profondeur totale une fois la chaise poussée sous le bureau, un critère qui compte autant que la largeur dans une petite pièce.
 - **La charge maximale annoncée** : les modèles les plus compacts ont souvent une base plus légère ; vérifier ce chiffre avant l'achat plutôt qu'après.
-## Comment choisir selon ton usage
+## Poste d'appoint ou journée complète assis
 
 **Pour un bureau dans une chambre ou un studio** : privilégier le modèle le plus compact possible, quitte à perdre un peu de rembourrage, si le gain de place conditionne l'organisation de la pièce. Une chaise à accoudoirs relevables comme la SONGMICS OBN37 coche aussi cette case : accoudoirs relevés, elle se range sous le bureau une fois le travail terminé.
 
@@ -81,13 +81,13 @@ Un point à vérifier malgré tout avant de comparer deux références : le mode
 
 ## Ce qu'une chaise sans accoudoirs ne corrige pas
 
-Retirer les accoudoirs libère de l'espace, mais ne remplace pas un dossier de qualité ni un réglage de hauteur correct par rapport à l'écran et au clavier. Une chaise trop basse ou trop haute reste inconfortable, avec ou sans accoudoirs. La priorité va toujours au réglage global du poste avant de trancher sur ce détail. De la même façon, si le manque de rangement pousse à entasser des affaires sous le bureau au point de gêner les jambes, le vrai problème n'est pas la chaise : notre article sur le [caisson de rangement sous bureau](/articles/caisson-rangement-sous-bureau/) traite spécifiquement de ce cas.
+Retirer les accoudoirs libère de l'espace, mais ne remplace pas un dossier de qualité ni un réglage de hauteur correct par rapport à l'écran et au clavier. Une chaise trop basse ou trop haute reste inconfortable, avec ou sans accoudoirs. La priorité va toujours au réglage global du poste avant de trancher sur ce détail. De la même façon, si le manque de rangement pousse à entasser des affaires sous le bureau au point de gêner les jambes, le problème n'est pas la chaise : notre article sur le [caisson de rangement sous bureau](/articles/caisson-rangement-sous-bureau/) traite spécifiquement de ce cas.
 
 Il faut aussi accepter un compromis réel : sans accoudoirs, il n'y a plus d'appui pour les bras pendant un appel téléphonique long ou une pause lecture. Pour qui alterne beaucoup entre ces usages, ce n'est pas forcément le bon choix : mieux vaut alors un modèle avec accoudoirs rabattables, qui combine les deux avantages au prix d'un léger surcoût.
 
 > **L'essentiel à retenir**
-> Sans accoudoirs, une chaise **se glisse sous le bureau** et libère de la place, l'atout n°1 dans un petit espace. Les accoudoirs ne sont pas indispensables pour taper : priorité au **soutien lombaire** et à la **bonne hauteur d'assise**. Le seul vrai compromis, c'est l'absence d'appui pour les bras pendant les pauses, que des accoudoirs escamotables règlent si tu y tiens.
+> Sans accoudoirs, une chaise se glisse sous le bureau et libère de la place, l'atout n°1 dans un petit espace. Les accoudoirs ne sont pas indispensables pour taper : priorité au soutien lombaire et à la bonne hauteur d'assise. Le seul vrai compromis, c'est l'absence d'appui pour les bras pendant les pauses, que des accoudoirs escamotables règlent si tu y tiens.
 
 ## Faut-il se passer d'accoudoirs dans une petite pièce ?
 
-Une chaise de bureau sans accoudoirs n'est pas un choix par défaut ou un pis-aller : c'est la bonne réponse dès que l'espace disponible sous ou autour du bureau est compté, ou que le plan de travail est trop bas pour accueillir des accoudoirs sans conflit. L'essentiel se joue sur la plage de hauteur réglable et la qualité du soutien lombaire, qui doit compenser l'absence d'appui pour les bras. Dans un espace généreux et pour de longues sessions avec pauses fréquentes, les accoudoirs gardent leur intérêt, mais dans une pièce compacte, s'en passer est souvent le choix le plus confortable au quotidien, pas seulement le plus pratique.
+Une chaise de bureau sans accoudoirs n'est pas un choix par défaut ou un pis-aller : c'est la bonne réponse dès que l'espace disponible sous ou autour du bureau est compté, ou que le plan de travail est trop bas pour accueillir des accoudoirs sans conflit. L'essentiel se joue sur la plage de hauteur réglable et la qualité du soutien lombaire, qui doit compenser l'absence d'appui pour les bras. Dans un espace généreux et pour de longues sessions avec pauses fréquentes, les accoudoirs gardent leur intérêt, mais dans une pièce compacte, s'en passer est souvent le choix le plus confortable, pas seulement le plus pratique.

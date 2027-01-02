@@ -35,7 +35,7 @@ Le câble ajoute une couche de confusion. Microsoft précise que certains câble
 
 ## Le redémarrage complet, d'abord
 
-Microsoft conseille pour les Surface une manipulation qui vaut pour beaucoup de portables : débranche l'appareil USB-C, éteins le PC, attends **10 secondes**, puis maintiens le bouton d'alimentation environ **20 secondes**, jusqu'à ce que le logo apparaisse, disparaisse et réapparaisse. Rebranche ensuite l'appareil.
+Microsoft conseille pour les Surface une manipulation qui vaut pour beaucoup de portables : débranche l'appareil USB-C, éteins le PC, attends **10 secondes**, puis maintiens le bouton d'alimentation environ 20 secondes, jusqu'à ce que le logo apparaisse, disparaisse et réapparaisse. Rebranche ensuite l'appareil.
 
 Installe ensuite les mises à jour en attente : Microsoft conseille de vérifier l'état des pilotes et du micrologiciel, puis de passer par Windows Update. Sur un PC d'une autre marque, l'utilitaire du fabricant joue le même rôle.
 
@@ -76,6 +76,6 @@ Ces modes ne se règlent pas : Microsoft précise que l'appareil bascule tout se
 
 ## Périphérique USB non reconnu : le code d'erreur
 
-Si Windows signale un « Périphérique USB non reconnu », ouvre le **Gestionnaire de périphériques**, cherche l'appareil marqué d'un point d'exclamation jaune, puis **Propriétés > État du périphérique**. Le code d'erreur affiché oriente vers la solution. Microsoft signale aussi le cas d'un appareil qui demande plus d'énergie que le port ne peut fournir : branche le PC sur secteur plutôt que sur batterie, débranche les appareils USB inutilisés, ou alimente l'appareil séparément s'il a son propre bloc.
+Si Windows signale un « Périphérique USB non reconnu », ouvre le **Gestionnaire de périphériques**, cherche l'appareil marqué d'un point d'exclamation jaune, puis Propriétés > État du périphérique. Le code d'erreur affiché oriente vers la solution. Microsoft signale aussi le cas d'un appareil qui demande plus d'énergie que le port ne peut fournir : branche le PC sur secteur plutôt que sur batterie, débranche les appareils USB inutilisés, ou alimente l'appareil séparément s'il a son propre bloc.
 
 Un vieil appareil en USB-A qui ne trouve plus sa place sur un portable récent relève d'un autre problème, réglé par un simple [hub USB-A multiport](/articles/hub-usb-a-multiport-vieux-peripheriques/).
